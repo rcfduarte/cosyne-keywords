@@ -1,11 +1,3 @@
-COSYNE 2013 - COSYNE 2013 Program book
-Source: https://www.yumpu.com/en/document/view/34598910
-Total pages: 242
-============================================================
-
-
---- Page 1 ---
-
 10th Annual Meeting
 COSYNE 2013
 Computational and Systems Neuroscience
@@ -14,25 +6,16 @@ Feb 28 - Mar 3, 2013
 Salt Lake City, UT
 www.cosyne.org
 
-
---- Page 4 ---
-
 Gordon; 3 accepted talks
 12:00 pm Lunch break
 2:00 pm Session 12: Neurons, Stimuli and Perception
 Invited speaker: A.
-
-
---- Page 5 ---
 
 somatosensory 72–76 71–74 71–75
 Sensory: vision 77–89 75–88 76–88
 Networks theory, modeling, computational 90–100 89–100 89–100 
 COSYNE 2013
 iii
-
-
---- Page 7 ---
 
 The MIT Press
 The Neural Basis
@@ -108,9 +91,6 @@ Available again: a landmark collection
 on sensation and perception that
 remains influential.
 
-
---- Page 8 ---
-
 Empowered by
 imec, KU Leuven and VIB
 is the new centre
@@ -157,18 +137,12 @@ laboratories:
 • visual processing in mice (Bonin Lab)
 • memo...
 
-
---- Page 10 ---
-
 Subscribe to
 Active Zone
 The Cell Press Neuroscience Newsletter
 Featuring:
 Cutting-edge neuroscience from Cell Press and beyond
 Interviews with lea...
-
-
---- Page 12 ---
 
 TEN REASONS TO JOIN
 BRAIN CORPORATION
@@ -226,9 +200,6 @@ Bring your family to sunny San
 Diego: beaches, zoo, Sea World,
 Legoland, Wild Animal Park.
 
-
---- Page 13 ---
-
 Plexon is the pioneer and global leader in custom, high performance
 and comprehensive data acquisition, behavior and analysis
 solutions specificall...
@@ -245,9 +216,6 @@ DATE
 4th Annual Plexon Neurophysiology Workshop
 Apri...
 
-
---- Page 14 ---
-
 neural interface system
 connect to
 neuroscience research
@@ -255,9 +223,6 @@ neuroprosthetic development
 Mac OSX, Windows, Linux
 up to 512 electrodes
 amplifier front e...
-
-
---- Page 15 ---
 
 About Cosyne
 About Cosyne
@@ -270,7 +235,6 @@ A set of invited talks are selected by the Executive Committee and Organizing Co
 and additional talks and posters are selected by the Progr...
 
 Participants include pure experimentalists, pure theorists, and everything in between.
-
 
 • Program Chairs: Marlene Cohen (University of Pittsburgh), Peter Latham (The Gatsby
 Computational Unit, UCL)
@@ -289,17 +253,11 @@ Executive Committee:
 • Anne Churchland (Cold Spring Harbor Laboratory)
 • Zachary Mainen (Champalimaud Neuro...
 
-
---- Page 16 ---
-
 About Cosyne
 Advisory Board:
 • Matteo Carandini (University College London)
 • Peter Dayan (University College London)
 • Steven Lisberger (UC San Fr...
-
-
---- Page 17 ---
 
 About Cosyne
 Reviewers:
@@ -313,9 +271,6 @@ xv
 
  Jarosiewicz, Kresimir Josic, Adam Kampff, Steve Kennerley, Minoru
 Koyama, Andrei Kozlov, Nikolaus Kriegeskorte, Hakwan Lau, Anthony Leonardo, Alex...
-
-
---- Page 19 ---
 
 About Cosyne
 Travel Grants
@@ -339,9 +294,6 @@ This program is supported by the following corporations and foundations:
 Each award
 covers at least $500 towards travel and meeting attendance costs.
 
-
---- Page 20 ---
-
 Cosyne New Attendees Travel Grant Program
 These grants help bring scientists that have not previously attended Cosyne to the meeting
 for exchange o...
@@ -362,9 +314,6 @@ also is meant to recognize these PIs (“NSF Cosyne Mentors”).
 The 2013 NSF Cosyne Mentors are listed below, each followed by their mentee:
 John Cunningham and Gamaleldin Elsayed, Andrea Hasenstaub and Elizabet...
 
-
---- Page 21 ---
-
 Program
 Program
 Note: Printed copies of this document do not contain the abstracts; they can be downloaded at:
@@ -383,7 +332,6 @@ Session 1: Keynote
 (Chair: Peter Latham)
 6:30 pm...
 
-23
 7:30 pm Poster Session I
 Friday, 1 March
 7:30 am Continental breakfast
@@ -391,24 +339,17 @@ Session 2: Circuits
 (Chair: Garrett Stanley)
 8:30 am The impact of degene...
 
-25
 9:15 am The cortical network can sum inputs linearly to guide behavioral decisions
 M.
 
-37
 9:30 am Thalamic drive of deep cortical layers
 C.
 
-44
 10:00 am Coffee break
 COSYNE 2013 1
 
-27
 9:45 am Whole-brain neuronal dynamics during virtual navigation and motor learning in zebrafish
 M.
-
-
---- Page 22 ---
 
 Program
 Session 3: Vision
@@ -416,7 +357,6 @@ Session 3: Vision
 10:30 am Lateral interactions tune the early stages of visual processing in Drosophila
 L.
 
-35
 11:00 am A neural encoding model of area PL, the earliest face selective region in monkey IT
 C.
 
@@ -424,7 +364,6 @@ Horwitz, University of Washington 40
 11:30 am The impact on mid-level vision of statistically optimal V1 surround normalization
 R.
 
-26
 2:45 pm The dynamics of auditory-evoked response variability and co-variability across different
 brain state
 G.
@@ -435,19 +374,16 @@ DiCarlo, Massachussetts Institute of Technology .
 
 Schwartz, University of Geneva .
 
-39
 11:45 am Learning to infer eye movement plans from populations of intraparietal neurons
 A.
 
 Andersen, California Institute of Technology .
 
-43
 3:15 pm Self-supervised neuronal processing of continuous sensory streams
 R.
 
 Guetig, Max Planck Institute of Experimental Medicine .
 
-41
 3:30 pm Coffee break
 Session 5: Sensory Processing
 (Chair: Maria Geffen)
@@ -456,15 +392,11 @@ Yves F...
 
 Clandinin, Stanford University .
 
-33
 12:00 pm Lunch break
 Session 4: Audition
 (Chair: Bruno Averbeck)
 2:00 pm Peripheral and central contributions to auditory attention
 Barbara Shin...
-
-
---- Page 23 ---
 
 Program
 Saturday, 2 March
@@ -473,7 +405,6 @@ Session 6: Coding/Computation
 (Chair: Matthias Bethge)
 8:30 am Evidence of a new (exponenti...
 
-31
 10:00 am Coffee break
 Session 7: Coding/Computation
 (Chair: Surya Ganguli)
@@ -485,7 +416,6 @@ Session 8: Decision making
 (Chair: Wei Ji Ma)
 2:00 pm Neural substrates of decision-making in ...
 
-34
 3:00 pm On the role of neural correlations in decision-making tasks
 N.
 
@@ -495,44 +425,32 @@ Shea-Brown, University of Washington .
 
 Senn, University of Bern .
 
-31
 11:30 am Rank-penalized nonnegative spatiotemporal deconvolution and demixing of calcium imaging
 data
 E.
 
-37
 11:45 am Temporal basis for predicting sensory consequences of motor commands in a cerebellumlike
 structure
 A.
 
-38
 3:30 pm Coffee break
 COSYNE 2013 3
 
-30
 9:30 am Structured chaos and spike responses in stimulus-driven networks
 G.
 
-24
 2:45 pm Neural variability and normalization drive biphasic context-dependence in decision-making
 K.
 
-
---- Page 24 ---
-
-28
 9:30 am Inference rather than selection noise explains behavioral variability in perceptual decisionmaking
 J.
 
-25
 11:15 am On the duality of motor cortex: movement representation and dynamical machine
 P.
 
-33
 5:00 pm Formation and maintenance of multistability in clustered, balanced neuronal networks
 A.
 
-39
 5:15 pm Dinner break
 7:30 pm Poster Session III
 Sunday, 3 March
@@ -540,12 +458,10 @@ Sunday, 3 March
 Session 10: Learning/Decision making
 (Chair: Mate ...
 
-29
 9:45 am An investigation of how prior beliefs influence decision-making under uncertainty in a
 2AFC task
 D.
 
-34
 10:00 am Coffee break
 Session 11: Behavior/Motor
 (Chair: Misha Ahrens)
@@ -558,13 +474,9 @@ Ganguli, Institute of Neuroinformatics UZH / ETHZ 28
 11:45 am A network model for learning motor timing in songbirds
 C.
 
-23
 4:45 pm Spiking networks learning to balance excitation and inhibition develop an optimal representation.
 
 Fernandes, K.
-
-
---- Page 25 ---
 
 Program
 Session 12: Neurons, Stimuli and Perception
@@ -574,12 +486,8 @@ A.
 
 Angelaki, Baylor College of Medicine .
 
-36
 2:15 pm Functional models and functional organisms for systems neuroscience
 Anthony Movshon, New York University (invited) .
-
-
---- Page 26 ---
 
 Tactile working memory in rat and human: Prior competes with recent evidence
 Athena Akrami, Arash Fassihi, Vahid Esmaeili, Mathew E Diamond, School...
@@ -637,9 +545,6 @@ Tobias Teichert, Dian Yu, Vincent Ferrera, Columbia Unive...
 
 Perceptual decision-making in a sampling-based neural representation
 Ralf Haefner, Pietro Berkes, Jozsef Fiser, Brandeis University .
-
-
---- Page 27 ---
 
 A model of interactive effects of learning and choice incentive in the striatal dopamine system
 Anne Collins, Michael Frank, Brown University .
@@ -708,9 +613,6 @@ Columbia University .
 Evidence for a nonlinear coupling between firing threshold and subthreshold membrane potential
 Skander Mensi, Christian Pozzorini, Olivier Hagens, ...
 
-
---- Page 28 ---
-
 Connectomic constraints on computation in networks of spiking neurons
 Venkatakrishnan Ramaswamy, Arunava Banerjee, The Hebrew University of Jerusal...
 
@@ -765,9 +667,6 @@ Samuel Sober, Conor Kelly, Emory University .
 
 Optimal foraging and multiscale representation by hippocampal place cells
 Jason Prentice, Vijay Balasubramanian, Princeton University .
-
-
---- Page 29 ---
 
 Motor coding in the supplementary motor area of humans and monkeys
 Gal Chechik, Hadas Taubman, Ariel Tankus, Eilon Vaadia, Itzhak Fried, Rony Paz, ...
@@ -830,9 +729,6 @@ I-82.
 Silencing V2/V3 reduces spiking variability in MT: implications for excitatory/inhibitory balance
 Camille Gomez, Alexandra Smolyanskaya, Gabriel Kr...
 
-
---- Page 30 ---
-
 A spatio-temporal lattice filter model for the visual pathway
 Hervé Rouault, Karol Gregor, Dmitri Chklovskii, Janelia Farm Research Campus .
 
@@ -888,9 +784,6 @@ Andrew Meso, James Rankin, Pierre Kornprobst, Guillaume S Masso...
 
 Dynamical entropy production in cortical circuits with different network topologies
 Rainer Engelken, Michael Monteforte, Fred Wolf, MPI for Dynamic...
-
-
---- Page 31 ---
 
 The laminar origin of sensitivity to high-order image statistics in macaque visual cortex
 Yunguo Yu, Anita Schmid, Jonathan Victor, Weill Cornell M...
@@ -953,9 +846,6 @@ Joel Zylberberg, N.
 Temporal decorrelation by power-law adaptation in pyramidal neurons
 Christian Pozzorini, Richard Naud, Skander Mensi, Wulfram Gerstner, EPFL, BMI .
 
-
---- Page 32 ---
-
 The neural correlates of counterfactual-Q-learning in a strategic sequential investment task
 Rong Guo, Michael Tobia, Wendelin Böhmer, Tobias Somme...
 
@@ -1011,9 +901,6 @@ Fleur Zeldenrust, Sophie Deneve, Boris Gutkin, École Normale Supérieure .
 
 Receptive field formation by interacting excitatory and inhibitory plasticity
 Claudia Clopath, Henning Sprekeler, Tim P Vogels, Columbia University .
-
-
---- Page 33 ---
 
 Modeling adaptive changes in the motor program underlying birdsong
 Baktash Babadi, Bence Olveczky, Harvard University .
@@ -1071,9 +958,6 @@ Kristofer Bouchard, Keith Johnson, Edward Chang, University of Calif...
 
 Multi-step decision tasks for dissociating model-based and model-free learning in rodents.
 
-
---- Page 34 ---
-
 Spike-triggered local field potential as an indicator of the human epileptogenic zone
 Beth Lopour, Itzhak Fried, Dario Ringach, University of Calif...
 
@@ -1127,9 +1011,6 @@ James Cotton, Alexander S.
 Hierarchical shape processing and position tolerance in rat lateral visual cortex
 Ben Vermaercke, Gert Van den Bergh, Florian Gerich, Hans P.
 
-
---- Page 35 ---
-
 Population codes for topography in the zebrafish optic tectum
 Lilach Avitan, Zac Pujuc, Ethan Scott, Geoffrey Goodhill, University of Queensland, A...
 
@@ -1172,9 +1053,6 @@ Jasper Snoek, Ryan P Adams, Richard Zemel, University of Toronto .
 
 Low-rank connectivity induces firing rate fluctuations in a chaotic spiking model
 Brian DePasquale, Mark M Churchland, Larry Abbott, Columbia Unive...
-
-
---- Page 36 ---
 
 The neuronal input channel switched by attention reflects Routing by Coherence
 Iris Grothe, David Rotermund, Simon Neitzel, Sunita Mandon, Udo Erns...
@@ -1225,9 +1103,6 @@ From metacognition to statistics: relating confidence reports across species
 Balazs Hangya, Joshua Sanders, Adam Kepecs, Cold Spring Harbor Laborat...
 
 Audrey Houillon, Robert Lorenz, Andreas Heinz, Jürgen Gallinat, Klaus Obermayer, BCCN .
-
-
---- Page 37 ---
 
 How does the brain compute value A rational model for preference formation.
 
@@ -1298,9 +1173,6 @@ Alexander Petrov, Taylor R.
 Combining feed-forward processing and sampling for neurally plausible encoding models
 Jorg Lucke, Jacquelyn A.
 
-
---- Page 38 ---
-
 Using optogenetics to probe neural circuit mechanisms in the alert, behaving non-human primate
 Jonathan Nassi, Ali Cetin, Anna Roe, John Reynolds, ...
 
@@ -1357,9 +1229,6 @@ Anan Moran, Donald B Katz, Brandeis University .
 
 Self-tuning spike-timing dependent plasticity curves to simplify models and improve learning
 Micah Richert, Botond Szatmary, Eugene Izhikevich, Bra...
-
-
---- Page 39 ---
 
 Characterization of dynamical activity in motor cortex
 Gamaleldin Elsayed, Matthew Kaufman, Stephen Ryu, Krishna Shenoy, Mark M Churchland, John Cu...
@@ -1424,9 +1293,6 @@ Kedarnath Vilankar, James Golden, Damon Chandler, Dav...
 
 Honi Sanders, Brian Kolterman, Dmitry Rinberg, Alexei Koulakov, John Lisman, Brandeis University .
 
-
---- Page 40 ---
-
 The role of the pulvinar in visual processing and attention
 Ethan Meyers, Robert Schafer, Ying Zhang, Tomaso Poggio, Robert Desimone, Massachusetts...
 
@@ -1473,14 +1339,8 @@ Justin Ales, Damon Clark, James Fitzgerald, Daryl ...
 
 McClelland, Surya Ganguli, Stanford University .
 
-
---- Page 42 ---
-
 Posters III
 The online version of this document includes abstracts for each presentation.
-
-
---- Page 43 ---
 
 An index of all authors appears at the back.
 
@@ -1535,9 +1395,6 @@ neural models
 Kwabena Boahen
 Stanford University
 Large-scale neural models l...
-
-
---- Page 44 ---
 
 This cluster takes one
 minute to simulate one second of the model’s behavior - sixty times slower than real-time – and consumes nine
@@ -1610,9 +1467,6 @@ e
 multiple parameters of the decision-making process from behavioral data; and (3) measure, for the first time,
 the diffusion constant of the evide...
 
-
---- Page 45 ---
-
 T-5 – T-7
 whose accuracy increases exponentially, rather than polynomially, with N.
 
@@ -1678,9 +1532,6 @@ Functional models and functional organisms for systems neuroscience
 Anthony Movshon
 New York University
 Systems neuroscience seeks to explain human...
-
-
---- Page 46 ---
 
 T-8 – T-9
 reserves deeper in the nest, in a manner analogous to synaptic vesicle trafficking.
@@ -1756,9 +1607,6 @@ Barbara Shinn-Cunningham
 Boston University
 Imagine yourself at a rollicking party.
 
-
---- Page 47 ---
-
 Suspicious coincidences in the brain: beyond the blue brain.
 
 Spike coincidences
@@ -1793,8 +1641,6 @@ Thalamic drive of deep cortical layers
 Christine Constantinople
 Randy Bruno
 Columbia University
-CMC2229@COLUMBIA.EDU
-RANDYBRUNO@COLUMBIA.EDU
 The th...
 
 Sensory information is believed to then propagate through
@@ -1822,9 +1668,6 @@ shed:
 
 What is the topology of the presynaptic subunits giving rise to the linear and nonlinear components of the subthreshold
 (synaptic) receptive field ...
-
-
---- Page 48 ---
 
 T-13 – T-14
 L4 also form smaller secondary arbors at the L5-L6 border.
@@ -1890,8 +1733,6 @@ Evidence for decision by sampling in reinforcement learning
 Mel Win Khaw
 Nathaniel Daw
 New York University
-MWK247@NYU.EDU
-NDD204@NYU.EDU
 Predominan...
 
 on episodic memories of previous experiences with an option.
@@ -1902,9 +1743,6 @@ Nicolas Giret 2
 Jörgen Kornfeld 2
 Surya Ganguli 3
 1 Insti...
-
-
---- Page 49 ---
 
 T-15
 3 Stanford University
@@ -1971,12 +1809,8 @@ to mirror motor-related activity with a temporal offset of about 40 ms, in accor
 We show that vocal-auditory mirroring arises from a simple
 eligibility-weighted Hebbian learning rule that constitutes a generative mechanism for i...
 
-ETIENNE.KOECHLIN@UMPC.FR
 During perceptual decision-making, human behavior often varies beyond what can be explained by variability in
 the underlyi...
-
-
---- Page 50 ---
 
 Lateral interactions tune the early stages of visual processing in drosophila
 Limor Freifeld 1
@@ -2054,9 +1888,6 @@ strongly respond to decrements.
 logue
 activities of presynaptic cells are only reflected in their discrete and stochastic firing.
 
-
---- Page 51 ---
-
 Namely, both PP and SC inputs are assumed to be strongly modulated by the theta
 oscillation, with a 110 degree phase delay between the two areas.
 
@@ -2132,9 +1963,6 @@ We point out that this interpretation offers a biological implementation of erro
 We particularly show that learning in neurons involving dendritic structures
 fails if synaptic plasticity would not take account of dendritic spikes.
 
-
---- Page 52 ---
-
 Multiple perceptible signals from a single olfactory glomerulus
 Matthew Smear 1,2
 Admir Resulaj 3
@@ -2207,14 +2035,10 @@ Computational modeling shows that this
 signal is responsible of errors in the subject’s decisions (Carnevale et al., 2012).
 
 NORTHWESTERN.EDU
-DMITRY.RINBERG@NYUMC.ORG
 Glomeruli are the input channels of the olfactory system, where olfactory sensory neurons (OSNs) connect ...
 
 We find that mice detect photostimulation of one glomerulus with
 near-perfect performance.
-
-
---- Page 53 ---
 
 They are obtained from the difference between correlations
 evaluated using all type of trials and correlations computed segregating trials accordin...
@@ -2259,7 +2083,6 @@ that several of the features measured in cortical networks, such as the high tri
 exci...
 
 ECH.EDU
-ANDERSEN@VIS.CALTECH.EDU
 Learning can induce plasticity by shaping the response properties of individual neurons throughout cortex.
 
 It is
@@ -2293,15 +2116,11 @@ GRAF...
 Spiking networks learning to balance excitation and inhibition develop
 an optimal representation.
 
-PHIE.DENEVE@ENS.FR
 Cortical activity is typically irregular, asynchronous, and Poisson-like (Shadlen, M.N.
 
 and Newsome, W.T., 1998).
 
 and Denève, S., 2011).
-
-
---- Page 54 ---
 
 T-24 – T-25
 sponses to maximize the prediction accuracy without performing any overt behavior.
@@ -2359,9 +2178,6 @@ These findings suggest that the specific form of neural value representation cri
 influences stochastic choice behavior and that normalized v...
 
 ESTERN.EDU
-MBERNIKE@NORTHWESTERN.EDU
-HUGOGUH@GMAIL.COM
-KK@NORTHWESTERN.EDU
 The two-alternative-forced-choice (2AFC) paradigm is the workhorse of ps...
 
 The data obtained from the 2AFC task is used to compute the just-
@@ -2376,9 +2192,6 @@ Daniel Acuna 1,2
 Max Berniker 1
 Hugo Fernandes 1
 K...
-
-
---- Page 55 ---
 
 noticeable-difference (JND), which is generally assumed to quantify sensory precision, independent of a subject’s
 beliefs (their prior) and how the...
@@ -2458,9 +2271,6 @@ activity.
 Our findings suggest that perceived speed of more complex stimuli can be considered a result of optimal
 signal combination across individual spatio...
 
-
---- Page 56 ---
-
 A neural encoding model of area PL, the earliest face selective region
 in monkey IT
 Charles Cadieu
@@ -2500,8 +2310,6 @@ Neural correlates of visual orientation constancy
 Ari Rosenberg
 Dora Angelaki
 Baylor College of Medicine
-ROSENBERG@CNS.BCM.EDU
-ANGELAKI@CABERNET.CN...
 
 Despite this changing retinal image, perception of the environment remains highly stable — oriented
 along the gravitational vector termed earth ver...
@@ -2542,9 +2350,6 @@ by a lack of such models.
 We tested a wide array of image-based encoding
 models and found that hierarchical models that pool over local features captured PL responses across...
 
-EU@GMAIL.COM
-ISSA@MIT.EDU
-DICARLO@MIT.EDU
 Progress has been made in understanding early sensory areas (e.g.
 
 similar rankings across face parts and non-face images).
@@ -2552,9 +2357,6 @@ similar rankings across face parts and non-face images).
 Electrophysiological
 studies conducted in primary visual cortex have yielded conflicting results, and human studies suggest parietal
 cortex may be ...
-
-
---- Page 57 ---
 
 The cortical network can sum inputs linearly to guide behavioral decisions
 Mark H Histed
@@ -2621,14 +2423,12 @@ Eftychios A.
 Our problem can be cast as a rank-penalized estimation of a structured matrix and solved
 in a relaxed form using convex optimization.
 
- MAUNSELL@HMS.HARVARD.EDU
 Individual neurons are sensitive to the strength and synchrony of inputs.
 
 For example, spike threshold and active
 dendritic channels are nonlinearities that make neurons more likely to spike when inputs arrive synchronously.
 
 UKE.EDU
-LIAM@STAT.COLUMBIA.EDU
 Calcium imaging is an increasingly powerful and popular technique for studying large neuronal ensembles.
 
 FOOPSI and "peeling” are two algorithms for extracting
@@ -2636,9 +2436,6 @@ spikes from imaging data using nonnegative sparse deconvolution.
 
 Here we extend
 FOOPSI to derive an efficient spatiotemporal deconvolution and demixing algorithm.
-
-
---- Page 58 ---
 
 We can further apply a nonnegative structured matrix factorization to simultaneously deconvolve
 and demix the spike trains, even in the presence of...
@@ -2659,7 +2456,6 @@ for instance,...
 
 We propose that, by their very design, the vast majority of prior studies have led to a generally accepted, but we
 think incorrect, conclusion: tha...
-
 
 on attentional shifts, and alignment is not imposed or encouraged between the locus of attention and the eventual
 saccadic goal.
@@ -2707,9 +2503,6 @@ frontal eye field (FEF) ...
 
 tical Beta oscillations (15-29Hz) in humans are correlated with perception and attention and often altered in
 diseases, including Parkinson’s Disea...
-
-
---- Page 59 ---
 
 Constrained by these data, we developed a novel
 neural mechanism for the emergence of this rhythm based on a biophysically principled computational...
@@ -2777,9 +2570,6 @@ Brent Doiron 2
 
 her in the hierarchy typically
 have larger neuronal receptive fields (RF), and increasingly complex selectivity.
-
-
---- Page 60 ---
 
 T-35
 Neuronal networks in cortex exhibit complex and variable patterns of activity even in the absence of a stimulus.
@@ -2862,9 +2652,6 @@ Behavioral data
 and neurophysiological recordings from V1 were obtained from three monkeys performing a chromatic detection
 task.
 
-
---- Page 61 ---
-
 The dynamics of auditory-evoked response variability and co-variability
 across different brain state
 Gabriela Mochol 1,2
@@ -2903,7 +2690,6 @@ the population rate dynamics which are strongly influenced by ...
 Self-supervised neuronal processing of continuous sensory streams
 Robert Guetig
 Max Planck Institute of Experimental Medicine
-GUETIG@EM.MPG.DE
 Duri...
 
 Often the temporal extend of such embedded features is
@@ -2925,9 +2711,6 @@ and computed time-resolved population averaged firing rates, spike count Fano fa
 When processing such activity, many sensory
 neurons respond with exquisite tuning and high specificity to temporally local stimulus features, such ...
 
-
---- Page 62 ---
-
 Intriguingly, neurons can even learn complex continuous tuning
 functions from aggregate training labels, i.e.~the sum of the desired response stren...
 
@@ -2946,12 +2729,6 @@ we establish a novel network mechanism for self-supervised ...
 
 Sawtell
 Columbia University
-ANNKENNEDY05@GMAIL.COM
-GDW2104@COLUMBIA.EDU
-PKAIFOSH@GMAIL.COM
-KA2332@COLUMBIA.EDU
-LFA2103@COLUMBIA.EDU
-NS2635@COLUMBIA...
 
 In the passive
 electrosensory system of mormyrid fish, responses to self-generated electric organ discharges (EODs) are suppressed
@@ -3003,9 +2780,6 @@ Lin 2
 Eric Shea-Brown 1
 1 University of Washington
 2 University of Arizona
-GLAJOIE@AMATH.WASHINGTON.EDU
-KLIN@MATH.ARIZONA.EDU
-ETSB@WASHINGTON.EDU
 4...
 
  corollary discharge (CD) to predict the sensory consequences of motor commands.
@@ -3013,9 +2787,6 @@ ETSB@WASHINGTON.EDU
 Structured chaos and spike responses in stimulus-driven networks
 Guillaume Lajoie 1
 Kevin K.
-
-
---- Page 63 ---
 
 In general, chaos represents a threat to the reliability of network
 responses: if the same signal is presented many times with different initial co...
@@ -3087,9 +2858,6 @@ Large, randomly coupled networks of excitatory and inhibitory neurons are ubiqui
 known to autonomously produce chaotic...
 
 rbor Laboratory
-ZNAMENSK@CSHL.EDU
-XIONG@CSHL.EDU
-ZADOR@CSHL.EDU
 Plasticity of corticostriatal connections is thought to underlie reinforcement lear...
 
 ain chaotic in the presence of stimuli, how
@@ -3099,15 +2867,10 @@ Light stimulation drove
 neurotransmitter release and generated excitatory currents in striatal neurons, which could be detected in extracellular
 re...
 
-
---- Page 64 ---
-
 Farm Research Campus
 2 HHMI
 3 Harvard University
 4 Champalimaud Centre for the Unknown
-AHRENSM@JANELIA.HHMI.ORG
-KHHUANG@MCB.HARVARD.EDU
 DREW.ROBSON...
 
 The animals are
@@ -3148,10 +2911,6 @@ analysis of these high dimensional data, will gen...
 Otchy
 Bence Olveczky
 Harvard University
-CENGIZ.PEHLEVAN@GMAIL.COM
-FARNALI@YAHOO.COM.SG
-TIM.OTCHY@GMAIL.COM
-OLVECZKY@FAS.HARVARD.EDU
 Timing precisio...
 
 Zebra finches,
@@ -3183,9 +2942,6 @@ Jennifer Li ...
 he mastery of a variety of motor skills, yet how the nervous
 system learns and adaptively modifies temporal structure of performance is not well un...
 
-
---- Page 65 ---
-
 T-43 – I-1
 for our observations and, more generally, provide a circuit level explanation for learning in the temporal domain.
 
@@ -3211,7 +2967,6 @@ Philip N.
 
 Sabes
 University of California, San Francisco
-SABES@PHY.UCSF.EDU
 Although primary motor cortex (M1) has been the focus of decades of intense study,...
 
 The traditional approach to studying M1 focuses
@@ -3266,9 +3021,6 @@ has not been examined in the context of the currently best available model of VS
 
 In this model, memory resource is a continuous quantity that affects mnemonic precision, and is variable from
 trial to trial and from item to item.
-
-
---- Page 66 ---
 
 I-2 – I-3
 to examine whether or not mnemonic precision is divided over features.
@@ -3328,9 +3080,6 @@ prior expected value, and at long delays rises above the value of δ2.
 These results demonstrate the similarities of
 rats and human’s cognitive system when incorporating expectations and probabilistic inference in perc...
 
-YM@UCI.EDU
-DUTT@ICS.UCI.EDU
-JKRICHMA@UCI.EDU
 Both attentional signals from the frontal cortex and neuromodulatory signals from the basal forebrain ...
 
 These two
@@ -3352,9 +3101,6 @@ Jeffrey Krichmar
 Unive...
 
 Rats and humans perform equally well for short delays.
-
-
---- Page 67 ---
 
 In order to see how the basal forebrain and top-down attention act together to modulate sensory
 input, we developed a spiking neural network model ...
@@ -3420,9 +3166,6 @@ which has been met by a diverse literature.
 Intuitively, we wish to incorporate our prior knowledge that spikes
 are rare events, and we assign lower prior probability to words with more spikes.
 
-
---- Page 68 ---
-
 However, classical approaches
 have neither fully accounted for nor characterized this heterogeneity, especially in response to natural
 stimuli.
@@ -3486,9 +3229,6 @@ receptive fields (RFs) (or motor preferences) one neuron at a time i...
 Posterior confidence intervals can be obtained here
 via “MAP-perturb” trick (Papandreou and Yuille, 2011).
 
-
---- Page 69 ---
-
 I-7 – I-8
 Both approaches are computationally tractable, scalable to very large populations, and avoid imposing any overly
 restrictive constraints ...
@@ -3500,9 +3240,6 @@ Both methods
 are equally applicable to multineuronal spike train or imaging data, and can dramatically reduce the experimental
 time required to cha...
 
-GMAR.KANITSCHEIDER@UNIGE.CH
-JBECK@BCS.ROCHESTER.EDU
-ALEX@CVS.ROCHESTER.EDU
 There is substantial evidence that human and animal decision-making is c...
 
 How such a Bayesian decoder is implemented on a neural level at the decision stage still
@@ -3531,7 +3268,6 @@ our results are robust to the presence of a baseline and to nuisance p...
 
 Similar results can be obtained by implementing the prior distribution in the synaptic weights.
 
-TYA@JANELIA.HHMI.ORG
 Threshold-linear response functions are ubiquitous in the brain, from synaptic transmission as a function of membrane
 voltage ...
 
@@ -3553,9 +3289,6 @@ Dmitri Chklovskii...
 
 Inspired by online convex optimization (OCO)
 (Zinkevich, 2003, Dar & Feder, 2011) we derive a robust estimation algorithm by balancing two terms: e...
-
-
---- Page 70 ---
 
 I-9 – I-10
 The resulting algorithm is an integrator followed by threshold-linear function.
@@ -3620,16 +3353,12 @@ A non-parametric Bayesian prior for causal inference of auditory streaming
 Ulrik Beierholm
 Tim Yates
 University of Birmingham
-BEIERH@GMAIL.COM
 T.A....
 
 recognition or understanding of speech.
 
 Such perceptual grouping of sequential auditory stimuli has traditionally been modeled using
 a mechanistic approach (e.g.
-
-
---- Page 71 ---
 
 The model uses a non-parametric prior, the
 Chinese Restaurant Process, so that increased complexity of the data does not necessitate more parameter...
@@ -3697,12 +3426,8 @@ enough to allow any discrete s...
 We propose that this mechanism is a general
 feature of perceptual organizing of stimuli.
 
-2277@COLUMBIA.EDU
 A current challenge in systems neuroscience is to understand how networks of neurons process and encode sensory
 information.
-
-
---- Page 72 ---
 
 Spike-train correlations between simultaneously recorded neurons
 were then measured.
@@ -3730,7 +3455,6 @@ In this work we study whether variance
 in neuronal circuits is compensated for within neurons themselves, or on the network level via modulation of...
 
 L.UTEXAS.EDU
-HUK@UTEXAS.EDU
 Over 3 decades of research have elucidated how the primate brain encodes visual motion and have suggested
 how later sta...
 
@@ -3761,8 +3485,6 @@ Compensation for neuronal circuit variability
 Tilman Kispersky
 Eve Marder
 Brandeis University
-TILMAN@BRANDEIS.EDU
-MARDER@BRANDEIS.EDU
 Neuronal vari...
 
 Precise characterization of multiple LIP neurons in relation to stimulus
@@ -3785,9 +3507,6 @@ and neuron(s) within individual experimental sessions.
 
 Populations differed in action potential width (RS>FS), firing rates (FS>RS), latencies (RS>FS), and
 response variability across trials (RS>FS).
-
-
---- Page 73 ---
 
 I-15 – I-16
 weighted the beginning of the trial more than the end.
@@ -3845,9 +3564,6 @@ Alexandra Golby 3
 Joseph Madsen 4
 Gabriel Kreiman 2
 1 Boston Children’s H...
-
-
---- Page 74 ---
 
 We sought to examine where, when and how target detection modulates
 the responses during visual shape recognition in the human brain.
@@ -3927,11 +3643,6 @@ search and goal-directed recogn...
 Target-dependent responses were predominantly
 localized in inferior temporal gyrus (19.1%), fusiform gyrus (12.4%), and middle temporal gyrus (12.4%).
 
-
---- Page 75 ---
-
-140@COLUMBIA.EDU
-VPF3@COLUMBIA.EDU
 It has been shown that subjects monitor their choices and preferentially revise initially wrong responses.
 
 These
@@ -3965,8 +3676,6 @@ The joint coding
 of error and difficulty in the same neurons, as well as the presence of error signals in dorso-lateral prefrontal
 rather than medi...
 
-ETRO.BERKES@GOOGLEMAIL.COM
-FISER@BRANDEIS.EDU
 Most computational models of the responses of sensory neurons are based on the information in externa...
 
 by postulating attentional modulations to account for features of the data that
@@ -3993,9 +3702,6 @@ predictions depend primarily on the task structure, not on assumptions about the
 Hence we could derive additional experimentally testable predictions for neuronal correlations,
 variability and performance as the task changes (e.
 
-
-PIETRO.BERKES@GOOGLEMAIL.COM
-FISER@BRANDEIS.EDU
 Most computational models of the responses of sensory neurons are based on the information in exte...
 
 Individual FEF neurons code both task difficulty and an internally generated
@@ -4014,9 +3720,6 @@ Jozsef Fiser 2
 
 Extrasensory information and top-down connections are usually incorporated
 on a post-hoc basis only, e.g.
-
-
---- Page 76 ---
 
 Model-free reinforcement learning predicts attentional selection during
 foraging in the macaque
@@ -4057,16 +3760,11 @@ The model-free RL suggests that attentional control emerges from a strong
 interaction between feature values operating as inputs and a stochastic c...
 
 VS.ROCHESTER.EDU
-ALEX@CVS.ROCHESTER.EDU
 Responses of individual neurons in the brain are often significantly predictive of behavior in discriminati...
 
 This is surprising because the task-relevant sensory information is distributed across many neurons, so one
 expects any single neuron to make a tin...
 
-D@YORKU.CA
-DKAPING@YORKU.CA
-SEVERLIN@UWO.CA
-THIWOM@YORKU.CA
 The deployment of top-down attention is frequently studied in cued tasks where attentio...
 
 Two macaques performed a
@@ -4090,9 +3788,6 @@ Past resolutions of this paradox
 
 We analyzed monkeys’ behavior by applying model-free and modelbased
 reinforcement learning (RL).
-
-
---- Page 77 ---
 
 recognized that correlations strongly restrict the information content of neural populations, so each neuron is
 predictive of behavior while multip...
@@ -4162,11 +3857,6 @@ Zachary F.
 Mainen 1
 1 Champalimaud Neuroscience Programme
 2 Cold Spring Harbor Laboratory
-EDEWITT@NEURO.FCHAMPALIMAUD.ORG
-ANDRE.MENDONCA@NEURO.FCHAMPALIMAUD.O...
-
-
---- Page 78 ---
 
 A model of interactive effects of learning and choice incentive in the
 striatal dopamine system
@@ -4235,9 +3925,6 @@ have been documented in a number of psychiatric disorders (e.g.
 
 OCD, schizophrenia and autism).
 
-
---- Page 79 ---
-
 I-25 – I-26
 a four-epoch strategy, where they sequentially persevere, suppress, generalize and refine their responses to
 acoustic signals.
@@ -4299,13 +3986,9 @@ JOH...
 
 Moses Lee 1 MLEE@GALLO.UCSF.EDU
 Lunghao Tai 1
-LTAI@GALLO.UCSF.EDU
 Antonello Bonci 2
-ANTONELLO.BONCI@NIH.GOV
 Linda Wilbrecht 1,3
-WILBRECHT@BERKELEY....
 
-GIDON.FELSEN@UCDENVER.EDU
 Accrued neurophysiological evidence in rat, cat, and non-human primate has identified a network of brain areas
 that contr...
 
@@ -4317,9 +4000,6 @@ In constantly changing environments, animals adaptively select and evaluate acti
 
 We showed that transient cell-type specific stimulation in dorsal and ventral striatum make distinct
 contributions to action selection and outcome ...
-
-
---- Page 80 ---
 
 I-27 – I-28
 Optogenetic stimulation was directed to D1- or D2-receptor expressing neurons of the dorsomedial striatum and
@@ -4392,7 +4072,6 @@ Beyond Barlow: a Bayesian theory of efficient neural coding
 Jonathan W Pillow
 Il M Park
 University of Texas at Austin
-PILLOW@MAIL.UTEXAS.EDU
 MEMMIN...
 
 This idea has provided
@@ -4404,9 +4083,6 @@ effective in a time window just prior to and during early movement initiation an
 
 onment typically generates a visual flow field with translation components and rotations
 about the three principal axes.
-
-
---- Page 81 ---
 
 More recent work has focused on "Bayesian" theories of
 neural coding, which regard neural responses as encoding a posterior distribution over some ...
@@ -4471,7 +4147,6 @@ Stefano Panzeri 4
 Nicolas Brunel 5
 1 ISI Foundation
 2 Istituto Italiano di Tecnologia, Genoa
-BARBIERIFRANCESC@GMAIL.COM
 ALBERTO.MAZZON...
 
 I-29 – I-30
@@ -4486,7 +4161,6 @@ encodings
 Todd Hudson
 Michael Landy
 New York University
-HUDSON@CNS.NYU.EDU
 ...
 
 ictions for these two coding systems while keeping the task, biomechanics, and sensory inputs
@@ -4494,9 +4168,6 @@ constant.
 
 al, unperturbed reaches are consistent with these two
 encodings (Hudson & Landy, 2012a).
-
-
---- Page 82 ---
 
 recorded LFPs and spiking activity in the primary visual cortex of
 anaesthetized macaques presented with naturalistic movies and found that the pow...
@@ -4570,9 +4241,6 @@ Timothy Gardner 3
 
 y described by continuous contours in the time-frequency (TF) plane, but
 standardăTF methods disassociate continuous structures intoădiscrete eleme...
-
-
---- Page 83 ---
 
 Heterogeneity increases information transmission of neuronal populations
 Eric Hunsberger
@@ -4651,9 +4319,6 @@ responses are important for population coding, one needs a performance measure.
 Simulated populations of size 200-300 reach direction discrimination
 thresholds that are consistent with behavioral data.
 
-
---- Page 84 ---
-
 The role of Inhibitory STDP in disynaptic feedforward circuits
 Florence Kleberg 1
 Matthieu Gilson 2
@@ -4696,7 +4361,6 @@ Rapid development of feed forward inhibition drives emergence of the
 alert cortical state
 Matthew Colonnese
 George Washington University
-COLONNESE@...
 
 We have shown that human preterm infants and pre-eye opening
 rats undergo a rapid maturation of network states just before the onset of visual expe...
@@ -4743,18 +4407,12 @@ ke trains with temporal correlations are believed to be related to sensory and c
 on of appropriate cortical network states is a key regulator of perception and plasticity, but their role
 during development is poorly characterized.
 
-
---- Page 85 ---
-
 Pnevmatikakis
 Josh Merel
 Ken Miller
 Liam Paninski
 Randy Bruno
 Columbia University
-AR2676@COLUMBIA.EDU
-EFTYCHIOS@STAT.COLUMBIA.EDU
-JSM2183@COLUMBIA....
 
 Additionally, most researchers rely on simple single-whisker laboratory stimuli for receptive
 field mapping, which are neither ethological nor capa...
@@ -4780,8 +4438,6 @@ features encoded ...
 
 R
 YU K519@KAIST.AC.KR
-YSL0142@KAIST.AC.KR
-CHRISTOPHER.D.FIORILLO@GMAIL.COM
 The efficient coding hypothesis (Barlow, 1961) proposes that to maximize...
 
 Application of these principles to the
@@ -4804,8 +4460,6 @@ Laminar differences in receptive fields measured by reverse correlation
 of intracellular recordings.
 
 .COLUMBIA.EDU
-LIAM@STAT.COLUMBIA.EDU
-RANDYBRUNO@COLUMBIA.EDU
 Our knowledge of receptive fields and sensory transformations in rodent barrel cortex ...
 
 Firing rates of neurons in S1 can be low, making reverse correlation of high-dimensional
@@ -4823,12 +4477,8 @@ HONG...
 Alejandro Ramirez
 Eftychios A.
 
-
 model (of the form discussed in Ahrens et al, 2008) provided an effective and parsimonious representation of the
 responses.
-
-
---- Page 86 ---
 
 We found that following hyperpolarization to -80 mV for up to 800 ms
 by a real or artificial chloride conductance, the I-O relation gradually recov...
@@ -4882,12 +4532,6 @@ mV to recreate this natural 2:1 I-O relation.
 This allows us to construct testable
 predictions: particular subsets of T4, T5 neurons should be activated by inputs of particular contrast.
 
-
---- Page 87 ---
-
-STIAN.POZZORINI@EPFL.CH
-OLIVIER.HAGENS@EPFL.CH
-WULFRAM.GERSTNER@EPFL.CH
 In the field of computational neuroscience, it is of crucial importance to ...
 
 In the last years, many studies have demonstrated the ability
@@ -4921,18 +4565,11 @@ spike-time prediction is improved.
 More importantly, the precise shape of the nonlinear coupling extracted from
 the experimental data, accounts for both the saturation and the noise ...
 
-MMER@ME.COM
-RB21@COLUMBIA.EDU
-CAM4@COLUMBIA.EDU
-RANDYBRUNO@COLUMBIA.EDU
 In the absence of synaptic depression, individual thalamocortical (TC) syna...
 
 To test this hypothesis we developed a
 high-throughput light microscopy method to map the locations of putative TC synapses across a complete dendr...
 
-ORINI@EPFL.CH
-OLIVIER.HAGENS@EPFL.CH
-WULFRAM.GERSTNER@EPFL.CH
 In the field of computational neuroscience, it is of crucial importance to dispose of...
 
 In a rate-based framework, individual neurons are often characterized by f-I curves: functions that
@@ -4954,9 +4591,6 @@ Olivier Hage...
 One possible mechanism for this difference is a bias in
 how TC and CC synapses are spatially distributed along L4 dendrites.
 
-
---- Page 88 ---
-
 As hypothesized, we found that TC synapses are on average more proximal
 to the soma than CC synapses.
 
@@ -4977,7 +4611,6 @@ An alternative mechanism must account for the strong influence of thalamic activ
 A plasticity mechanism for the robustness of the oculomotor integrator
 Pedro Goncalves
 University College, London
-PEDROG@GATSBY.UCL.AC.UK
 The oculo...
 
 Experimentally, it has been shown that neurons in the oculomotor integrator have firing
@@ -5037,14 +4670,10 @@ Robust formation of continuous attractor networks
 Daniel Robles-Llana
 Ila Fiete
 University of Texas at Austin
-DANIEL.ROBLESLLANA@GMAIL.COM
 ILAFIETE...
 
 um of persistent activity states, are a theoretical
 cornerstone for understanding how the brain might temporarily store, manipulate, and integrate ...
-
-
---- Page 89 ---
 
 I-43 – I-44
 network, necessary for the network to maintain a continuous set of variables (3).
@@ -5111,9 +4740,6 @@ Larry Abbott 1
 1 Columbia University
 2 Hebrew University
 3 The Hebrew Univ...
-
-
---- Page 90 ---
 
 We study the effect of this organization on network dynamics using randomly
 connected networks of firing-rate units that include self-coupling terms.
@@ -5192,9 +4818,6 @@ We show that simple
 statistical models (penalized linear regression) can accurately predict features of a neuron’s electrophysiological
 phenotype g...
 
-
---- Page 91 ---
-
 Traveling waves of the hippocampal theta rhythm encode rat position
 I-46 – I-47
 Gautam Agarwal 1,2
@@ -5237,9 +4860,6 @@ that the multi-electrode LFP can provide a rich behavioral readout.
 Our analysis approach may also be relevant
 for identifying the features encoded by other brain structures with prominent oscillations, such as the ...
 
-KHAB@PRINCETON.EDU
-DWTANK@PRINCETON.EDU
-ILAFIETE@MAIL.CLM.UTEXAS.EDU
 Since the discovery of the striking activity of grid cells, the question of me...
 
 Briefly, lateral
@@ -5272,9 +4892,6 @@ One of two dominant models is based on 2D continuous attractor dynamics in recur
 groups of neurons.
 
 Its structure varies richly in both space and time.
-
-
---- Page 92 ---
 
 I-48 – I-49
 inconsistent with attractor dynamics: while attractor dynamics force cells to maintain fixed response relationships
@@ -5343,9 +4960,6 @@ It is not clear of what benefit is this multiscale
 
 by external landmarks.
 
-
---- Page 93 ---
-
 We
 demonstrate that the multiscale structure arises naturally in a model of place-cell-based computation which generates
 optimal trajectories in fo...
@@ -5378,7 +4992,6 @@ Jeffrey Markowitz
 Gregory Guitchounts
 Timothy Gardner
 Boston University
-JMARKOW@CNS.BU.ED...
 
 The fundamental time-scale of the synfire chain is the time-scale of an individual link
 in the chain.ă In songbirds, sparse, stereotyped bursts of ...
@@ -5407,19 +5020,13 @@ MRC Institute of Hearing R...
 Signal detection theory (SDT) enables one to quantify this ability in terms of sensitivity (dprime)
 and bias.
 
-HYG@BU.EDU
 Synfire theories demonstrate that redundant, feedforward chains of neurons can stably produce temporal sequences
 with high precision.
 
-ROBERTM@IHR.MRC.AC.UK
-CHRIS@IHR.MRC.AC.UK
 The ability accurately to detect and discriminate stimuli despite uncertain sensory evidence is essential...
 
 To account for bias, SDT posits a criterion, which is applied to a random decision variable
 COSYNE 2013 73
-
-
---- Page 94 ---
 
 However, experiments examining this assumption
 demonstrate that the criterion is influenced by the history of stimulus levels and responses.
@@ -5492,9 +5099,6 @@ of excitatory ‘sound’ neurons projects...
 I-52
 combining stimulus level and internal noise.
 
-
---- Page 95 ---
-
 th distractors and background noises that cause
 difficulties in discerning the presence of a target stimulus.
 
@@ -5556,7 +5160,6 @@ regarded as encodings of a novel object relative to the principal components of 
 fami...
 
 ASU.EDU
-XIAOQIN.WANG@JHU.EDU
 In a natural environment, sensory signals are often mixed with distractors and background noises that cause
 difficulti...
 
@@ -5567,9 +5170,6 @@ Importantly, target-like and noise-like firing patterns extended to both excitat
 activity.
 
 Freiwald and Tsao 2010).
-
-
---- Page 96 ---
 
  in position, size, pose, lighting, occlusion, etc, while still containing the same highlevel
 content.
@@ -5613,10 +5213,6 @@ Ha Hong
 Ethan Solomon
 James DiCarlo
 Massachusetts Institute of Technology
-YAMINS@MIT.EDU
-HAHONG@MIT.EDU
-ESOLOMON@MIT.EDU
-DICARLO@MIT....
 
 We first constructed a large parameter set of hierarchical feedforward computational
 models, encompassing a variety of mechanisms that have shown p...
@@ -5629,9 +5225,6 @@ is due to learning or simple developmental programmes.
 
 Here we describe models that perform substantially closer to human levels on a hard object recognition
 task, and in doing so, naturally discover re...
-
-
---- Page 97 ---
 
 I-57 – I-58
 models (Schneidman et al., Nature 2006) that control not only for the effects of single unit firing rates, but also for
@@ -5711,9 +5304,6 @@ reinforcement feedback.
 By modulating MSN activity and learning, TANs improved probabilistic reversal learning
 but with a tradeoff: long TAN pauses result in better asympt...
 
-
---- Page 98 ---
-
  features, regardless
 of previous experience, would be encoded by at least the low-information immature neuron population.
 
@@ -5737,7 +5327,6 @@ DG is doing in the global hippocampus circuit during memory formation.
 A not so bad tradeoff: perception and generalization of aversive memories
 Rony Paz
 Weizmann Institute
-RONY.PAZ@WEIZMANN.AC.IL
 Dangerous stimuli sho...
 
 The most efficient way to activate a fightor-flight
@@ -5777,9 +5366,6 @@ behavior, yet can underlie some abno...
 Sharpee 2,1
 1 University of California, San Diego
 2 Salk Institute for Biological Studies
-A2CALHO@UCSD.EDU
-SCHALASANI@SALK.EDU
-SHARPEE@SALK.EDU
 In ...
 
 We first tested this using psychophysics,
@@ -5787,9 +5373,6 @@ conditioning tones to odors, and found that in contrast to common improvement in
 
 Next, we tested secondary-reinforcers, and found that monetary-loss also results in perceptual deterioration and
 less sensitivity.
-
-
---- Page 99 ---
 
 have found that the number of turns and search strategy is dependent upon the animal’s prior experience with
 food, with experience of a larger food...
@@ -5857,9 +5440,6 @@ These results hold for both excitatory and inhibitory synapses.
 The symmetry in the
 learning dynamics of excitatory and inhibitory synapses is discussed.
 
-
---- Page 100 ---
-
 Quantifying representational and dynamical structure in large neural
 datasets
 Jeffrey Seely 1
@@ -5918,9 +5498,6 @@ umbia University
 Our datasets consist of firing rate values indexed by neuron, condition (stimulus), and
 time.
 
-
---- Page 101 ---
-
 I-64
 3 Department of Neurology and Functional N
 4 The Hebrew University of Jerusalem
@@ -5949,9 +5526,6 @@ suggests that the human SMA may be rapidly switching from coding the direction o
 speed or other aspects of movement.
 
 , BMI
-GJE.HENNEQUIN@GMAIL.COM
-TIMVOGELS@GMAIL.COM
-WULFRAM.GERSTNER@EPFL.CH
 The generation of motor patterns has been the focus of several recent ex...
 
 Weakly coupled networks cannot produce the substantial
@@ -6001,9 +5575,6 @@ this phenomenon in rate models of cortical dynamics.
 
 Surprisingly, inhibition-stabilized circuits connect several previously disparate
 aspects of balanced cortical dynamics.
-
-
---- Page 102 ---
 
 Eye movements depend on the intrinsic reward structure in a natural
 navigation task
@@ -6069,9 +5640,6 @@ Mario Negrello 2
 Erik De Schutter 1
 1 Okinawa Insti...
 
-
---- Page 103 ---
-
 I-67 – I-68
 temporal information, other than the rate, can be used for information coding (De Schutter and Steuber, 2009).
 
@@ -6136,9 +5704,6 @@ organizes as neuronal avalanches and is well described by a...
 We showed that weak electric fields can modulate in-vitro hippocampal
 gamma oscillations in power and frequency, and that spiking activity can be e...
 
-
---- Page 104 ---
-
 Equally striking is the observation that slow-wave oscillation during human sleep can be entrained by oscillating
 currents that may polarize cells ...
 
@@ -6164,9 +5729,6 @@ Summarizing, we provide a detailed quantitative description of how weak electric
 lead to significant network effects, includi...
 
 DU
-JDVICTO@MED.CORNELL.EDU
-GASPER.TKACIK@IST.AC.AT
-VIJAY@PHYSICS.UPENN.EDU
 The regularities of natural signals are a starting point for understandi...
 
 the center-surround receptive fields of retinal ganglion cells.
@@ -6235,9 +5797,6 @@ e.g.
 To test this idea we focused
 on local image statistics: correlations between two, three, and four adjacent pixels within a 2x2 square.
 
-
---- Page 105 ---
-
 Alterations to the environment can happen at many timescales,
 from very transient to semi-permanent.
 
@@ -6303,9 +5862,6 @@ Shan Shen
 Ronald Van den Berg
 Wei Ji Ma
 Baylor College of Medicine
-SSHAN@CNS.BCM.EDU
-RB2@BCM.EDU
-WJMA@BCM.EDU
 Re...
 
 Models of
@@ -6319,9 +5875,6 @@ memory studies (3-5).
 
 ability in the number
 of items across trials, the presence of distractors, and variability of the distractors.
-
-
---- Page 106 ---
 
 These results suggest that variability in precision is a consequence of the processing of variable sensory
 context.
@@ -6393,9 +5946,6 @@ For humans, numerical ratings of perceived intensity decreased both with odor
 ghly dynamic stimuli in the natural environment as it extracts information and forms sensory
 percepts.
 
-
---- Page 107 ---
-
 In addition they became less reliable across
 trials after the first sniff.
 
@@ -6415,8 +5965,6 @@ How is duration information from multiple sensory sources combined
 Mingbo Cai
 David Eagleman
 Baylor College of Medicine
-MINGBO.CAI@GMAIL.COM
-DAVID@...
 
 Objects of different temporal
 frequencies often appear simultaneously in the environment, providing conflicting information about duration.
@@ -6474,9 +6022,6 @@ dilution and across successive sniffs of a constant odor source.
 Duration of H was perceived longer than
 LH, consistent with a Bayesian cue integration model.
 
-
---- Page 108 ---
-
 I-76
 to the basin boundaries, implying smaller basins in the compact phase space and a deeper pattern reservoir that
 more finely partitions the inp...
@@ -6502,9 +6047,6 @@ categorizing and separating inputs ...
 
 Sabes
 University of California, San Francisco
-MDADARLA@PHY.UCSF.EDU
-JOEYO@PHY.UCSF.EDU
-SABES@PHY.UCSF.EDU
 Efforts to sensorize neural prostheses ha...
 
 Ideally, this information could substitute for or be integrated
@@ -6538,9 +6080,6 @@ approach to artificial sensory feedback for neural prostheses.
 
 Multisensory integration of vision and intracortical microstimulation for
 sensory feedback.
-
-
---- Page 109 ---
 
 Predicting V1 neural responses to natural movies using the shift-invariant
 bispectrum
@@ -6602,9 +6141,6 @@ Alan Litke 6
 1 New York University
 2 Zilkha Neurogenetic Institute, USC
 3 Salk Institute for Bi...
-
-
---- Page 110 ---
 
 For
 example, in the primate retina, several types of retinal ganglion cells (RGCs) exhibit nonlinear responses to
@@ -6688,10 +6224,6 @@ Facilitation exhibited a
 relatively short latency, followed by orientation-untuned suppression that was slightly delayed and an orientationtuned
 su...
 
-
---- Page 111 ---
-
-ABRIEL.KREIMAN@CHILDRENS.HARVARD.EDU
 RICHARD BORN@HMS.HARVARD.EDU
 How does the convergence of synaptic input from different cortical areas contribu...
 
@@ -6755,7 +6287,6 @@ Alexander Huk 2
 Adam Kohn 1
 1 Albert Einstein College of Medicine
 2 University of Texas at Austin
-CZUBA@UTEXA...
 
 We measured responses to a full matrix of monocular and binocular motion conditions
 using drifting sinusoidal gratings.
@@ -6768,9 +6299,6 @@ Gabriel Krei...
 
 bject moving directly toward or away from the observer will generate equal and opposite horizontal motion in the
 two eyes.
-
-
---- Page 112 ---
 
 I-82 – I-83
 Our data also provide a promising framework for exploring how cortical neurons combine well-defined signals for
@@ -6835,9 +6363,6 @@ However, a single static filter cannot account for the stage-wise
 We demonstrate a novel statistical method
 to uncover significant features of multineuronal activity.
 
-
---- Page 113 ---
-
 I-84 – I-85
 structure of the visual pathway and the adaptation recorded in the LGN in response to variations in natural environments
 experienced by...
@@ -6873,11 +6398,8 @@ of network activity.
 
 James Cotton RCOTTON@CNS.BCM.EDU
 Emmanouil Froudarakis
-EFROUD@CNS.BCM.EDU
 Peter Saggau
-PETER@CNS.BCM.EDU
 Andreas Tolias
-ATOLIAS@CNS.BCM.EDU
 Baylor ...
 
 To date, the efforts to characterize the structure of population activity
@@ -6918,17 +6440,11 @@ Niven 2
 Simon Laughlin 1
 1 University of Cambridge
 2 University of Sussex
-NIKALRAS@YAHOO.DE
-JEN23@SUSSEX.AC.UK
-SL104@CAM.AC.UK
 COSYNE 2013 93
 
 Energy and Information in insect photoreceptors
 Nikon Rasumov 1
 Jeremy E.
-
-
---- Page 114 ---
 
 To this end, we combine intracellular recordings
 with an RC-circuit model of the blowfly and desert locust photoreceptor.
@@ -7004,9 +6520,6 @@ to determine a complete set of biophysical properties in each photoreceptor and 
 This is on one hand due to local minima in non-convex
 models, necessitating clever optimization schemes or hard-coded nonlinear features that need ...
 
-
---- Page 115 ---
-
 Humans can rapidly recognize a multitude of objects despite differences in their appearance.
 
 The neural mechanisms
@@ -7069,8 +6582,6 @@ Minjoon Kouh 1
 John Reynolds 1
 1 Salk Institute for Biological Studies
 2 University of California, San Diego
-SHARPEE@SALK.EDU
-MKOUH@DRE...
 
 Multi-stability in motion perception combines multiple underlying neural
 mechanisms
@@ -7080,14 +6591,7 @@ Pierre Kornprobst 3
 Guillaume S ...
 
 CNRS/Aix-Marseille Université
-ANDREW.MESO@UNIV-AMU.FR
-JAMES.RANKIN@INRIA.FR
-PIERRE.KORNPROBST@INRIA.FR
-GUILLAUME.MASSON@UNIV-AMU.FR
 Multi-stable pe...
-
-
---- Page 116 ---
 
 I-89 – I-90
 of the computed direction of smooth eye movements during the task.
@@ -7109,7 +6613,6 @@ Ming Hu 2
 Valentin Dragoi 2
 1 University of Texas
 2 University of Texas, Houston
-NEDA.SHAHIDI@UTH.TMC.EDU
 ARIANA.R.A...
 
 To examine
@@ -7144,10 +6647,6 @@ Our results suggest that changes in synchronous
 firing even in primary sensory areas can either contribute to, or reflect higher order perceptual p...
 
 a
-GAUTAM@UVIC.CA
-DSCHWAB@PRINCETON.EDU
-STUT@DAL.CA
-VIJAY@PHYSICS.UPENN.EDU
 The slow transduction of light by rods and cones in the retina introduce...
 
 During the 30-150 ms response latency of ganglion cells (retinal projection neurons), a
@@ -7167,12 +6666,7 @@ Vijay Balasubramanian 3
 We recorded
 more than 150 single units and local field potentials with laminar probes from two monkeys (Macaca mulatta).
 
-STUT@DAL.CA
-VIJAY@PHYSICS.UPENN.EDU
 The slow transduction of light by rods and cones in the retina introduces unavoidable spatial lags as images mo...
-
-
---- Page 117 ---
 
 Here, we describe a neural circuit in the retina with such capabilities.
 
@@ -7238,10 +6732,6 @@ David B.
 Burkitt 1
 1 University of Melbourne
 2 RIKEN Brain Science Institute
-ROBKERR87@GMAIL.COM
-GRAYDEN@UNIMELB.EDU.AU
-DOREEN.THOMAS@UNIMELB.EDU.AU
-GILSON@...
 
 An analytical treatment and numerical
 simulations demonstrated that lag normalization arises as a collective effect.
@@ -7249,10 +6739,6 @@ simulations demonstrated that lag normalization arises as a collective effect.
 We compare it to classical RSTDP and use numerical simulations
 with leaky integrate-and-fire (LIF) neuron models to support our findings.
 
-
---- Page 118 ---
-
-SB@WASHINGTON.EDU
 One approach employed in connectomics is to characterize the frequencies of small connection patterns, or motifs,
 repeated multin...
 
@@ -7314,7 +6800,6 @@ We choose this measure
 because correlations in spiking activity have been shown to impact population coding and signal transmission (5;
 6; 7), cf.
 
-HENS@NEURO.FCHAMPALIMAUD.ORG
 Firing rate tuning curves come in many shapes and sizes, from bump-shaped to sigmoidal, from sharply peaked
 to broad.
 
@@ -7324,9 +6809,6 @@ given function, such as eye position representation or orienta...
 Neural populations
 optimised to represent angular variables such as orientation have bump-shaped tuning curves and those
 optimised to represent lin...
-
-
---- Page 119 ---
 
 These intriguing predictions require an underlying spiking model.
 
@@ -7364,7 +6846,6 @@ Associative memory encoding in bump attractor networks
 Vladimir Itskov
 Carina Curto
 University of Nebraska - Lincoln
-VLADIMIR.ITSKOV@UNL.EDU
 CCURTO...
 
 The spatial navigation function, as manifested by place cell activity,
@@ -7402,9 +6883,6 @@ of a bump attractor network.
 
 It is implicated in learning and memory,
 but it is also critical for spatial navigation.
-
-
---- Page 120 ---
 
 es of a given
 variable (e.g., depth) to obtain a more accurate estimate of the variable.
@@ -7477,9 +6955,6 @@ model which tracks changes of ionic co...
 This results in a persistent burst
 of APs likely to provoke cell death (Figure 1).
 
-
---- Page 121 ---
-
 However, it is unclear how to accurately characterize the statistical properties of both the sub-threshold
 membrane potential and the spike timings.
 
@@ -7500,8 +6975,6 @@ The resulting model parameters are used to
 generate artificial neuronal data which are very similar to the experimental one.
 
 ience Studies
-FC12@QUEENSU.CA
-STEVE.SCOTT@QUEENSU.CA
 It is well known that the brain relies on predictive processes to compensate for neural transm...
 
 However, internal prediction cannot anticipate
@@ -7540,15 +7013,8 @@ Adaptive gaussian poisson process: a model for in vivo neuronal dynamics
 Simone Carlo Surace
 Jean-Pascal Pfister
 University of Bern
-SURACE@PYL.UNIB...
-
-
---- Page 122 ---
 
 Neuroscience
-RAINER@NLD.DS.MPG.DE
-MONTE@NLD.DS.MPG.DE
-FRED@NLD.DS.MPG.DE
 The prevailing explanation for the irregularity of spike sequences in the ...
 
 Nevertheless its statistical properties
@@ -7623,8 +7089,6 @@ now longer than ever
 Marcus Benna
 Stefano Fusi
 Columbia University
-MKB2162@COLUMBIA.EDU
-SF2237@COLUMBIA.EDU
 Every time we store a new memory, we mo...
 
 It couples variables that represent biochemical processes
@@ -7640,10 +7104,6 @@ Fred Wolf 1
 This decay can naturally and parsimoniously be accomplished by
 intrasynaptic dynamics resembling a diffusion process.
 
-
---- Page 123 ---
-
-NI@GMAIL.COM
 When searching for a given object in a visual scene, how does the brain decide where to look next Current
 psychological theories of vi...
 
@@ -7721,9 +7181,6 @@ ion by corticocortical feedback has been observed in many cortical regions and b
 esulting in a multiplicative
 relationship between output firing rates with and without modulation.
 
-
---- Page 124 ---
-
 II-4 – II-5
 ulated the model on Neurogrid (Silver, Boahen, Grillner, Kopell, & Olsen, 2007) and found that top-down feedback
 onto NMDA synapses cou...
@@ -7779,7 +7236,6 @@ circuits
 Alessandro Ticchi
 Aldo Faisal
 Imperial College London
-A.TICCHI12@IMP...
 
 Here we show how wiring anatomy and local synaptic learning rules can work together with molecular
 sources of noise enabling populations of neurons...
@@ -7798,14 +7254,10 @@ Results showed a systematic dependence of dynamics on
 cortical area and layer.
 
 NELL.EDU
-JDVICTO@MED.CORNELL.EDU
 Extraction of local features (e.g., edges and lines) and surface properties are important first steps in extractin...
 
 V2 latencies
 were generally longer than V1 latencies, and more dispersed.
-
-
---- Page 125 ---
 
 Our model simulations shows a population of 20 stochastic neurons and
 demonstrate the 3 above features, by a) learning sensory tuning curves for th...
@@ -7858,14 +7310,11 @@ correspondence with the statistical properties of the environment optimally.
 
 Adaptive estimation of firing rate maps under super-Poisson variability
 Mijung Park 1
-MJPARK@MAIL.UTEXAS.EDU
 J.
 
 Patrick Weller JPWELLER@UW.EDU
 Gregory Horwitz 2
-GHORWITZ@U.WASHINGTON.EDU
 Jonathan W Pillow 1
-PILLOW@MAIL.UTEXAS.EDU
 1 University of Texas at Aust...
 
 Although this approach offers substantial improvements relative to randomized designs, it may perform
@@ -7889,9 +7338,6 @@ to transform data through multiple la...
 dio processing,
 speech recognition, natural language processing, robotics, and information retrieval.
 
-
---- Page 126 ---
-
 II-8 – II-9
 nonlinear properties of DAL frameworks also offer the neuroscience community with promising models of neural
 processing within the sens...
@@ -7914,7 +7360,6 @@ James Trousdale
 Sam Carroll
 Kresimir Josic
 University of Houston
-JRTROUSD@MATH.UH.EDU
 SRCARRO...
 
 Both
@@ -7971,12 +7416,7 @@ Kristina Simmons 2
 Jason Prentice 1
 Vijay Bal...
 
-ASONSP@PRINCETON.EDU
-VIJAY@PHYSICS.UPENN.EDU
 It is challenging to discover and model patterns of correlation in large-scale neural recordings becau...
-
-
---- Page 127 ---
 
 of possible correlated subsets grows exponentially with the number of neurons.
 
@@ -8043,7 +7483,6 @@ responding to stimulus ensembles with widely differing sp...
 
 Alex Cayco-Gajic CAYCOGAJIC@GMAIL.COM
 Eric Shea-Brown
-ETSB@WASHINGTON.EDU
 University of Washington
 Neural populations often show correlated activit...
 
@@ -8060,13 +7499,9 @@ scale-free, full-field flicker) and found surprisingly invariant pairwise correl
 Dendritic nonlinearities shape beyond-pairwise correlations and improve
 (spiking) population coding
 Joel Zylberberg
-JOELZY@UW.EDU
 N.
 
 (2010)) with parameterized pairwise- and higher-order interactions.
-
-
---- Page 128 ---
 
 The perils of inferring information from correlations
 Jeffrey Beck 1
@@ -8110,8 +7545,6 @@ record simultaneously from a large population, and di...
 Decoding accuracy
 can then be easily translated into Fisher information.
 
-I@EPFL.CH
-WULFRAM.GERSTNER@EPFL.CH
 Firing rate adaptation is ubiquitous in the cortex, however its functional role remains unclear.
 
 Combining in-vitro recordings
@@ -8137,9 +7570,6 @@ Wulfram Gerstner 1
 
 Our results show that both adaptation processes
 last for more than 20 seconds and decay over multiple time scales following a power-law.
-
-
---- Page 129 ---
 
 Theory of higher-order correlations n neural network with columnar
 structure
@@ -8182,7 +7612,6 @@ and synchroni...
 We expect our study to promote theoretical studies on how structured interaction affects higher-order correlated
 neural activity and information pr...
 
-L@MAIL.CPS.UTEXAS.EDU
 Understanding how perceptual decisions are formed in the brain is a long-standing goal of systems neuroscience.
 
 Previous research in monkeys has found neural activity that correlates with decisions as early as primary sensory
@@ -8208,13 +7637,7 @@ University of ...
 Our results are consistent with previously reported observations of
 weak single-neuron choice-related signals, and weak inter-neuronal correlations.
 
-ICHELSON@UTEXAS.EDU
-PILLOW@MAIL.UTEXAS.EDU
-EYAL@MAIL.CPS.UTEXAS.EDU
 Understanding how perceptual decisions are formed in the brain is a long-standi...
-
-
---- Page 130 ---
 
 Consistent with primate
 studies, we find that in both areas, neural firing rates gradually change over time in this type of task, with the
@@ -8263,15 +7686,11 @@ John Pearson
 Michael Platt
 Duke Univers...
 
-
---- Page 131 ---
-
 Steeve Laquitaine 1
 Justin Gardner 2
 1 Riken BSI
 2 Gardner Research Unit
 STEEVE LAQUITAINE@MSN.COM
-JUSTIN@BRAIN.RIKEN.JP
 How well can humans exploi...
 
 For instance, subjects may bias sensory estimates towards the best
@@ -8337,9 +7756,6 @@ about how accurately priors are represented.
 
 2) subjects
 used only the mean of the prior 3) subjects used both the mean and the uncertainty of the prior.
-
-
---- Page 132 ---
 
 II-19 – II-20
 flow of learned probabilistic structures and the balance between competitive and homogenizing forces dictates a
@@ -8408,7 +7824,6 @@ To evaluate the
 Controllability and resource-rational planning
 Falk Lieder
 University of Zurich
-FALK.LIEDER@GMAIL.COM
 Learned helplessness experiments involving co...
 
 Normative models of decision
@@ -8421,9 +7836,6 @@ During movement, 66% of neurons were strongly direction selective.
 
 This joint problem can
 itself be cast as a MDP [3], and its optimal solution respects computational constraints by design.
-
-
---- Page 133 ---
 
 II-21 – II-22
 degree of congruence over the course of a trial, we compared the direction selectivity during decision formation
@@ -8499,9 +7911,6 @@ Cali...
 Human behavior was found to be close to Bayes-optimal, for
 example in visual search [1], sameness judgment [2], and change detection [3].
 
-
---- Page 134 ---
-
 II-23
 into a biophysical two-state transition model that allocates control to the model-based and model-free systems in
 a manner proportional to th...
@@ -8569,11 +7978,7 @@ A round of trials consisted of three investment decisions,
 each associated with a state defined by a unique expected reward magnitude and win proba...
 
 .UNI-HAMBURG.DE
-KLAUS.OBERMAYER@MAILBOX.TU-BERLIN.DE
 Comparison of factual and counterfactual outcomes associated with selected and unselected acti...
-
-
---- Page 135 ---
 
 Dynamics of decision and action in rat posterior parietal cortex
 Matthew Kaufman 1
@@ -8653,9 +8058,6 @@ luding
 response saturation, contextual shifts in contrast response curves, and the stimulus-dependent time-course of
 neural responses.
 
-
---- Page 136 ---
-
 II-26 – II-27
 malization of responses at one level of the network reshapes the stimulus selectivity of higher-level neurons.
 
@@ -8666,8 +8068,6 @@ The synaptic sampling hypothesis
 Laurence Aitchison
 Peter Latham
 University College, London
-LAURENCE@GATSBY.UCL.AC.UK
-PEL@GATSBY.UCL.AC.UK
 There is...
 
 The sampling process
@@ -8699,7 +8099,6 @@ enough that experimental corroboration would go a long way toward supporting our
 
 Ozan Koyluoglu OZAN@MAIL.UTEXAS.EDU
 Ila Fiete
-ILAFIETE@MAIL.CLM.UTEXAS.EDU
 University of Texas at Austin
 Population coding refers to a setting wher...
 
@@ -8730,15 +8129,11 @@ can result in potentially much lower distortion, and quantify how distortion sca
 Kuras and
 S.
 
-
---- Page 137 ---
-
 Matching encoding and decoding with spiking neurons
 Fleur Zeldenrust
 Sophie Deneve
 Boris Gutkin
 École Normale Supérieure
-FLEURZELDENRUST@GMAIL.COM
 ...
 
 The model assumes that the output of a neuron is an inhomogeneous Poisson
@@ -8803,9 +8198,6 @@ Jens Kremkow 2
 Jianzhong Jin 2
 Yushi Wang ...
 
-
---- Page 138 ---
-
 II-30 – II-31
 the order of 20 ms.
 
@@ -8816,7 +8208,6 @@ Taken together, these results further suggest the role of thalamic
 synchrony in the emergence of cortical feature selectivity in the visual pathway.
 
 IL.COM
-POIRAZI@IMBB.FORTH.GR
 Proper functioning of working memory involves the expression of stimulus-selective persistent activity in pyramidal
 ne...
 
@@ -8873,9 +8264,6 @@ SID...
 We extended this finding to a stimulus which combines perspective and observer motion
 effects with sinusoidal gratings.
 
-
---- Page 139 ---
-
 We
 introduce a novel error metric computed in the neural state space to assess how well the monkeys learned to use
 the decoder to produce biomimeti...
@@ -8903,7 +8291,6 @@ gain
 Ulf Knoblich
 Jessica Cardin
 Yale University
-ULF.KNOBLICH@YALE.EDU
 JESS...
 
 In addition, distinct sources of inhibition exert different impacts on pyramidal
@@ -8937,9 +8324,6 @@ and were separated between regular-spiking (RS) and fast-spiking (FS) cells base
 ALE.EDU
 Neuronal gain is a measure of neuronal sensitivity to the stimulus and a defining element of the contribution of single
 neurons to network ...
-
-
---- Page 140 ---
 
 II-34 – II-35
 Somatostatin-expressing cells showed the strongest increase in firing, significantly changing the predominant
@@ -8986,8 +8370,6 @@ In vivo dissection of layer 1 inputs in the barrel cortex
 Wanying Zhang
 Randy Bruno
 Columbia University
-WANYING.ZHANG@GMAIL.COM
-RANDYBRUNO@COLUMBIA...
 
 In the rodent barrel cortex (BC), layer 1 contains axons from both
 higher motor and sensory areas of the brain.
@@ -9013,9 +8395,6 @@ Tim P Vogels 3
 In particular, it is of interest under which
 conditions neurons can simultaneously develop stimulus selectivity and a co-tuning of excitatory and i...
 
-
---- Page 141 ---
-
 We found that while activation of POm axons elicits strong EPSPs in all recorded
 L2/3 cells, activation of M1 axons elicit long-lasting IPSPs in mo...
 
@@ -9031,12 +8410,10 @@ with direct sensory inputs (whisker stimulation) in L2/3 pyramidal n...
 Out of the zoo Interneuron subtypes encode specific behavioral variables
 in the cingulate cortex
 Sachin Ranade
-SACHIN.CSHL@GMAIL.COM
 Duda Kvitsiani...
 
 Josh Huang HUANGJ@CSHL.EDU
 Adam Kepecs
-KEPECS@CSHL.EDU
 Cold Spring Harbor Laboratory
 Neurons in prefrontal cortex exhibit large response heterogene...
 
@@ -9079,9 +8456,6 @@ Richard Kempter 4
 random-network models
 and liquid state-machines) assume that such diversity is intrinsic to cortical circuits and provide a computational
 role for ...
-
-
---- Page 142 ---
 
 II-38
 Declarative memories initially depend on the hippocampus.
@@ -9175,15 +8549,10 @@ for each feed-forward neuron.
 Here, we suggest a consolidation mechanism based on an anatomical
 network motif and spike timing-dependent plasticity.
 
-
---- Page 143 ---
-
 Sharpee 1,2
 1 Salk Institute for Biological Studies
 2 University of California, San Diego
 3 Princeton University
-JKAARDAL@UCSD.EDU
-JEFFFITZGERALD@S...
 
 Part of the problem is that many of the dimensionality reduction methods specify features not uniquely,
 but up to a linear combination of them.
@@ -9241,12 +8610,8 @@ anesthesia.
 Surprisingly, this occurred irrespectively of the depth of anesthesia, suggesting that the excitationinhibition
 balance during spontaneous cortical...
 
-LAMPL@WEIZMANN.AC.IL
 The prominent feedback connections between excitatory and inhibitory neurons in the cortex suggest that the
 cortex operates at...
-
-
---- Page 144 ---
 
 E
 Cortical information processing is highly flexible and adapts rapidly to the current behavioral task.
@@ -9281,7 +8646,6 @@ Furthermore, our framework suggests a novel
 role for synchronization in cortical information processing.
 
 RG
-PERONA@CALTECH.EDU
 Social relationships in mice develop and evolve over the course of many days.
 
 The ability to carry out thorough,
@@ -9308,7 +8672,6 @@ towards critical states
 Nergis Toemen
 Udo Ernst
 University of Bremen
-NERGIS@N...
 
 For example,
 attention has been shown to boost performance of subjects in psychophysical tasks, and to improve cortical
@@ -9325,15 +8688,9 @@ Adam Taylor 2
 Roian Egnor 2
 Pietro Perona 1...
 
-UDO@NEURO.UNI-BREMEN.DE
 Cortical information processing is highly flexible and adapts rapidly to the current behavioral task.
 
-R@JANELIA.HHMI.ORG
-PERONA@CALTECH.EDU
 Social relationships in mice develop and evolve over the course of many days.
-
-
---- Page 145 ---
 
 II-43 – II-44
 continuously for five days and analyzing their behavior.
@@ -9345,7 +8702,6 @@ Modeling adaptive changes in the motor program underlying birdsong
 Baktash Babadi
 Bence Olveczky
 Harvard University
-BBABADI@FAS.HARVARD.EDU
 OLVECZK...
 
 The circuits controlling vocal musculature in songbirds comprise premotor nucleus HVC and motor
@@ -9394,9 +8750,6 @@ Dynamics & Self-organization
 4 Northwestern University
 5 Randolph-Macon College
 6 Northwest...
-
-
---- Page 146 ---
 
 II-45
 7 Duke University
@@ -9468,9 +8821,6 @@ assembly sequences in the rat hippocampus’, Science, Vol.
 
  for Orientation Preference Maps (OPMs), in which the
 spatial distribution of ON- and OFF-center receptive fields of retinal ganglion cells (RGCs) ...
-
-
---- Page 147 ---
 
 The sense of place: grid cells in the brain and the transcendental number
 e
@@ -9554,9 +8904,6 @@ relative timing of pre- and postsynaptic spikes.
 Here, we
 explore optimal neural implementations recalling such reverse-ordered and spread-out spike patterns.
 
-
---- Page 148 ---
-
 II-48 – II-49
 coincide with the first two Fourier series approximations for those reported in CA1 neurons.
 
@@ -9595,7 +8942,6 @@ break down, re...
 Unsupervised learning of binaural features from naturalistic stereo sounds
 Wiktor Mlynarski
 Max Planck Institute for Math in the Sciences
-MLYNAR@MI...
 
 According to the widely acknowledged Duplex Theory, sounds of
 low frequency are localized based on Interaural Time Differences (ITDs).
@@ -9642,9 +8988,6 @@ about spatial configuration of soun...
 Natural sounds, however, possess a rich structure and contain multiple frequency
 components.
 
-
---- Page 149 ---
-
 Closing the loop; Inverse-model learning with a nonlinear avian syrinx
 and sparse auditory coding
 Alexander Hanuschkin 1,2
@@ -9652,9 +8995,6 @@ Surya Ganguli 3
 RIchard ...
 
 Für Neuroinformatik UZH
-ALEXANDER.HANUSCHKIN@INI.PHYS.ETHZ.CH
-SGANGULI@STANFORD.EDU
-RICH@INI.PHYS.ETHZ.CH
 Control-theoretic inverse models are very...
 
 We have recently proposed a simple eligibility-weighted Hebbian learning rule capable of provably
@@ -9689,7 +9029,6 @@ Ethan Meyers
 Joel Z Leibo
 Tomaso Poggio
 Massachusetts Institute of Technology
-LISIK@MIT...
 
 The precise timing and stages involved in invariant object
 recognition, however, are still poorly understood.
@@ -9716,9 +9055,6 @@ bird song can be learned in realistic models of sound production, sound percepti
 ns to their visual appearance, such
 as position in the visual field, size, and viewpoint.
 
-
---- Page 150 ---
-
 II-52 – II-53
 receptive fields pool at each successive visual layer to first create local invariance and then build invariance over
 a larger area.
@@ -9730,8 +9066,6 @@ human vis...
 Together, these new methods and their applications bring us closer to a computational
 understanding of invariant object recognition.
 
-YED.KALIGHRAZAVI@MRC-CBU.CAM.AC.UK
-NIKOLAUS.KRIEGESKORTE@MRC-CBU.CAM.AC.UK
 The inferior temporal (IT) representation is thought to serve object rec...
 
 However, current computational models do
@@ -9802,9 +9136,6 @@ of object representation in V4 and a candidate model of shape encoding that make
 ferior temporal (IT) representation is thought to serve object recognition and has been shown to explain
 human patterns of categorization performan...
 
-
---- Page 151 ---
-
 This model presumes that neurons encode absolute curvature,
 a variable that is inversely related to object size; e.g., the curvature of a circle ha...
 
@@ -9827,8 +9158,6 @@ A general theory of learning and memory with complex synapses
 Subhaneil Lahiri
 Surya Ganguli
 Stanford University
-SULAHIRI@STANFORD.EDU
-SGANGULI@STA...
 
 To elucidate the functional contribution of such molecular complexity to learning and memory, it
 is essential to expand our theoretical conception ...
@@ -9867,9 +9196,6 @@ to object center (Pasupathy and Connor, 2001).
 
 Multi-step decision tasks for dissociating model-based and model-free
 learning in rodents.
-
-
---- Page 152 ---
 
 In both tasks an initial decision between a pair of actions (lever presses) makes available one
 of two further ‘second link’ actions (retractable l...
@@ -9940,9 +9266,6 @@ model based...
 opamine (DA) in the nucleus accumbens (NAc), signal unexpected food reward and
 participate in learning, reinforcement and goal-directed behavior.
 
-
---- Page 153 ---
-
 Dopamine modulates functional communication of the human striatum
 subdivision
 Payam Piray
@@ -10001,9 +9324,6 @@ Blaise Yv...
 Local field potentials (LFPs) of people
 with tetraplegia have also been shown to contain signals that can be used to decode intentions.
 
-
---- Page 154 ---
-
 II-59 – II-60
 in the hand/arm area of his primary motor cortex.
 
@@ -10057,8 +9377,6 @@ Vincent Costa 1
 Bruno Averbeck 2
 1 NIMH/NIH
 2 NIH
-COSTAVD@MAIL.NIH.GOV
-BRUNO.AVERBECK@NIH.GOV
 The secretary problem i...
 
 The goal of the task is to find the ‘best’ item in the list.
@@ -10085,9 +9403,6 @@ performance in a choice task consisting of a random sequence of fixed-reward and
 
 o in fixed-reward trials, better fit to
 the whole choice sequences (i.e., random sequences of variable- and fixed-reward trials), compared to the m...
-
-
---- Page 155 ---
 
 If they decline the current option, they can never return to it and they must take one of the subsequent
 options.
@@ -10151,9 +9466,6 @@ search activated a ventral-striatal, orbitofrontal network.
 
 Sabes
 University of California, San Francisco
-CHAISANG@PHY.UCSF.EDU
-HSHEN@PHY.UCSF.EDU
-SABES@PHY.UCSF.EDU
 Movements cannot be repeated perfectly; s...
 
 An origin for coarticulation of speech sequences in human sensorymotor
@@ -10162,9 +9474,6 @@ Kristofer Bouchard 1,2
 Keith Johnson 2
 Edward Chang 3
 1 University of...
-
-
---- Page 156 ---
 
 II-63
 The ability of humans to communicate through spoken language depends on the capacity to produce a large variety
@@ -10243,13 +9552,9 @@ Spike inference methods for phase
 estimation were developed, and were validated in each experiment using antidromic stimulation to generate data
 wh...
 
-
---- Page 157 ---
-
 Novel motion illusion evidence for perception-action coupling
 Dongsung Huh
 University College, London
-HUH@GATSBY.UCL.AC.UK
 The motor theory of perc...
 
 Some of the strongest evidence for this comes from the visual perception of
@@ -10336,9 +9641,6 @@ and the generation of motor output.
 ically-induced coma is a drug-induced state of profound brain inactivation and unconsciousness used to
 facilitate recovery following traumatic and ...
 
-
---- Page 158 ---
-
 Spike-triggered local field potential as an indicator of the human epileptogenic
 zone
 Beth Lopour
@@ -10412,9 +9714,6 @@ consisting of two identically coupled randomly connected spiking networks of inh
 Each network can be tuned to obtain gamma band
 oscillations.
 
-
---- Page 159 ---
-
 Moreover, we show that the degree of synchrony of the ongoing oscillations regulates the time the
 system spends in a fixed laggard-leader configura...
 
@@ -10471,9 +9770,6 @@ A well-known instance is offered by SA in V1.
 SA may play an important role in sensory processing; sensory stimuli interact with and are modulated by SA,
 while SA itself is shaped by past exper...
 
-
---- Page 160 ---
-
 II-70 – II-71
 dye imaging (VSDI) experiments in anesthetized animals have shown that SA in V1 has stronger correlations with
 “orientation maps", i.e.
@@ -10502,9 +9798,6 @@ Indeed the analyzed experimental
 data does show such a bias.
 
 n
-LGMESQUI@INDIANA.EDU
-SRSINHA@INDIANA.EDU
-DERUYTER@INDIANA.EDU
 Studies of the insect optomotor response provide insight both into specific computa...
 
 The method also allows
@@ -10541,7 +9834,6 @@ Adam Zaidel
 Wei Ji Ma
 Dora Angelaki
 Baylor College of Medicine
-AJZAIDEL@GMAIL.COM
 WJM...
 
 activity patterns evoked in response to full-field oriented stimuli, than with control patterns
@@ -10551,9 +9843,6 @@ A common model explains SA in V1 as shaped by “Mexican hat" recurrent interact
 between neurons of different preferred orientations.
 
 gton
-LGMESQUI@INDIANA.EDU
-SRSINHA@INDIANA.EDU
-DERUYTER@INDIANA.EDU
 Studies of the insect optomotor response provide insight both into specific comp...
 
 Here we present a novel non-video based
@@ -10564,9 +9853,6 @@ typically between the most represented orientation and that orthogonal to it.
 
 ponse provide insight both into specific computations by the visual system
 and into strategies for behavior.
-
-
---- Page 161 ---
 
 Multisensory plasticity enables our senses to dynamically adapt to one another and to the environment.
 
@@ -10612,7 +9898,6 @@ accessible to the mechanism of supervised calibration.
 In combination, supervised and unsupervised calibration
 could ultimately achieve the optimal solution of both external accuracy and internal consis...
 
-D@SYDNEY.EDU.AU
 How do cortical neurons encode sensory stimuli, and how is the population response decoded by downstream
 neurons Theoretical studie...
 
@@ -10656,22 +9941,17 @@ has often been characterized for pairs of neurons.
 AUROC on untrained trials was 0.97 that on trained
 trials: a remarkable degree of generalization.
 
-LIN.CLIFFORD@SYDNEY.EDU.AU
 How do cortical neurons encode sensory stimuli, and how is the population response decoded by downstream
 neurons Theoret...
 
 Here we investigate synergy and redundancy across
 multiple simultaneously recorded single neurons (up to 11) using various decoding procedures.
 
-
---- Page 162 ---
-
 Hemodynamic responses in the somatosensory cortex during locomotion
 Bingxing Huo
 Yurong Gao
 Patrick Drew
 Pennsylvania State University
-BIH5103@PSU....
 
 We quantified the spatial and
 temporal dynamics of CBV in the somatosensory cortex of awake, behaving mice using intrinsic optical signal
@@ -10748,9 +10028,6 @@ Peter Latham 1
 Here we propose an algorithm that can, in principle, search a combinatorially large space
 of objects in parallel.
 
-
---- Page 163 ---
-
 II-75 – II-76
 As expected, given the formulation, the algorithm is indeed fast and accurate when there are a large number of
 odors present.
@@ -10796,7 +10073,6 @@ suggesting a general principle of how ON and OFF chan...
 Encoding of natural scene statistics in the primary visual cortex of the
 mouse
 Emmanouil Froudarakis 1
-EFROUD@CNS.BCM.EDU
 Philipp Berens 2
 PHILIPP....
 
@@ -10804,25 +10080,15 @@ We found that receptive fields of ON-center cells
 were larger than receptive fields of OFF-center cells when mapped on binary backgrounds (light ta...
 
 Ecker 3
-ALEXANDER.ECKER@UNI-TUEBINGEN.DE
 Peter Saggau 1
-PETER@CNS.BCM.EDU
 Matthias Bethge 4
-MBETHGE@TUEBINGEN.MPG.DE
 Andreas Tolias 1
-ATOLIAS@CNS.B...
 
 SUNYOPT.EDU
-XLI@SUNYOPT.EDU
-QZ@SUNYOPT.EDU
-JALONSO@SUNYOPT.EDU
 Astronomers and physicists noticed centuries ago that visual spatial resolution is h...
 
 James Cotton 1 RCOTTON@CNS.BCM.EDU
 Alexander S.
-
-
---- Page 164 ---
 
 II-77
 3 University of Tübingen
@@ -10882,8 +10148,6 @@ This dataset allows us to study
 the computations performed along the vertical pathway in the mammalian retina and to obtain a complete sample
 of th...
 
-E@TUEBINGEN.MPG.DE
-THOMAS.EULER@UNI-TUEBINGEN.DE
 In the retina, the stream of incoming visual information is split into multiple parallel informati...
 
 In addition, we find more than 15 functional RGC types, including classic ON- and OFF as well as transient
@@ -10894,9 +10158,6 @@ by different kinds of photoreceptors (PRs), bipolar (BCs) and ganglion cells (RG
 
 Morphologically,
 10-12 different BC and about 20 different RGC types have been described.
-
-
---- Page 165 ---
 
 ar project to build a spiking model of vision, paying special attention
 to the anatomy and physiology of the mammalian visual system.
@@ -10952,9 +10213,6 @@ Eugene Izhikevich 1
 Filip Piekniewski 1
 Jayram Moorkanikara N...
 
-
---- Page 166 ---
-
 These distributions show the
 strong influence of the imaging process on the image statistics as a function of eccentricity and radial distance
 from...
@@ -10974,7 +10232,6 @@ Circuit mechanisms revealed by spike-timing correlations in macaque
 area MT
 Xin Huang
 University of Wisconsin, Madison
-XHUANG43@WISC.EDU
 Interactio...
 
 How these neural circuits operate and influence the coding of sensory information is not well understood.
@@ -11017,10 +10274,6 @@ these studies fall short of establishing a functional hierarchy.
 
 Op de Beeck
 KU Leuven
-BEN.VERMAERCKE@GMAIL.COM
-GERT.VANDENBERGH@PPW.KULEUVEN.BE
-FLORIAN.GERICH@PPW.KULEUVEN.BE
-HANS.OPDEBEECK@PPW.KULEUVEN.BE
 Recen...
 
 II-80 – II-81
@@ -11037,9 +10290,6 @@ Ben Vermaercke
 Gert Van den Bergh
 Florian Gerich
 Hans P.
-
-
---- Page 167 ---
 
 marks of the hierarchical object vision pathway in primates: higher tolerance for image transformations and selectivity
 for behaviorally relevant d...
@@ -11113,11 +10363,7 @@ Finally, we found strong correlations between TO selectivity
 and behavioral performance of rats in a discrimination task.
 
 AIL.UNC.EDU
-DAVIS.V.BENNETT@GMAIL.COM
 Anesthesia is widely used in science and medicine, but we know surprisingly little about how anesthesia disru...
-
-
---- Page 168 ---
 
 One generic computation
 that is common to several models of contour integration (Li, 1998; Ross et al., 2000, Ben-Shahar & Zucker,
@@ -11147,7 +10393,6 @@ Wolfgang Keil 1,2
 Fred Wolf 3
 Juan-Daniel Florez-Wei...
 
-EN.WHITE@DUKE.EDU
 Response characteristics of orientation-tuned neurons in the visual cortex appear to be similar in mammalian lineages
 widely sepa...
 
@@ -11167,8 +10412,6 @@ DAV...
 Here we implemented a standard V1 model based on populations of oriented simple and complex
 cells with parameters constrained by electrophysiology ...
 
-WEL@BIOLOGIE.UNI-GOETTINGEN.DE
-LEN.WHITE@DUKE.EDU
 Response characteristics of orientation-tuned neurons in the visual cortex appear to be similar i...
 
 White 9
@@ -11183,9 +10426,6 @@ species realize a single common design.
 
 Both designs can be explained by activity-dependent circuit
 self-organization and available evidence indicates that both functional organizations a...
-
-
---- Page 169 ---
 
 II-85 – II-86
 However, optimization principles for V1 architecture predict that V1 size could become a constraint in the spatial
@@ -11206,7 +10446,6 @@ is advantageous compared to an intersp...
 The predicted transition from interspersed to
 columnar cortical design could be tested by examining preference layouts in large rodents, such as th...
 
-VSHON@NYU.EDU
 Neurons in primary visual cortex are typically selective for the orientation of bars and gratings.
 
 But there is
@@ -11262,9 +10501,6 @@ size, interspersed layouts form robust optima f...
 ing sinusoidal gratings whose orientations were spaced at 20 deg
 intervals and whose orientation-dependent contrasts were chosen to match a Gaussia...
 
-
---- Page 170 ---
-
 It has been proposed recently that the way the brain implements probabilistic inference is by drawing samples
 from the posterior probability distri...
 
@@ -11295,9 +10531,6 @@ limiting the presentation time influences the reliability of uncertainty represe
 sampling-based repres...
 
 ORD.EDU
-NICK.STEINMETZ@GMAIL.COM
-TIRIN.MOORE@GMAIL.COM
-BOAHEN@STANFORD.EDU
 The likely source of attentional modulation in the visual cortex are top...
 
 We aimed to elucidate the spatio-temporal pattern of interactions between cortical layers
@@ -11348,9 +10581,6 @@ spike correlations in our large database.
 
  inputs from fronto-parietal areas, but
 little is known about how top-down and sensory signals are integrated across layers within the local microc...
-
-
---- Page 171 ---
 
 Population codes for topography in the zebrafish optic tectum
 Lilach Avitan
@@ -11418,14 +10648,9 @@ relatively little cost.
 On multi-electrode cortical recordings
 it provides an effective initialisation for conventional maximum-likelihood estimation, avoiding poor local ...
 
-
---- Page 172 ---
-
 Gregory Wayne
 Larry Abbott
 Columbia University
-GDW2104@COLUMBIA.EDU
-LFA2103@COLUMBIA.EDU
 The control of movement is the final common pathway for al...
 
 It is frequently proposed, often conceptually
@@ -11490,18 +10715,12 @@ Eftychios A.
 Pnevmatikakis
 Liam Paninski
 Columbia University
-DBP2112@COLUMBIA.EDU
-EFTYCHIOS@STAT.COLUMBIA.EDU
-LIAM@STAT.COLUMBIA.EDU
 Activity in large neural po...
 
 Trained controllers issue commands without experimenting on forward models.
 
 In this work we present a novel, more robust approach to simultaneous dimensionality
 reduction and linear dynamical system estimation from single-t...
-
-
---- Page 173 ---
 
 Beyond GLMs: a generative mixture modeling approach to neural system
 identification
@@ -11563,9 +10782,6 @@ For instance, we use
 mixtures of Gaussians to represent spike-triggered distributions which allows for complex stimulus dependencies
 such as those ...
 
-QUALE@GMAIL.COM
-MC3502@COLUMBIA.EDU
-LFA2103@COLUMBIA.EDU
 Balanced networks of spiking neurons with strong synapses (van Vreeswijk & Sompolinsky, 19...
 
 We
@@ -11583,14 +10799,10 @@ Our
 approach combines a full-rank, random connectivity matrix — critical for generating chaotic spiking dynamics —
 with low-rank connectivity that ...
 
-
---- Page 174 ---
-
 In this model, iterative network training algorithms (Sussillo & Abbott, 2009) can be applied
 to harness spiking network activity for pattern gener...
 
 AIL.UTEXAS.EDU
-PILLOW@MAIL.UTEXAS.EDU
 A popular approach for investigating the neural code is via dimensionality reduction (DR): identifying a lowd...
 
 The two most popular DR methods for spike
@@ -11657,9 +10869,6 @@ Our
 approach mitigates this difficulty by using a hierarchical prior to share statistical power across Markov Chains
 of different depths.
 
-
---- Page 175 ---
-
 II-96 – II-97
 the probability of that symbol given a history one symbol shorter.
 
@@ -11715,8 +10924,6 @@ ring enables us to algorithmically extract the detailed stru...
 Nathaniel Powell
 Paul Schrater
 University of Minnesota
-POWEL180@UMN.EDU
-SCHRATER@GMAIL.COM
 Estimating learning rates can be difficult in many tasks...
 
 Classically, evidence of learning on a
@@ -11738,9 +10945,6 @@ if the actual learning process being assessed does not match the theory, these m
 
 Flexible probabilistic approach for measuring model learning independent
 of behavioral improvement.
-
-
---- Page 176 ---
 
 II-98 – II-99
 more ideal approach would allow us to measure the rate of model learning independently of performance based
@@ -11816,9 +11020,6 @@ Carlo methods but requiring 2 or more orders of magnitude less computation time.
 ctions it can subserve, but the relationship between
 a network’s structure and its dynamical behavior is complicated and remains poorly understood.
 
-
---- Page 177 ---
-
 II-100 – III-1
 respond to inputs with disparate temporal dynamics (some very fast, others much slower).
 
@@ -11846,8 +11047,6 @@ Beyond neural dynamics, our framework is general and applicable to the broader f
 networks.
 
 S.TORONTO.EDU
-RPA@SEAS.HARVARD.EDU
-ZEMEL@CS.TORONTO.EDU
 Point processes on the real line have proven to be appropriate models of single-neuron neur...
 
 Renewal
@@ -11888,7 +11087,6 @@ scales
 Ziv Williams 1,2
 1 Harvard Medical School
 2 MGH
-ZWILLIAMS@PARTNERS...
 
 We developed a framework to predict localized eigenvectors for classes of one-dimensional
 networks.
@@ -11899,9 +11097,6 @@ Ryan P Adams 2
 Richard Zemel 1
 1 University of Toronto
 2 Harvard...
-
-
---- Page 178 ---
 
 III-2
 ample, it is principally held by short-term neural assembly dynamics and synaptic changes within areas such
@@ -11978,22 +11173,14 @@ lzik 3
 1 Strüngmann Institute
 2 Center for Cognitive Sciences
 3 University of Bremen
-IRISGROTHE@GMAIL.COM
-DAVROT@NEURO.UNI-BREMEN.DE
-SIMONNEITZEL@G...
 
 We superimposed behaviourally irrelevant
 broad band contrast modulations on two visual objects during attention dependent shape tracking.
-
-
---- Page 179 ---
 
 Optimal speed estimation in natural image movies
 Johannes Burge
 Wilson Geisler
 University of Texas at Austin
-JBURGE@MAIL.CPS.UTEXAS.EDU
-GEISLER@PSY...
 
 Except for neural noise,
 these neurons give identical responses to all stimuli having the same value of the relevant dimension.
@@ -12074,9 +11261,6 @@ shape (Nover, Ande...
 Here, we use a novel task-specific encoding-decoding framework that specifies how to
 encode task-relevant information and process it to construct n...
 
-
---- Page 180 ---
-
 III-5 – III-6
 These effects are consistent with an ideal-observer model describing the relative influence of priors and sensory
 evidence on percept...
@@ -12122,7 +11306,6 @@ proposed efficient coding principle predicts neural tuning characteristics that 
 Our results suggest that efficient coding provides
 a promising constraint for Bayesian models of perceptual inference, and might explain perceptual...
 
-N@GATSBY.UCL.AC.UK
 When suitably freed, subjects generally elect to divide their time between work and leisure, rather than consuming
 just one.
 
@@ -12141,7 +11324,6 @@ coding
 Xuexin Wei
 Alan Stocker
 University of Pennsylvania
-WEIXXPKU@GMAIL.COM...
 
 the two fundamental components
 of a Bayesian model, the prior distribution and the likelihood function, are formally unconstrained.
@@ -12154,9 +11336,6 @@ Rebecca Solom...
 
 cts make stochastic, approximately-optimizing microscopic choices: whether
 and when to work or engage in leisure, and how long to do so for (Niyogi...
-
-
---- Page 181 ---
 
 III-7 – III-8
 benefits from both work and leisure, but pay an automatic op- portunity cost for the time they allocate.
@@ -12172,7 +11351,6 @@ function of leisure dur...
 Optimally fuzzy memory
 Karthik Shankar
 Center for Memory and Brain
-SHANKARK@BU.EDU
 Any system with the ability to learn patterns from a temporally ...
 
 If
@@ -12203,8 +11381,6 @@ Moreover, to emphasize the importance of the fuzzy memory
 in artificial intelligence, we show that the fuzzy memory outperforms a shift register in...
 
 OM
-CAS2207@COLUMBIA.EDU
-LIAM@STAT.COLUMBIA.EDU
 A detailed understanding of the organization of local neural circuits requires determining not only ...
 
 In a previous work, we showed how to approach this problem by combining the ability to stimulate individual
@@ -12229,8 +11405,6 @@ This is indeed consistent with a variety of
 behavioral findings from timing and memory tasks.
 
 L.COM
-CAS2207@COLUMBIA.EDU
-LIAM@STAT.COLUMBIA.EDU
 A detailed understanding of the organization of local neural circuits requires determining not on...
 
 ure functions in a number of rats,
@@ -12243,9 +11417,6 @@ Carl Smith
 Liam Paninski
 Columbia University
 ARIPAK...
-
-
---- Page 182 ---
 
 Equipped with the full posterior distribution
 of the synaptic weights, our second contribution explores optimal experimental design.
@@ -12282,8 +11453,6 @@ A prior for a densely connected functional network, as implicitly assumed in the
 claims direct inhibition between the two clusters due to thei...
 
 TSBY.UCL.AC.UK
-LARS@GATSBY.UCL.AC.UK
-MANEESH@GATSBY.UCL.AC.UK
 We introduce the Recurrent Generalized Linear Model (R-GLM), an extension of GLMs bas...
 
 R-GLMs match the predictive likelihood
@@ -12310,7 +11479,6 @@ Bayesian framework.
 We can build priors for spatially proximal connectivity or time-varying weights, models
 for hierarchical or distributed representations of informat...
 
-
 We introduce the Recurrent Generalized Linear Model (R-GLM), an extension of GLMs based on a compact
 representation of the spiking history through...
 
@@ -12322,9 +11490,6 @@ real neurons.
 
 More importantly, we have an algorithm for efficiently performing inference
 given spike train recordings, and for comparing models in a principled ...
-
-
---- Page 183 ---
 
 The correlated Poisson distribution offers significant improvements in predictive likelihood for GLMs
 and R-GLMs.
@@ -12372,7 +11537,6 @@ St...
 Computational modeling studies have suggested that coherent activity may be an important property of working
 memory (WM) networks, as well.
 
-LI@STANFORD.EDU
 How coherent motor behavior emerges from large populations of neurons constitutes a fundamental question in
 COSYNE 2013 163
 
@@ -12380,9 +11544,6 @@ ent ensemble spiking activity has been linked with attention, coordination and d
 
 Superficial coherent neurons (n=74) respond in a memory-specific manner, with persistently elevated
 rates during memory delays and baseline firing ...
-
-
---- Page 184 ---
 
 Interestingly,
 neuronal data’s effective dimensionality is often far smaller than the number of recorded neurons [Yu
@@ -12462,9 +11623,6 @@ mutual information and mean
 asymptotic Lp loss, can be calculated via Cramer-Rao lower bound and Mutual Information Bound (Brunel & Nadal
 1998).
 
-
---- Page 185 ---
-
 While prima facie self-reports are the only way to access subjective confidence, it has been proposed that
 overt behavioral measures can yield meas...
 
@@ -12527,7 +11685,6 @@ Given the contributions of the salience network (anterior cingulate, insula, loc
 we hypothesized that this measure ...
 
 L.COM
-KEPECS@CSHL.EDU
 Confidence judgments, self-assessment about strength of beliefs, are considered a central example of metacognition.
 
 Eyetracking and pupillometry reflect dissociable measures of latent decision
@@ -12547,9 +11704,6 @@ Balazs Hangya
 Joshua Sanders
 Adam Kepecs
 Cold Spring Harbor Laboratory...
-
-
---- Page 186 ---
 
 III-16 – III-17
 options, where larger pupil size predicted faster rejection of an undesirable option, consistent with pupillary marker
@@ -12619,13 +11773,7 @@ states with different levels of plasticity, characterized by different learning 
 Subjects completed a version of ‘Whack-a-Mole’.
 
 ersity
-F.SCHUUR@NYU.EDU
-BPT218@NYU.EDU
-LTM1@NYU.EDU
 In perception, action, and decision-making, subjects exhibit automatic, apparently suboptimal s...
-
-
---- Page 187 ---
 
 Resampling occurred at p(resampl.)=0.18 and
 was signaled to subjects to allow them to learn this change-rate.
@@ -12649,7 +11797,6 @@ estimated change-rates and beliefs about the most likely state of the world afte
 
 As such, we are the first to show that training can alter SQE.
 
-N@BRAIN.RIKEN.JP
 Past decision can bias present decision even if it is not the ‘right’ thing to do.
 
 For example, when deciding whether
@@ -12678,7 +11825,6 @@ making
 Yanping Huang
 Rajesh Rao
 University of Washington
-HUANGYP@CS.WASHI...
 
 The integration-to-bound model has successfully explained many behav-
 COSYNE 2013 167
@@ -12696,9 +11842,6 @@ In Session 2 (training), p(rep.) was
 repeatedly sampled from a Beta-distribution with p(rep.)~B(6,12) for gambler training (alternations more likel...
 
 Each response was followed by auditory feedback to indicate correct and incorrect decisions.
-
-
---- Page 188 ---
 
 However, two contradictory ways of incorporating prior knowledge have been proposed in the
 integration-to-bound framework.
@@ -12785,17 +11928,12 @@ Klaus Obermayer 4
 We introduced a bias parameter to model exploration toward novel stimuli and
 characterize individual variation in novelty response.
 
-
---- Page 189 ---
-
 How does the brain compute value A rational model for preference
 formation.
 
 Paul Schrater
 Nisheeth Srivastava
 University of Minnesota
-SCHRATER@GMAIL.COM
-NISHEETHS@GMAIL.COM
 At their root, decision theories follow the dictum...
 
 The most difficult part of this theory is that preferences must exist before decisions can be made.
@@ -12822,8 +11960,6 @@ of all known context effects in the literature (attraction, similarity, compromi
 
 Hayes
 Ohio State University
-APETROV@ALEXPETROV.COM
-HAYES.335@OSU.EDU
 The locus coeruleus (LC) is an important neuromodulatory nucleus that is the p...
 
 Such learning data are hard to obtain with animals
@@ -12870,9 +12006,6 @@ monkeys show a tight correlation between LC activity and pupil diameter (under c
 We recorded pupil diameter as a non-invasive reporter variable for LC activity in humans and investigated how
 it changed with practice on a percept...
 
-
---- Page 190 ---
-
 SAT has been widely used to study the dynamics of information processing
 in many cognitive functions.
 
@@ -12905,8 +12038,6 @@ Neuronal signatures of strategic decisions in posterior cingulate cortex
 David Barack
 Michael Platt
 Duke University
-DLB28@DUKE.EDU
-PLATT@NEURO.DUKE...
 
 We probed the ability of
 animals to switch from foraging at one depleting resource to forage at a new one, known as the patch-leaving
@@ -12936,9 +12067,6 @@ Shih-Wei Wu 3
 
 Half of our CGp neurons (44/96) significantly
 encode leave trials vs.
-
-
---- Page 191 ---
 
  decision-experience gap (Erev & Roth, 2005) in
 subjects’ understanding of the probability of rare events, wherein subjects that are explicitly tol...
@@ -13007,15 +12135,6 @@ subjects’ understanding of the probability of rare events, wherein subjects th
 
 Louis
 4 New York University
-JOHN.MURRAY@YALE.EDU
-ALBERTO.BERNACCHIA@YALE.EDU
-TANIA@CVS.ROCHESTER.EDU
-CAMILLO@WUSTL.EDU
-DAEYEOL.LEE@YALE.EDU
-XJWANG@...
-
-
---- Page 192 ---
 
 The autocorrelation decay also exhibits an offset,
 which may reflect rate fluctuations on slower timescales.
@@ -13033,7 +12152,6 @@ We propose
 the hierarchical gradient of intrinsic timescales across cortical areas reflects specialization of local circuit
 properties for diverse ...
 
-ROT@FU-BERLIN.DE
 Many lines of evidence suggest that only few spikes carry the relevant stimulus information at later stages of
 sensory processing.
 
@@ -13087,16 +12205,12 @@ Our results reveal a computational
 principle that relates neuronal firing rate adaptation to temporal sparse coding and variability suppression in ...
 
 Churchland, et al.: Nat Neurosci 13 (2010)
-369
 III-28.
 
 Combining feed-forward processing and sampling for neurally plausible
 encoding models
 Jorg Lucke 1
 Jacquelyn A.
-
-
---- Page 193 ---
 
 Here we study such concrete models that are (a)
 consistent with the sampling hypothesis and (b) capture the high efficiency of neural inference and...
@@ -13123,7 +12237,6 @@ If trained on natural images, such models furthermore
 connect the sampling hypothesis to studies on V1 receptive fields.
 
 D.UPENN.EDU
-NRUST@PSYCH.UPENN.EDU
 Finding specific target objects requires the brain to compute nonlinear conjunctions, or ‘and-like’ computations,...
 
 To investigate how the
@@ -13173,9 +12286,6 @@ University of Pennsylvan...
 While sampling based
 inference is retained, flexible priors allow for modeling changes in spontaneous activity and allow for comparisons
 between le...
-
-
---- Page 194 ---
 
 III-31 – III-32
 correlated with the function of the cortical area [1].
@@ -13247,12 +12357,8 @@ David Huber
 John Serences
 University of California,...
 
-
 across a one-dimensional filter bank sensor array (the basilar membrane), and (2) natural luminance intensities
 distributed across a two-dimension...
-
-
---- Page 195 ---
 
 knowing how the shape of a voxel response profile is modified by a change in brain state (e.g., viewing stimuli
 at low versus high contrast) does n...
@@ -13278,9 +12384,6 @@ The method links monkey neurophysiological data concerning NTFs to human fMRI da
 should be applicable in other (non-visual) sensory c...
 
 NDEIS.EDU
-MARDER@BRANDEIS.EDU
-MAK@MATH.BU.EDU
-TZVI@MATH.BU.EDU
 Identifying the structure and dynamics of synaptic interactions between neurons is t...
 
 The presence of synaptic connections is traditionally inferred through the use of
@@ -13319,9 +12422,6 @@ Gabrielle J Guti...
 
 We collected BOLD data from V1 in subjects viewing oriented sinusoidal gratings at low and
 high stimulus contrast.
-
-
---- Page 196 ---
 
 For example, it is difficult to untangle the multiple synaptic pathways — both direct and indirect
 — that contribute to a retinal ganglion cell’s r...
@@ -13379,7 +12479,6 @@ Yanbin Wang
 Jonathan Demb
 Daniel A Butts
 University of Maryland
-YWCUI@U...
 
 By targeting a nonlinear model structured to reveal specific
 effects of retinal circuitry, we identified a novel computational property of retinal ...
@@ -13390,9 +12489,6 @@ and Brunel, 2012), which fits spike-timing dependent plasticity results ...
 r
 which 2.5 mM extracellular calcium has been used (Sjostrom et al, 2001), and (ii) in vivo-like levels of 1.5 mM
 calcium (Silver and Erecinska, 19...
-
-
---- Page 197 ---
 
 These results are qualitatively similar in large-scale simulations of a network of excitatory and inhibitory
 neurons, operating at low rates.
@@ -13419,7 +12515,6 @@ instantaneous synaptic inputs through a two-layer linear-nonline...
 Moreover, because of this restriction, the associated metrics for judging
 nonlinear dendritic behavior were based only on either instantaneous firi...
 
-EMENS.BOUCSEIN@BIOLOGIE.UNI-FREIBURG.DE
 Cortical information processing at the cellular level has predominantly been studied in networks with stron...
 
 However, recent studies suggest that the bulk
@@ -13456,9 +12551,6 @@ Clemens Boucsein 1,2
 Unfortunately, no detailed data about physiology, numbers and spatial extent of horizontal
 connections is available to date.
 
-
---- Page 198 ---
-
 III-38 – III-39
 thus, be a means for the neocortex to improve signal detection.
 
@@ -13468,8 +12560,6 @@ to thalamus and its modulatory influence on the principal input layer of cortex 
 Edward Frady
 William Kristan
 University of California, San Diego
-EFRADY@UCSD.EDU
-WKRISTAN@UCSD.EDU
 It was originally theorized that shunting-inhibi...
 
 However, several studies have suggested that spiking dynamics interfere with the shunting mechanism
@@ -13507,8 +12597,6 @@ tractable.
 The model will allow for rate-coded theories of neural computation — especially those that depend
 on population codes or divisive normalization, to...
 
-
-PSERIES@INF.ED.AC.UK
 Topographic maps are an often-encountered feature in the brains of many species.
 
 The degree and spatial scale
@@ -13543,9 +12631,6 @@ seen in V1 simple-cells and implicates soma-targ...
 
 experimental and control conditions, developmental stages, hemispheres,
 individuals or species; to date, no such method has been applied to experim...
-
-
---- Page 199 ---
 
 To address these issues, we
 assessed seven measures (Pearson distance correlation, Spearman distance correlation, Zrehen measure, topographic
@@ -13609,9 +12694,6 @@ Taro Toyoizumi 3
 Here,
 we study two different types of randomly connected networks of quadratic integrate-and-fire neurons that produce
 irregular spontaneous activi...
-
-
---- Page 200 ---
 
 On the other hand, input to the latter network rapidly decays
 because of the small synaptic interactions.
@@ -13680,9 +12762,6 @@ signals.
 
 Rate based models, (Itti and Koch 2001) and simple V1 models (eg.
 
-
---- Page 201 ---
-
 Here, we report on a new approach to optogenetic techniques in the alert and behaving
 monkey which makes use of a silicone-based, optically-clear a...
 
@@ -13740,9 +12819,6 @@ Peter Rudebeck 1
 Andrew Mitz 2
 Joshua Ripple 2
 Ravi ...
-
-
---- Page 202 ---
 
 III-46
 It has been hypothesized that input from the amygdala is critical for reward-related neural responses in the orbital
@@ -13833,9 +12909,6 @@ for broadly tuned ventral cells this approach provides a poor description of pos
 
 Bayesian and template matching methods were used to extract this information.
 
-
---- Page 203 ---
-
 We estimate the parameters and unknown
 state variables of a single compartment neuron model based upon short segments (1.5 sec) of standard electro...
 
@@ -13860,7 +12933,6 @@ The principles of the method are applicable to any deterministic dynamical
 system (including networks) provided sufficient measurements are availab...
 
  and Ear Infirmary
-DAY@MEEI.HARVARD.EDU
 BERTRAND DELGUTTE@MEEI.HARVARD.EDU
 The acuity of sound localization in the horizontal plane is sharpest for...
 
@@ -13896,7 +12968,6 @@ Henry Abarbanel 1
 2 University ...
 
 firmary
-DAY@MEEI.HARVARD.EDU
 BERTRAND DELGUTTE@MEEI.HARVARD.EDU
 The acuity of sound localization in the horizontal plane is sharpest for sounds dir...
 
@@ -13910,9 +12981,6 @@ Bertrand Delgutte 1
 1 Harvard Medical School
 2 Massachuse...
 
-
---- Page 204 ---
-
 III-49 – III-50
 Gaussian probability density of spike count was estimated for each azimuth, with each dimension being the spike
 count response of e...
@@ -13924,7 +12992,6 @@ The population-pattern decoder accurately localized sources throughout the
 frontal hemifield, demonstrating that the pattern of firing rates in the...
 
 AIL.COM
-ZADOR@CSHL.EDU
 Cortical neurons respond selectively to features of the sensory world based on the interplay of their incoming
 excitatory an...
 
@@ -13979,7 +13046,6 @@ At the other end of the spectrum
 184 COSYNE 2013
 
 @GMAIL.COM
-ZADOR@CSHL.EDU
 Cortical neurons respond selectively to features of the sensory world based on the interplay of their incoming
 excitatory...
 
@@ -13992,17 +13058,12 @@ John Reynolds 1
 Jude Mitchell 1
 1 Salk Institute for Biological Studies
 2 University of California, San Diego
-NANDY@SALK.EDU
-SHARPEE@SA...
 
 s of the sensory world based on the interplay of their incoming
 excitatory and inhibitory synaptic inputs.
 
 onse, however,
 these extra spikes were correlated with aberrant excitation and broadening of the tuning curve.
-
-
---- Page 205 ---
 
 These neurons respond best
 to curved contours, but exhibit very limited position invariance.
@@ -14024,9 +13085,6 @@ We are now examining how these computations are
 mediated by the laminar cortical circuit, by simultaneously recording from neurons within a cortica...
 
 @YAHOO.COM
-FIORINI.MATILDE@GMAIL.COM
-GIOIA.DFR@GMAIL.COM
-ZOCCOLAN@SISSA.IT
 The key computational problem of object recognition is attaining both se...
 
 The primate
@@ -14068,11 +13126,7 @@ Gi...
 Our object set consists of 10 different objects, each
 transformed across a variety of axes (position, size, in-depth azimuth rotation and in-plane ...
 
-
---- Page 206 ---
-
 .UPENN.EDU
-NRUST@PSYCH.UPENN.EDU
 Finding a specific visual target requires the brain to solve two computational challenges.
 
 First, the brain must
@@ -14134,9 +13188,6 @@ human SN: a
 positive valence signal that may drive reinforcement learning, and a salience signal that may detect behaviorally-
 186 COSYNE 2013
 
-
---- Page 207 ---
-
 III-54 – III-55
 relevant events, regardless of their value.
 
@@ -14185,8 +13236,6 @@ learning and extinction
 Anan Moran
 Donald B Katz
 Brandeis University
-AMORAN@BRANDEIS.EDU
-DBKATZ@BRANDE...
 
 d then extinguished that learning by presenting
 the sucrose in the absence of nausea, while recording small ensembles of single neurons from the gu...
@@ -14203,9 +13252,6 @@ of neuronal circuits: (1) lateral inhibitory coupling for neural circuits, and .
 
 ning at different time moments is of fundamental importance for perceptual
 and cognitive functions.
-
-
---- Page 208 ---
 
 III-56 – III-57
 a two-dimensional, spatially extended spiking neural circuit with these features, we find that each event can be
@@ -14284,9 +13330,6 @@ Botond Szatmary
 Eugene Izhikevich
 Brain ...
 
-
---- Page 209 ---
-
 tuning of the system parameters.
 
 Moreover, we find that STDP provides a synaptic mechanism to learn the paths
@@ -14302,12 +13345,9 @@ STDP in facilitating the formation and regulation of spiking wave patterns that 
 Spinal presynaptic inhibition promotes smooth limb trajectories during
 reaching
 Andrew Fink 1
-AF2243@COLUMBIA.EDU
 Eiman Azim 1,2
-EA2471@COLUMBIA.ED...
 
 Jessell 1,2
-TMJ1@COLUMBIA.EDU
 1 Columbia University
 2 HHMI
 3 Cold Spring Harbor Laboratory
@@ -14345,13 +13385,7 @@ After injection of AAV encoding
 channelrhodopsin-YFP (ChR2-YFP) we detected ChR2-YFP expression in >70% of inhibitory synaptic
 contacts onto propri...
 
-
---- Page 210 ---
-
 SMS.ED.AC.UK
-MIHA.PELKO@ED.AC.UK
-MVANROSS@INF.ED.AC.UK
-IAN.DUGUID@ED.AC.UK
 The primary motor cortex (M1) plays a prominent role in the initiation a...
 
 We perform patch-clamp recordings and somatic current injections in the M1 of awake
@@ -14373,9 +13407,6 @@ Our data demonstrate a remarkable diversity among cortical layers, a strong modu
 properties depending on brain state and sugge...
 
 FRANKFURT.DE
-CHARUR@STANFORD.EDU
-DEISSERO@STANFORD.EDU
-SHENOY@STANFORD.EDU
 The structure of neural activity in primate primary motor (M1) and dorsa...
 
 Subthreshold electrical microstimulation in PMd largely erases this RT benefit (Churchland
@@ -14426,9 +13457,6 @@ L5Benh neurons preferentially receive an increase in excitatory inputs (%...
 TANFORD.EDU
 The structure of neural activity in primate primary motor (M1) and dorsal premotor (PMd) cortex suggests that
 movement preparation driv...
-
-
---- Page 211 ---
 
 III-61 – III-62
 behavioral effect in the primate arm-motor system.
@@ -14501,9 +13529,6 @@ Action potential...
 
 Both early- and late-stimulation pushed neural state significantly away from non-stimulated trajectories.
 
-
---- Page 212 ---
-
 Local Field Potentials (LFPs) — which can be recorded simultaneously with spikes — also
 contain information about intended movement while LFP recor...
 
@@ -14530,7 +13555,6 @@ Thus the
 reliability of future intracortical neuroprosthetic applications may be improved by using hybrid spike-LFP signals.
 
 .UK
-ALDO.FAISAL@IMPERIAL.AC.UK
 Fundamental question in neuroscience is how the brain translates and learns across levels of representation with
 eas...
 
@@ -14580,9 +13604,6 @@ bands (one-way ANOVA, p<0.01, n=572 channels over 12 sessions) or modulat...
 Each action corresponds to low-level locally optimal linear
 feedback controllers (putatively implemented across M1, pMC and spinal cord).
 
-
---- Page 213 ---
-
 Gamma band activity in the human parahippocampal gyrus predicts
 performance in a sequence task
 Radhika Madhavan 1,2
@@ -14624,18 +13645,12 @@ millisecond precision to facilitate l...
 Based on those studies, we speculate that the decrease in gamma
 strength may reflect the need for plasticity during learning and relatively reduced...
 
-
-BONDYAL@MAIL.NIH.GOV
-BGC@LSR.NEI.NIH.GOV
-DAB@UMD.EDU
 During free viewing, the visual input is temporally structured by eye movements, comprised of...
 
 To determine how this temporal structuring of the visual input influences
 stimulus processing in primary visual cortex (V1), we recorded spiking ac...
 
 ARD.EDU
-WANDERS5@JHMI.EDU
-GABRIEL.KREIMAN@CHILDRENS.HARVARD.EDU
 A hallmark of episodic memory formation is the encoding and association of spatiote...
 
 Temporal windowing of stimulus processing in V1 by saccade-driven
@@ -14644,9 +13659,6 @@ James McFarland 1
 Adrian Bondy 2
 Bruce Cumming 2
 Daniel A Butt...
-
-
---- Page 214 ---
 
 To measure the neurons’ tuning to features of the stimulus
 in this context, we used Gabor-filter ‘energy’ models, modified such that the degree of ...
@@ -14669,8 +13681,6 @@ a temporal windowing of V1 activity during fixations, and...
 John Burke
 Michael Kahana
 University of Pennsylvania
-JOHN.FRED.BURKE@GMAIL.COM
-KAHANA@PSYCH.UPENN.EDU
 The ability to successfully retrieve stored m...
 
 The
@@ -14716,12 +13726,8 @@ III-66 – III-67
 from a macaque during free viewing of natural images.
 
 L.EDU
-SHENOY@STANFORD.EDU
 It remains an open question how the firing rates of neurons in motor cortex (M1) lead to the EMG activity that
 ultimately...
-
-
---- Page 215 ---
 
 III-68 – III-69
 static inputs as an initial condition, derived from the actual preparatory activity of recorded neurons.
@@ -14782,8 +13788,6 @@ findings yield predictions for novel experiments and help bridge the gap between
 plasticity and plasticity occurri...
 
 LL.EDU
-DAMON.CHANDLER@OKSTATE.EDU
-DJF3@CORNELL.EDU
 This study investigated the statistical properties of edges found in natural scenes.
 
 We focused on the relative proportions
@@ -14793,10 +13797,8 @@ Using a simple modification
 of regular spike-pair protocols, we allow for neurons to fire irregularly.
 
 TE.EDU
-DJF3@CORNELL.EDU
 This study investigated the statistical properties of edges found in natural scenes.
 
-SRDJAN.OSTOJIC@GMAIL.COM
 Synaptic plasticity is sensitive to both the rate and the timing of pre- and postsynaptic spikes.
 
 2010) and a spike-timing based model (Pfister and Gerstner 2006).
@@ -14807,9 +13809,6 @@ Kedarnath Vilankar 1
 James Golden 1
 Damon Chandler 2
 ...
-
-
---- Page 216 ---
 
 III-70
 Since occlusion edges play an important role in object recognition, we investigated whether local information can
@@ -14896,14 +13895,10 @@ Sharpee 2,1
 2 Salk Institute for Biological Studies
 3 Ben Gurion
 4 Princeton University
-ALJADEFF@UCSD.EDU
 RON...
 
 This method has been highly successful in characterizing
 relevant input dimensions for neurons in a variety of sensory systems.
-
-
---- Page 217 ---
 
 The adaptive trade-off between discriminability and detectability in the
 vibrissa system
@@ -14976,9 +13971,6 @@ between pairs of vibration delivered either to their whiskers, in rats, or finge
 Both rats and humans relied principally on features related to velocity, speed,
 and acceleration.
 
-
---- Page 218 ---
-
 III-73 – III-74
 predicted from individual neurons was far inferior to the actual performance of the subject.
 
@@ -14993,8 +13985,6 @@ Zachary F.
 Mainen 1
 1 Champalimaud Neuroscience Programme
 2 PDBEB
-GIL.COSTA@NEURO.FCHAMPALIMAUD.ORG
-ZMAINEN@NEURO.FCHAMPALIMAUD.ORG
 Difficult decisions can oc...
 
 We would like to understand how this second form
@@ -15031,9 +14021,6 @@ diverse firing properties correlated with variables including stimulus identity 
 We hypothesize that OT may be a
 locus where odor representations are linked to action values and therefore a site at which uncertainty in olfactory...
 
-MITRY.RINBERG@NYUMC.ORG
-AKULA@CSHL.EDU
-LISMAN@BRANDEIS.EDU
 Mitral cells of the rodent olfactory bulb (OB) respond to stimuli with high frequency bu...
 
 Here, we show that sharp events occur at a
@@ -15053,9 +14040,6 @@ Transformation of a temporal sequence to a spatial pattern of activity
 in piriform cortex.
 
 U
-DMITRY.RINBERG@NYUMC.ORG
-AKULA@CSHL.EDU
-LISMAN@BRANDEIS.EDU
 Mitral cells of the rodent olfactory bulb (OB) respond to stimuli with high frequency...
 
 Honi Sanders 1
@@ -15066,9 +14050,6 @@ John Lisman 1
 1 Brandeis University
 2 Cold Spring Harbor Laboratory
 3 New York ...
-
-
---- Page 219 ---
 
 III-75 – III-76
 applicability to a classic problem in perception, the ‘chunking’ processes that convert a temporal sequence to a
@@ -15119,7 +14100,6 @@ Turbulent odor plumes are amongst the most complex stimuli in nature.
 The odor concentration within these
 filaments has large, and essentially unpredictable, fluctuations.
 
-BINYU@BERKELEY.EDU
 Visual area V4 is believed to play an important role in the recognition of shapes and objects and in visual attention,
 but its f...
 
@@ -15144,9 +14124,6 @@ COSYNE 2013 199
 
 area V4 is believed to play an important role in the recognition of shapes and objects and in visual attention,
 but its function in shape represent...
-
-
---- Page 220 ---
 
 In this work, we develop
 a model based on invariance and sparse coding principles that predicts well for V4 neurons and provides a
@@ -15175,10 +14152,7 @@ texture ...
 This supports the hypothesis that one primary role of V4 is to extract
 image characteristics discriminating objects from background.
 
-N@UMN.EDU
 STAN S BURY@BERKELEY.EDU
-GALLANT@BERKELEY.EDU
-KAMIL@CMRR.UMN.EDU
 The relationship between mental and external images has been intensely d...
 
 Since the
@@ -15193,9 +14167,6 @@ proof-of-principle demonstration of brain-aided intern...
 
 s
 4 HHMI
-WEIZ@JANELIA.HHMI.ORG
-HUT@JANELIA.HHMI.ORG
-MITYA@JANELIA.HHMI.ORG
 The efficient coding hypothesis suggests that the statistics of natural ...
 
 III-77 – III-78
@@ -15221,15 +14192,10 @@ Tao Hu 3,4
 Dmitri Chklovskii 3,4...
 
 DU
-GALLANT@BERKELEY.EDU
-KAMIL@CMRR.UMN.EDU
 The relationship between mental and external images has been intensely debated for a millennium.
 
 ing to low-level visual features (i.e., retinotopic location, orientation, and spatial
 frequency) to identify complex mental images from ultrahigh-...
-
-
---- Page 221 ---
 
 without additional assumptions (Graham et al., 2006) because the analysis is performed in the Fourier domain
 and the transformation back to real sp...
@@ -15257,9 +14223,6 @@ experimentally by presenting stimuli with varying spatiotemporal correlations to
 Louis
 2 Baylor College of Medicine
 3 University of Rochester
-SUNKARA@BCM.EDU
-GDEANGELIS@CVS.ROCHESTER.EDU
-ANGELAKI@CABERNET.CNS.BCM.EDU
 Moving thro...
 
 For linear translations,
@@ -15304,10 +14267,6 @@ Dora Angelaki ...
 To evaluate extra-retinal and retinal contributions to pursuit
 compensation, we recorded extracellularly from ventral intraparietal area (VIP), whi...
 
-
---- Page 222 ---
-
-ICH@BRAINCORPORATION.COM
 We present anatomically detailed spiking model of the parvo and magno pathways of the retina, primary visual
 cortex (V1), ...
 
@@ -15340,8 +14299,6 @@ Gating of retinal information transmission by saccadic eye movements
 Pablo Jadzinsky
 Stephen Baccus
 Stanford University
-JADZ@STANFORD.EDU
-BACCUS@ST...
 
 Classic results
 (Laughlin, 1981) indicate that a neuron could maximize information transmission by positioning its response curve
@@ -15385,9 +14342,6 @@ cortex (V1), and superi...
 
 DU
 The efficiency of information transmission in neurons has been a long standing focus of study.
-
-
---- Page 223 ---
 
 III-82 – III-83
 using a high information-rate code only very briefly after a saccade, the cell encodes a new visual scene quickly.
@@ -15437,9 +14391,6 @@ Daryl Goh...
 
 Moreover, motion estimation models that utilize odd-ordered correlations are able to
 distinguish between light and dark edges, something that 2nd o...
-
-
---- Page 224 ---
 
 These
 stimuli separate the motion information contained in 3rd and higher-order correlations from that specified by 2ndorder
@@ -15502,7 +14453,6 @@ dependent manner
 Nathan Hall
 Carol Colby
 University of Pittsburgh
-NJH5@CNBC...
 
 III-84 – III-85
 extract third-order correlations to estimate motion in a manner that distinguishes light and dark edges.
@@ -15515,9 +14465,6 @@ as well as neural recordings in humans.
 
 We recorded behavioral data and SC neural activity while monkeys performed a visually triggered
 saccade task.
-
-
---- Page 225 ---
 
 beyond the cooperative effect of the orientation selective neurons.
 
@@ -15551,8 +14498,6 @@ Motion input to the apical tree of layer 5 pyramidal neurons may increase their 
 enhance their response to co-aligned oriented i...
 
 OM
-PGOLSHANI@MEDNET.UCLA.EDU
-M.LENGYEL@ENG.CAM.AC.UK
 Neuronal responses in the cortex show large trial-by-trial variability.
 
 This variability has profound consequences
@@ -15594,9 +14539,6 @@ in V1 of behaving mice
 Gergo Orban 1
 Pierre-Olivier Polack 2
 Peyman Golshani ...
-
-
---- Page 226 ---
 
  must possess mechanisms for detecting,
 enhancing and encoding efficiently the stimuli that are behaviourally relevant for the animal.
@@ -15646,13 +14588,7 @@ Uwe Friederich 1
 Roger Hardie 2
 Stephen Billings 1...
 
-TOLI@BU.EDU
-E.MINGOLLA@NEU.EDU
-MAXVERSACE@GMAIL.COM
 The ability to explore and learn about one’s surroundings is a critical capacity that facilitat...
-
-
---- Page 227 ---
 
 III-89 – III-90
 active vision system that autonomously makes decisions about where to look, acts on those decisions in the
@@ -15696,7 +14632,6 @@ Finally, we show how a modified plug-in estimate of
 the entropy can be used for bias correction.
 
 ONTO.EDU
-ZEMEL@CS.TORONTO.EDU
 Connectionist machine learning originates in the idea of designing adaptive computational frameworks which
 resemble n...
 
@@ -15723,9 +14658,6 @@ Richard Zemel 2
 imum entropy models have become popular statistical models in neuroscience and other areas of biology,
 and can be useful for quantifying the coding...
 
-
---- Page 228 ---
-
 In this work, we examine how a the limit of the restricted Boltzmann machine
 (RBM), a popular class of undirected graphical models for unsupervised...
 
@@ -15733,7 +14665,6 @@ Internally generated transitions in multi-state recurrent neural networks
 Sean Escola
 Larry Abbott
 Columbia University
-SEAN@NEUROTHEORY.COLUMBIA.ED...
 
 For example,
 networks in primate motor cortex during reaching tasks exhibit very different dynamics during the delay period
@@ -15760,8 +14691,6 @@ Furthermore, by adding noise at the
 level of the fixed-point network, the system begins to resemble an arbitrary Markov chain.
 
 AIL.COM
-MR2666@COLUMBIA.EDU
-SF2237@COLUMBIA.EDU
 Brain processes arise from the interaction of a vast number of elements.
 
 Despite the enormous number of involved
@@ -15790,16 +14719,12 @@ Omri Barak
 Mattia Rigotti
 Stefano Fusi
 Columbia University
-DM2913@...
 
 We discuss various issues surrounding this representation, and show how it easily
 allows topological constraints to be enforced in spike-based hidd...
 
 When applied to data, this method uncovers unexpected
 dynamics such as oscillations that are phase-locked to transition times (Escola and Paninski,...
-
-
---- Page 229 ---
 
 III-93 – III-94
 implement this scheme, every module has to disregard the state of any module not involved in a particular interaction.
@@ -15832,9 +14757,6 @@ James L.
 McClelland
 Surya Ganguli
 Stanford University
-ASAXE@STANFORD.EDU
-MCCLELLAND@STANFORD.EDU
-SGANGULI@STANFORD.EDU
 Many psychology experiments have reve...
 
 plant/animal) before they can make finer
@@ -15865,15 +14787,12 @@ Disentangling serial adaptation using a biophysically constrained model
 Bongsoo Suh
 Stephen Baccus
 Stanford University
-BSSUH@STANFORD.EDU
-BACCUS@ST...
 
 Because neural recordings of typically have no access to transformations
 occurring at lower levels, the presence of such intermediate processing po...
 
 Retinal ganglion cells adapt to temporal contrast
 in at least two stages, with separate components of adaptation in the membrane potential and spik...
-
 
 In the brain, sensory information is transformed across successive layers of spatiotemporal filtering, thresholds
 and nonlinear adaptive processing.
@@ -15887,9 +14806,6 @@ transitions in performan...
 
 ansformed across successive layers of spatiotemporal filtering, thresholds
 and nonlinear adaptive processing.
-
-
---- Page 230 ---
 
 Recently we reported that a simple biophysical model of synaptic vesicle cycling captures
 adaptive processing seen in the salamander ganglion cell ...
@@ -15959,16 +14875,12 @@ connection weights.
 
 Jesper Sjöström 2 JESPER.SJOSTROM@MCGILL.CA
 Mark van Rossum 1
-MVANROSS@INF.ED.AC.UK
 1 University of Edinburgh
 2 McGill University
 210 COSYNE 2013
 
 Cortical networks are dominated by
 excitatory neurons and synapses, are sparsely connected, and function with stereotypically distributed connectio...
-
-
---- Page 231 ---
 
 Therefore, a correct identification of short-term plasticity is an important
 step towards understanding and modeling neural systems.
@@ -16032,9 +14944,6 @@ stage.
 lar processes, operating at multiple timescales, which, through non-linear
 and stochastic interactions, may entail a highly complex Input-Output (I...
 
-
---- Page 232 ---
-
 III-99 – III-100
 Different areas of the cortex are linked to each other thanks to long range connections that travel through white
 matter.
@@ -16071,8 +14980,6 @@ Conditional random fields for spiking populations of neurons
 Emily Denton
 Richard Zemel
 University of Toronto
-DENTON@CS.TORONTO.EDU
-ZEMEL@CS.TORONT...
 
 An additional
 novel aspect of the model is that the generated spikes correspond to the MAP estimate, offering an alternative
@@ -16114,16 +15021,10 @@ We apply this framework to model time-varying
 stimulus data and corresponding spiking population responses, achieving promising preliminary results.
 
 n Science
-PRCAMP@MATH.UMN.EDU
-MABUICE@GMAIL.COM
-NYKAMP@MATH.UMN.EDU
 Understanding the influence of network structure on neural dynamics is a fundam...
 
 Our analytic results are based on equations for mean population activity
 and correlations that we derive using path integrals and moment hierarchy ...
-
-
---- Page 233 ---
 
 the primary ways in which the network motifs influence dynamics.
 
@@ -16132,9 +15033,6 @@ propensity of a network to globally synchronize increases with the prevalence of
 
 Finally, we present ongoing work investigating when these second-order equations
 break down, and how they might be corrected by higher order approx...
-
-
---- Page 234 ---
 
 G., 33, 98
 Bathellier B., 74
@@ -16168,9 +15066,6 @@ Aonishi T., 127
 Arabzadeh E., 141
 Archer E., 47,...
 
-
---- Page 235 ---
-
 M., 153
 Chaisanguanthum K., 135
 Chalasani S., 78
@@ -16187,9 +15082,6 @@ Clandinin T., 30, 203
 Clark D., 30, 203
 Clifford C.
 
-
---- Page 236 ---
-
 B., 97
 Gregor K., 92
 Greschner M., 89
@@ -16201,7 +15093,6 @@ Guetig R., 41
 Guitchounts G., 73
 216 COSYNE 2013
 
-51
 Gopal V., 199
 Gorchetchnikov A., 206
 Gordon D., 25
@@ -16231,9 +15122,6 @@ Felsen G., 59
 Fernandes H., 34
 Ferrera V., 55
 Fetter ...
-
-
---- Page 238 ---
 
 K., 42
 Lindbloom-Brown Z., 40
@@ -16282,9 +15170,6 @@ Meir R., 211
 Meliza D., 183
 Mendonca A.
 
-
---- Page 239 ---
-
 A., 148
 Nandy A., 184
 Narayanan N., 53
@@ -16296,9 +15181,6 @@ Nawrot M., 172
 Negrello M., 82
 Neishabouri A., 1...
 
-
---- Page 240 ---
-
 N., 45, 88, 135
 Safaai H., 185
 Saggau P., 93, 143
@@ -16309,10 +15191,6 @@ Sanders H., 198
 Sanders J., 165
 Santaniello S., ...
 
-
---- Page 241 ---
-
-170
 Sommer F., 71
 Sommer T., 114
 Sompolinsky H., 69, 164

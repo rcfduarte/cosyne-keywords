@@ -399,8 +399,6 @@ for chronic implants
 Drop by our table at COSYNE for a demo
 www.white-matter.com
 
-sales@white-matter.com
-
 +1 (510) 409-0144
 
 About Cosyne
@@ -813,8 +811,6 @@ Tatiana Engel, Cold Spring Harbor Laboratory (invited) . . . . . . . . . . . . .
 
 COSYNE 2023
 
-1
-
 Program
 11:30
 
@@ -900,8 +896,6 @@ Poster Session II
 Saturday, 11 March 2023
 Session 6: Evidence accumulation and decision making
 (Chair: Nathalie Rochefort)
-
-2
 
 09:00
 
@@ -1034,8 +1028,6 @@ Srdjan Ostojic, Ecole Normale Superieure (invited) . . . . . . . . . . . . . . .
 
 COSYNE 2023
 
-3
-
 Program
 09:45
 
@@ -1079,8 +1071,6 @@ Lunch break
 
 Session 12: Credit assignment in the brain
 (Chair: Cristina Savin)
-
-4
 
 14:00
 
@@ -1177,8 +1167,6 @@ Guillermo Martin-Sanchez, William Podlaski, Christian Machens, Champalimaud Foun
 
 COSYNE 2023
 
-5
-
 Posters 1
 1-021. Robust multiband drift estimation in electrophysiology data
 Charlie Windolf, Angelique C Paulk, Yoav Kﬁr, Eric Trautmann, Samuel Garcia, Domokos Meszena,
@@ -1234,8 +1222,6 @@ University . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 1-042. The least-control principle for local learning at equilibrium
 Alexander Meulemans, Nicolas Zucchet, Seijin Kobayashi, Johannes von Oswald, Joao Sacramento, ETH
 Zurich . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 69
-
-6
 
 COSYNE 2023
 
@@ -1298,8 +1284,6 @@ Max Planck Society . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
 COSYNE 2023
 
-7
-
 Posters 1
 1-066. A causal inference model of spike train interactions in fast response regimes
 Zachary Saccomano, Asohan Amarasingham, Graduate Center, City University of New York . . . . . . . 81
@@ -1356,8 +1340,6 @@ John Beninger, Julian Rossbroich, Katalin Toth, Richard Naud, University of Otta
 1-087. Decoding stress susceptibility from activity in amygdala-ventral hippocampal network
 Frances Xia, Valeria Fascianelli, Nina Vishwakarma, Frances Ghinger, Stefano Fusi, Mazen Kheirbek,
 University of California San Francisco . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 91
-
-8
 
 COSYNE 2023
 
@@ -1420,8 +1402,6 @@ Yanjun Sun, Lisa Giocomo, Stanford University . . . . . . . . . . . . . . . . . 
 
 COSYNE 2023
 
-9
-
 Posters 1
 1-112. Human Spinal Epidural Neuromodulation Modeling and Stimulation Effect Prediction
 Hongda Li, Yanan Sui, Tsinghua University . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 104
@@ -1478,8 +1458,6 @@ Aaditya Prasad, Uri Manor, Talmo Pereira, Salk Institute for Biological Studies 
 1-136. NeuralPlayground: A Standardised Environment for Evaluating Models of Hippocampus and Entorhinal Cortex
 Clementine Domine, Rodrigo Carrasco-Davis, Andrew Saxe, Luke Hollingsworth, Caswell Barry, University College London . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 116
 
-10
-
 COSYNE 2023
 
 Posters 1
@@ -1497,8 +1475,6 @@ Yun Chen, Yiheng Zhang, He Cui, Institute of Neuroscience, Chinese Academy of Sc
 
 COSYNE 2023
 
-11
-
 Posters 2
 
 Poster Session 2
@@ -1507,8 +1483,6 @@ Friday 10 March, 2023
 
 2-001. AI-driven cholinergic theory enables rapid and robust cortex-wide learning
 Maija Filipovica, Kevin Kermani Nejad, Will Greedy, Heng Wei Zhu, Rui Ponte Costa, University of Bristol
-
-118
 
 2-002. A predictive learning model for cognitive maps that generate replay
 Daniel Levenstein, Adrien Peyrache, Blake Richards, McGill University . . . . . . . . . . . . . . . . . . . 119
@@ -1561,8 +1535,6 @@ Di Kang, Ugur Dag, Ijeoma Nwabudike, Matthew Gomes, Eric Bueno, Jungsoo Kim, Ada
 Estrem, Sarah Pugliese, Ziyu Wang, Emma Towlson, Steven Flavell, Massachusetts Institute of Technology (MIT) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 128
 2-022. A probabilistic framework for task-aligned intra- and inter-area neural manifold estimation
 Edoardo Balzani, Jean-Paul Noel, Pedro Herrero-Vidal, Dora Angelaki, Cristina Savin, New York University 129
-
-12
 
 COSYNE 2023
 
@@ -1625,8 +1597,6 @@ University . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
 COSYNE 2023
 
-13
-
 Posters 2
 2-046. A low-dimensional signature of global brain state in the superior colliculus of the macaque
 Richard Johnston, Matthew Smith, Carnegie Mellon University . . . . . . . . . . . . . . . . . . . . . . . 141
@@ -1687,8 +1657,6 @@ Carlos Wert Carvajal, Raunak Basu, Albert Miguel-Lopez, Hiroshi Ito, Tatjana Tch
 of Bonn . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 151
 2-068. All-Optical Investigation of Schaffer Collateral Synapses in vivo
 Cynthia Rais, J Simon Wiegert, Center for Molecular Neurobiology Hamburg . . . . . . . . . . . . . . . . 152
-
-14
 
 COSYNE 2023
 
@@ -1753,8 +1721,6 @@ Blake Bordelon, Cengiz Pehlevan, Harvard University . . . . . . . . . . . . . . 
 
 COSYNE 2023
 
-15
-
 Posters 2
 2-092. Computational mechanisms underlying thalamic regulation of prefrontal signal-to-noise ratio in
 decision making
@@ -1810,8 +1776,6 @@ Zhenrui Liao, Attila Losonczy, Columbia University . . . . . . . . . . . . . . .
 Audrey Teasley, Gabriel Ocker, Boston University . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 174
 2-113. Coherence inﬂuences the dimensionality of communication subspaces
 Shivang Rawat, David Heeger, Stefano Martiniani, New York University . . . . . . . . . . . . . . . . . . . 175
-
-16
 
 COSYNE 2023
 
@@ -1872,8 +1836,6 @@ Svenja Nierwetberg, Andrew Macaskill, David Orme, University College London . . 
 
 COSYNE 2023
 
-17
-
 Posters 2
 2-138. A thalamocortical circuit gates memory consolidation
 Andrew Toader, Josue Regalado, Yan Ran Li, Andrea Terceros, Nakul Yadav, Sloane Satow, Alessandra
@@ -1885,8 +1847,6 @@ Aravinthan D T Samuel, Sahand Jamal Rahi, EPFL . . . . . . . . . . . . . . . . .
 2-140. Cerebellar involvement in supra-second time prediction
 Ellen Boven, Jasmine Pickford, Joseph Pemberton, Nadia Cerminara, Rui Ponte Costa, Richard Apps,
 University of Bristol . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 188
-
-18
 
 COSYNE 2023
 
@@ -1948,8 +1908,6 @@ Yoav Ger, Eliya Nachmani, Lior Wolf, Nitzan Shahar, Tel Aviv University . . . . 
 
 COSYNE 2023
 
-19
-
 Posters 3
 3-021. Traveling UP states in the post-subiculum reveal an anatomical gradient of intrinsic properties
 Dhruv Mehrotra, Daniel Levenstein, Adrian Duszkiewicz, Sam Booker, Angelika Kwiatkowska, Adrien
@@ -2007,8 +1965,6 @@ Jonathan W Pillow, Princeton Neuroscience Institute . . . . . . . . . . . . . . 
 Jenelle Feather, Josh McDermott, Flatiron Institute / New York University . . . . . . . . . . . . . . . . . . 209
 3-043. Population activity in sensory cortex informs conﬁdence in a perceptual decision
 Zoe Boundy-Singer, Corey M Ziemba, Robbe Goris, UT Austin . . . . . . . . . . . . . . . . . . . . . . . 209
-
-20
 
 COSYNE 2023
 
@@ -2072,8 +2028,6 @@ Maximilian Hoffmann, Jorg Henninger, Johannes Veith, Lars Richter, Benjamin Judk
 
 COSYNE 2023
 
-21
-
 Posters 3
 3-066. Hippocampal CA2 modulates its geometry to solve the memory-generalization tradeoff for social
 memory
@@ -2136,8 +2090,6 @@ Yue Liu, Xiao-Jing Wang, New York University . . . . . . . . . . . . . . . . . .
 Cheol Jun Cho, Edward Chang, Gopala Anumanchipalli, University of California, Berkeley . . . . . . . . 231
 3-089. A Method for Testing Bayesian Models Using Neural Data
 Gabor Lengyel, Sabyasachi Shivkumar, Ralf Haefner, University of Rochester . . . . . . . . . . . . . . . 232
-
-22
 
 COSYNE 2023
 
@@ -2207,8 +2159,6 @@ Nicholas Barendregt, Zachary Kilpatrick, Joshua Gold, Kresimir Josic, University
 
 COSYNE 2023
 
-23
-
 Posters 3
 3-114. An optoﬂuidic platform for interrogating chemosensory behavior and brainwide neural representation
 Kwun Hei Samuel Sy, Yu Hu, Danny C W Chan, Roy C H Chan, Jing Lyu, Zhongqi Li, Kenneth K Y
@@ -2266,8 +2216,6 @@ Sandra Nestler, Moritz Helias, Matthieu Gilson, Forschungszentrum Juelich . . . 
 Saray Soldado-Magraner, Michael J Seay, Rodrigo Laje, Dean Buonomano, University of California, Los
 Angeles . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 256
 
-24
-
 COSYNE 2023
 
 Posters 3
@@ -2283,11 +2231,7 @@ Olesia Dogonasheva, Denis Zakharov, Anne-Lise Giraud, Boris Gutkin, ecole Normal
 
 COSYNE 2023
 
-25
-
 Posters 3
-
-26
 
 COSYNE 2023
 
@@ -2295,11 +2239,7 @@ COSYNE 2023
 
 COSYNE 2023
 
-27
-
 Posters 3
-
-28
 
 COSYNE 2023
 
@@ -2352,8 +2292,6 @@ were inconsistent with ad hoc hypotheses proposed previously and instead reveale
 latent circuitfrom neural response data. Our theory enables us to causally validate the inferred circuit mechanism
 
 COSYNE 2023
-
-29
 
 T-4 – T-7
 via patterned perturbations of activity and connectivity in the high-dimensional network. This work opens new
@@ -2411,8 +2349,6 @@ variables drive neural activity. In parallel and, likely, in response to this tr
 from simple, interpretable models of how stimuli relate to neural activity, such as GLMs, to deep neural network
 models (DNNs) that lack interpretability. I will argue for sparsity and temporal structure in latent representations
 as mild forms of inductive biases for DNN models of neural data, which can let us enjoy both the interpretability of
-
-30
 
 COSYNE 2023
 
@@ -2474,8 +2410,6 @@ fully random population structure, we found that ﬂexible inputoutput mappings 
 population structure that can be described in terms of multiple sub-populations. Our analyses revealed that
 
 COSYNE 2023
-
-31
 
 T-12 – T-15
 such a sub-population organisation enables ﬂexible computations through a mechanism based on gain-controlled
@@ -2539,8 +2473,6 @@ HENDRIKJE . NIENBORG @ NIH . GOV
 3 National Institutes of Health (NIH), Bethesda, USA
 4 University of Tuebingen, Tuebingen, Germany
 
-32
-
 COSYNE 2023
 
 T-16
@@ -2592,8 +2524,6 @@ kinematics. These results support the notion that neural activity patterns of L2
 dynamical systems models.
 
 COSYNE 2023
-
-33
 
 T-17 – T-18
 
@@ -2660,8 +2590,6 @@ the suppression and selection-vector mechanisms in RNNs trained on a context-dep
 task-related dynamics in the RNN [3]. The latent circuit model revealed the suppression of irrelevant stimulus representations in the RNN, which led to fading of the effective connectivity leading to context-dependent changes
 in the selection vector. This work links the dynamical-systems description of cognitive computations to the underlying circuit structure, opening new possibilities for causal manipulations of the neural networks to validate these
 mechanisms in experiments.
-
-34
 
 COSYNE 2023
 
@@ -2731,8 +2659,6 @@ pursuit. Our ﬁndings provide insight into how a derivative term can be impleme
 represent a prediction of future error.
 
 COSYNE 2023
-
-35
 
 T-21 – T-22
 
@@ -2814,8 +2740,6 @@ deep learning neural predictive models, we create a low dimensional functional �
 neuron. We then map the anatomical and transcriptomic proﬁles of the same neurons in vitro using barcoding
 and in situ sequencing. Our human-in-the-loop pipeline enables in-vivo to in-vitro registration of the same cells,
 
-36
-
 COSYNE 2023
 
 T-23 – T-24
@@ -2886,8 +2810,6 @@ grid cells provide a low-dimensional basis of space under random foraging, a sig
 as found here, acts as the low-dimensional basis of spaces under directed action.
 
 COSYNE 2023
-
-37
 
 T-25 – T-26
 
@@ -2967,8 +2889,6 @@ functional hierarchy. Here, we present results from simultaneous recordings and 
 that challenge this modular, feedforward hypothesis. Contrary to this hypothesis, we found that ADS and FOF are
 indistinguishable in their timescales and strength of encoding and decoding of the accumulator value. Further,
 accumulator estimates from the two areas show no discernible lead-lag relationship and their communication
-
-38
 
 COSYNE 2023
 
@@ -3051,8 +2971,6 @@ KEPECS @ WUSTL . EDU
 
 COSYNE 2023
 
-39
-
 T-29 – T-30
 3 Humboldt University of Berlin
 4 Bernstein Center for Computational Neuroscience
@@ -3121,8 +3039,6 @@ DEMBA @ SEAS . HARVARD. EDU
 
 One of the primary goals of neuroscience is to understand how features encoded in activity of single neurons support computations at the population level and ultimately the behavior of organisms. The ever-increasing amounts
 of neural data produced by new experimental techniques have led to the development of new unsupervised di-
-
-40
 
 COSYNE 2023
 
@@ -3208,8 +3124,6 @@ social and physical pain.
 
 COSYNE 2023
 
-41
-
 T-32 – T-33
 
 T-32. Exploring the architectural biases of the canonical cortical microcircuit
@@ -3267,8 +3181,6 @@ speciﬁc modular responses, as long as they match the intrinsic wavelength, and
 case. This work is the ﬁrst evidence of the Turing mechanism in vivo in neural circuits and suggests that early
 networks are utilizing such a mechanism to build networks of large-scale coordinated activity that establish and
 reﬁne future functional networks for perception.
-
-42
 
 COSYNE 2023
 
@@ -3337,8 +3249,6 @@ are currently investigating. In conclusion, ACtx projection neuron sub-types dif
 
 COSYNE 2023
 
-43
-
 T-36 – T-37
 
 T-36. From Behavioral Syllables to the Book of Life: A Dynamic Behavioral
@@ -3405,8 +3315,6 @@ of non-normality in neural dynamics. Taken together, our results demonstrate fee
 normative characterization of neural dynamics, and provides insights into how speciﬁc features of dynamical
 systems shapes their controllability under feedback and feedforward policies.
 
-44
-
 COSYNE 2023
 
 T-38 – T-39
@@ -3468,8 +3376,6 @@ this variance is strongly correlated with cell type, suggesting that variance is
 microcircuit.
 
 COSYNE 2023
-
-45
 
 T-40 – T-41
 
@@ -3534,8 +3440,6 @@ is trained to maintain a tight E/I balance. In artiﬁcial neural network simula
 suggesting that BIG can effectively assign credit through multilayer networks. This approach thus promises to
 draw a throughline from the computational goal of credit assignment to its implementation in known physiology
 and plasticity rules.
-
-46
 
 COSYNE 2023
 
@@ -3608,8 +3512,6 @@ time horizon.
 
 COSYNE 2023
 
-47
-
 T-44 – 1-001
 
 T-44. The geometry of sensory and cognitive representations implies a populations causal impact on choice
@@ -3675,8 +3577,6 @@ tones. Prior to training, a greater proportion of individual NDNF-INs were capab
 stimuli than pyramidal neurons. Following training, both NDNF-INs and pyramidal neurons displayed a preference
 for alternating tones, demonstrating learning-dependent plasticity that may be facilitated by NDNF-IN activity. Finally, ongoing experiments are combining holographic optogenetic stimulation with multiplane imaging to activate
 subsets of NDNF-INs, such as those with overlapping receptive ﬁelds, while recording from pyramidal neurons in
-
-48
 
 COSYNE 2023
 
@@ -3744,8 +3644,6 @@ instance from suboptimal inference or computation noise (Findling and Wyart, 202
 variability such as Poisson-like noise.
 
 COSYNE 2023
-
-49
 
 1-004 – 1-005
 
@@ -3822,8 +3720,6 @@ uncertainty. We have established a framework to directly contrast competing hypo
 distributions can be represented in neural populations. Importantly, new measures were developed to dissociate
 alternative coding schemes and to identify their hallmarks in the population activity. Reliability and robustness of
 
-50
-
 COSYNE 2023
 
 1-006 – 1-007
@@ -3894,8 +3790,6 @@ language processing (NLP) models capable of capturing the unique sequence of wor
 phrases and sentences to study the neural activities of elements in conversation. Our results showed a remarkable
 
 COSYNE 2023
-
-51
 
 1-008 – 1-009
 convergence between deep learning embeddings and brain activities in frontotemporal areas at a wide range of
@@ -3972,8 +3866,6 @@ natural images poses enough constraints on models to exhibit human-like behavior
 of WM capacity tasks. In change detection tasks, the detection accuracy decreases rapidly when the number of
 stimuli to be remembered increases. In continuous report tasks, the ﬁdelity of the report again decreases rapidly
 
-52
-
 COSYNE 2023
 
 1-010 – 1-011
@@ -4044,8 +3936,6 @@ must rapidly distinguish between vocalizations intended for navigation and those
 Here, we used two-photon calcium imaging in the awake big brown bat, to enable large-scale (7,868 neurons in
 
 COSYNE 2023
-
-53
 
 1-012 – 1-013
 three bats), spatially resolved recordings in the inferior colliculus (IC) during auditory playback. We discovered
@@ -4121,8 +4011,6 @@ STEFAN . REMY @ DZNE . DE
 7 Nagoya City University Graduate School of Medical Sciences
 8 RIKEN Center for Brain Science
 9 Gladstone Institute of Data Science and Biotechnology
-
-54
 
 COSYNE 2023
 
@@ -4203,8 +4091,6 @@ FLAVELL @ MIT. EDU
 
 COSYNE 2023
 
-55
-
 1-016 – 1-017
 Changes in an animals behavior and internal state are accompanied by widespread changes in activity across
 its brain. However, how neurons across the brain encode behavior and how this is impacted by state is poorly
@@ -4267,8 +4153,6 @@ We build a recurrent neuro-astrocyte network in which each astrocyte modulates t
 synapses, motivated by astrocytic tiling of neural space. Astrocytes in the model are sensitive to the association
 rule or context and propagate, in essence, a low-rank perturbation to the synaptic weights of the neural network.
 We show that fast learning can converge in the presence of these perturbations, leading to a single context-
-
-56
 
 COSYNE 2023
 
@@ -4345,8 +4229,6 @@ animal as “meaningful causal targets” and propose that mesolimbic dopamine s
 is a meaningful causal target. We found that our model makes similar predictions as RPEs under commonly
 
 COSYNE 2023
-
-57
 
 1-020 – 1-021
 studied experimental settings. Hence, to distinguish between the two hypotheses (RPEs or causal associations),
@@ -4425,8 +4307,6 @@ EV 2430@ COLUMBIA . EDU
 High-density electrophysiology probes have opened new possibilities for systems neuroscience in human and
 non-human animals, but probe motion poses a challenge for downstream analyses, particularly in human record-
 
-58
-
 COSYNE 2023
 
 1-022 – 1-023
@@ -4500,8 +4380,6 @@ implemented two-alternative-choice tasks, prompting mice to categorize auditory 
 a range of arousal levels. We show that mice transition between minutes-long optimal, sub-optimal, and disen-
 
 COSYNE 2023
-
-59
 
 1-024 – 1-025
 gaged performance states, and selectively maintain persistent optimal states. We also ﬁnd that the likelihood of
@@ -4579,8 +4457,6 @@ A . FAISAL @ IMPERIAL . AC. UK
 1 Imperial College London
 2 Department of Bioengineering
 
-60
-
 COSYNE 2023
 
 1-026 – 1-027
@@ -4649,8 +4525,6 @@ Gating represents multiplicative interactions in neural systems, and are well kn
 circuits. Recently neural networks with gating have attracted increased attention. Gated Linear Networks (GLNs)
 
 COSYNE 2023
-
-61
 
 1-028 – 1-029
 have been studied for their interesting capabilities such as biologically plausible learning and reduced forgetting
@@ -4725,8 +4599,6 @@ MNI @ PITT. EDU
 1 University of Pittsburgh School of Medicine
 2 Otolaryngology, Neurobiology
 
-62
-
 COSYNE 2023
 
 1-030 – 1-031
@@ -4786,8 +4658,6 @@ Midbrain dopamine (DA) activity is implicated in reinforcement learning (RL). DA
 reward prediction error (RPE), a key quantity in many RL algorithms used to modulate updates to state-reward and
 
 COSYNE 2023
-
-63
 
 1-032 – 1-033
 state-action associations. How the state representations underlying these associations are themselves learned
@@ -4852,8 +4722,6 @@ in their modulation with an animals behavioural state, and that this state modul
 ﬁrst principal component (PC) of the gene expression matrix (Bugeon et al. 2022). Here, we ask if this link between transcriptome and state-dependent processing is a general principle that extends across layers, areas, and
 species. To this end, we analysed 6 publicly available single-cell RNA sequencing (scRNA-seq) datasets collected
 from mouse, human, songbird, and turtle forebrains. All data sets contain a similar set of interneurons. In spite
-
-64
 
 COSYNE 2023
 
@@ -4932,8 +4800,6 @@ ECKER @ CS . UNI - GOETTINGEN . DE
 
 COSYNE 2023
 
-65
-
 1-036 – 1-037
 The retina transforms patterns of light into visual feature representations supporting behaviour. In the mouse,
 these representations are distributed across more than 30 types of retinal ganglion cells (RGCs), whose spatial
@@ -5002,8 +4868,6 @@ H - RIECKE @ NORTHWESTERN . EDU
 
 The capacities to learn and to store memories are two of the most important functions of the brain, but these
 abilities are inherently at odds with each other. On one hand, a neuronal network must be ﬂexible enough to
-
-66
 
 COSYNE 2023
 
@@ -5078,8 +4942,6 @@ proposed an answer by integrating intrinsic reward signals into traditional rein
 
 COSYNE 2023
 
-67
-
 1-040
 behavior. However, different choices of intrinsic reward result in fundamentally different exploration strategies.
 Here, we focus on three representative intrinsic reward signals (novelty, surprise, and information-gain) and ask
@@ -5126,8 +4988,6 @@ Finally, we revisited the model and modiﬁed its extrinsic connectivity to repr
 recalibration and error correctionvia a rate code of the error, exhibiting the same negative correlation between
 slope and total error. Our results suggest a mechanism recruiting a rate code of the position error as a neural
 substrate of the interaction between landmarks and path integration.
-
-68
 
 COSYNE 2023
 
@@ -5207,8 +5067,6 @@ allows interpreting an inﬂuential family of cortical models which fall under t
 
 COSYNE 2023
 
-69
-
 1-043 – 1-044
 instantiations of our least-control principle.
 
@@ -5277,8 +5135,6 @@ while the global and slow representations encode visual aspects that persist for
 model provides a potential mechanism by which the visual system can partition and represent features at different
 spatial and temporal resolutions along the visual hierarchy.
 
-70
-
 COSYNE 2023
 
 1-045 – 1-046
@@ -5343,8 +5199,6 @@ is naturally compatible with earlier theories on the circuit’s importance for 
 
 COSYNE 2023
 
-71
-
 1-047 – 1-048
 
 1-047. Two types of locus coeruleus norepinephrine neurons drive reinforcement learning
@@ -5403,8 +5257,6 @@ activity, and found that the duration spent within the oscillator was highly pre
 in extensor burst duration, precise to within tens of milliseconds. These results reveal low-dimensional dynamical
 features in spinal interneuron activity that may be integral in enabling ﬂexible pattern generation and for precisely
 controlling timing variations in motor output.
-
-72
 
 COSYNE 2023
 
@@ -5476,8 +5328,6 @@ regions simultaneously. In some brain regions, these representations change dyna
 
 COSYNE 2023
 
-73
-
 1-052 – 1-053
 the animal remains stable [2]. Here, we propose a population perspective on memory consolidation that reproduces many features of this “representational drift”. We develop an analytically tractable model that is inspired
 by the structure of insect mushroom bodies and an earlier model of working memory [3], in which memories are
@@ -5542,8 +5392,6 @@ Recurrent neural networks have been trained to perform a wide variety of experim
 trained network architectures have not been biologically realistic, typically limiting their analogy with the brain to
 the level of abstract dynamical motifs. For example, they had noiseless dynamics or no separation of excitatory
 and inhibitory cells. The stochastic stabilized supralinear network (SSN) incorporates these features, as well as
-
-74
 
 COSYNE 2023
 
@@ -5615,8 +5463,6 @@ solutions explored by drift are in any way better than initially learned solutio
 sampling of weight solution space and showed that drift leads to sparse activity solutions, which are robust to noise
 
 COSYNE 2023
-
-75
 
 1-056 – 1-057
 and suitable for continual learning. A threshold-linear activation function produces more weights corresponding
@@ -5693,8 +5539,6 @@ cells in the hippocampus of mice traversing two similar, familiar tracks for dif
 more time spent in an environment, the greater the representational drift, regardless of the total elapsed time.
 Our results suggest that spatial representation is a dynamic process, related to the ongoing experiences within a
 speciﬁc context, and is related to the accumulation of new memories rather than to passive forgetting.
-
-76
 
 COSYNE 2023
 
@@ -5774,8 +5618,6 @@ as evidence for distributional reinforcement learning, but is explained by efﬁ
 prediction error neurons may broadcast an efﬁcient reward signal.
 
 COSYNE 2023
-
-77
 
 1-060 – 1-061
 
@@ -5857,8 +5699,6 @@ By doing so, we identiﬁed, on a single-trial basis, a set of internal states t
 proﬁciently perform the task. In both species, facial features just before the animals decision were most predictive
 of trial outcome, and could be distilled into a low number of internal states. While internal states mapped onto
 
-78
-
 COSYNE 2023
 
 1-062 – 1-063
@@ -5929,8 +5769,6 @@ with information-maintenance ability (Figure 4, 5). Our results revealed the bra
 
 COSYNE 2023
 
-79
-
 1-064 – 1-065
 coupling in cognition.
 
@@ -5990,8 +5828,6 @@ neural network. Neurons in the network selectively anticipate sequences in the i
 inhibition mechanism. In sum, our results indicate prediction as a guiding principle for the anticipation of multiple
 spike sequences in both single neurons and recurrent neural networks. Our model shows that the existence of
 reliable spike sequences can be explained by predictive mechanisms at the single-neuron level.
-
-80
 
 COSYNE 2023
 
@@ -6053,8 +5889,6 @@ indicate that the LEC provides a more dynamic, contextual representation that in
 and rewards with the spatial navigation system in a ﬂexible manner.
 
 COSYNE 2023
-
-81
 
 1-068 – 1-069
 
@@ -6128,8 +5962,6 @@ in updating accordingly to the behavioral switch. Multilayer perceptrons trained
 behavioral contingency rapidly increased their performance during cue delivery and before the animals decision.
 Optogenetic suppression experiments(Jaws) of cortical-bulbar feedback suggest that mice rely on cortical feed-
 
-82
-
 COSYNE 2023
 
 1-070 – 1-071
@@ -6201,8 +6033,6 @@ for the dissociation of neural predictors of the upcoming categorical choice and
 
 COSYNE 2023
 
-83
-
 1-072 – 1-073
 used to report this choice. We ﬁnd that the population activity initially represents the level of commitment to a
 categorical choice before transitioning into the stereotypical representation of the motor plan. We show that stimulus strength and prior expectations both bear on the formation of the categorical choice, but not on the formation
@@ -6272,8 +6102,6 @@ we found that a normalization pool that additionally includes multiplicative int
 surround activities can explain our CI predictions. We used tuning properties of MT neurons [DeAngelis and
 Uka 2003] to generate both: (a) biologically-realistic CI predictions and (b) a realistic normalization pool. We
 
-84
-
 COSYNE 2023
 
 1-074 – 1-075
@@ -6340,8 +6168,6 @@ model captures several experimental ﬁndings on normalization and attentional m
 we identify inhibition to be the main determinant of the heterogeneity in these modulations.
 
 COSYNE 2023
-
-85
 
 1-076 – 1-077
 
@@ -6421,8 +6247,6 @@ implemented nonetheless by dynamically decoupling the networks decisions from th
 context evidence. We conducted the same analysis using neural recordings from the dorsomedial striatum (DMS)
 and frontal orienting ﬁeld (FOF) of rats performing the task. The statistical context was encoded in the DMS,
 
-86
-
 COSYNE 2023
 
 1-078 – 1-079
@@ -6499,8 +6323,6 @@ possible.
 
 COSYNE 2023
 
-87
-
 1-080 – 1-081
 
 1-080. Inﬂuence of neuromodulators on brain state transitions in larval zebraﬁsh
@@ -6568,8 +6390,6 @@ We train our model to reconstruct the non-stationary neuronal dynamics from mult
 model training, 1) the non-stationary PLRNN can accurately generate a variety of single-unit ﬁring rate proﬁles,
 2) task-related events can be decoded as well from the PLRNNs latent space as from the original MSU activity,
 3) change points identiﬁed in the PLRNN-generated activity and the original MSU recordings across trials tightly
-
-88
 
 COSYNE 2023
 
@@ -6646,8 +6466,6 @@ generalizes single-neuron adaptive gain control to the level of a population.
 
 COSYNE 2023
 
-89
-
 1-084 – 1-085
 We derive a normative adaptive whitening algorithm which regulates joint second-order statistics of a neural population by adjusting the marginal statistics of an overcomplete auxiliary population. The algorithm operates online,
 and can be mapped onto a recurrent neural network comprising principal cells and gain-modulating interneurons.
@@ -6716,8 +6534,6 @@ averaged over a single sniff. We then analyzed the propagation of sequences in t
 sequences originated in a set of similarly tuned neurons and propagated to more distantly tuned neurons, so
 that the latency of MTC activation was linearly related to distance in tuning space. Analyzing the concentration
 dependence of sequence propagation, we found that the early part of the sequences carried information that was
-
-90
 
 COSYNE 2023
 
@@ -6793,8 +6609,6 @@ sensitivity in comparison to controls. Furthermore, we could decode future rewar
 
 COSYNE 2023
 
-91
-
 1-088 – 1-089
 activity in mice susceptible to CSDS, seconds before mice made their choice, suggesting inﬂexibility in reward
 representations. This was accompanied by reduced sensitivity to reward delivery. We next explored how neural
@@ -6867,8 +6681,6 @@ capture an important aspect of human behavior: when adapting to new information,
 long periods of time contemplating possible futures before acting. For such planning to be rational, its beneﬁts to
 future behavior must at least compensate for the time spent thinking. Here, we capture these properties of human
 
-92
-
 COSYNE 2023
 
 1-090 – 1-091
@@ -6938,8 +6750,6 @@ number of realistic features. In particular, cPCA* can be implemented as a circu
 neurons. The feedforward connectivity undergoes Hebbian or anti-Hebbian plasticity depending on whether it is
 
 COSYNE 2023
-
-93
 
 1-092 – 1-093
 processing a positive or a negative sample. We posit that positive and negative samples arrive via the same
@@ -7011,8 +6821,6 @@ of the cortical column. Recorded LFPs showed an increase in theta power across c
 onset, which was more pronounced in L3 and L5, and signiﬁcantly larger in error versus correct trials. Simulated
 LFPs showed a similar increase in the laminar time-varying theta power around saccade onset, which was also
 
-94
-
 COSYNE 2023
 
 1-094 – 1-095
@@ -7072,8 +6880,6 @@ synthesizing properties of our model class on synthetic data and mice electrophy
 motifs in the discrete state distribution underlying baseline neural activity.
 
 COSYNE 2023
-
-95
 
 1-096 – 1-097
 
@@ -7154,8 +6960,6 @@ precise timings of coordinated motor spikes from the visual encoding of an oscil
 is based on event-based motion detection, coupled with a compound eye model, and an artiﬁcial recurrent neural
 network (RNN) that predicts the hawkmoths comprehensive spike-resolved motor program (precise spike timings
 
-96
-
 COSYNE 2023
 
 1-098 – 1-099
@@ -7227,8 +7031,6 @@ Across the isocortex, these dimensions range nearly from one to six. Higher-dime
 the number of converging modalities, because any number of modalities can converge into a lower-dimensional
 
 COSYNE 2023
-
-97
 
 1-100 – 1-101
 map if some dimensions are either correlated with others or not topographically organized. These results have
@@ -7302,8 +7104,6 @@ training data in time and randomizes the order of these snippets, helping RNN de
 stereotyped open-loop data generalize to the closed-loop setting. We demonstrate this technique in the context
 of simultaneous two-cursor control via RNN decoders, in a person with paralysis enrolled in the BrainGate2 pilot
 
-98
-
 COSYNE 2023
 
 1-102 – 1-103
@@ -7371,8 +7171,6 @@ within and between clusters for different types of synapses could improve the ne
 dynamics. Thus, we use approximate Bayesian computation to estimate the distribution of synapse type-speciﬁc
 
 COSYNE 2023
-
-99
 
 1-104 – 1-105
 clustering levels that lead to optimal network performance. We ﬁnd that localized excitation, combined with more
@@ -7444,8 +7242,6 @@ which trial-to-trial variability in the superﬁcial layer could be predicted by
 prediction accuracy in the inter-laminar communication subspace was weaker in the presence of crowding stimuli.
 Furthermore, the prediction accuracy was worst when the ﬂanking stimuli were in the visual subspace that causes
 
-100
-
 COSYNE 2023
 
 1-106 – 1-107
@@ -7515,8 +7311,6 @@ inputs transiently slowed the dynamics, acted as local resets, and reduced the o
 
 COSYNE 2023
 
-101
-
 1-108 – 1-109
 Consistent with the predictions from the CAN model, animals behavioral variability was captured by a dynamic
 process punctuated by landmark-induced reset events. Our work thus connects the neural phenomenon of EC
@@ -7585,8 +7379,6 @@ of feedforward networks for shared representational structure. In particular, we
 to the tasks has more shared structure than non-modular solutions. This work makes predictions for when and
 where modular structure will be observed in neural populations. In particular, we predict that modular structure
 will emerge when the same outputs are used in conﬂicting behavioral contexts. We are working to connect these
-
-102
 
 COSYNE 2023
 
@@ -7661,8 +7453,6 @@ increased the number of mixed selective place cells but not position coding only
 
 COSYNE 2023
 
-103
-
 1-112 – 1-113
 seen in a sucrose CPP experiment, despite the same behavioral change. Together, using an LN model, our
 work revealed the distinct impact of opposing drug reinforcement on the contextual coding in the hippocampus,
@@ -7727,8 +7517,6 @@ neural circuit, this work provides a prescription for how to embed prespeciﬁed
 attractor manifold in a neural circuit. Thus, our theoretical work furthers our understanding of the relationship
 between neural manifold topologies and computation. The MADE general modeling framework provides a tool for
 directly building clearly interpretable and predictive circuit models of how the brain might represent and integrate
-
-104
 
 COSYNE 2023
 
@@ -7811,8 +7599,6 @@ brain tissue. However, this added capability comes with a trade-off: all observe
 
 COSYNE 2023
 
-105
-
 1-116 – 1-117
 projected onto a 2D imaging plane. Therefore, these signals must be computationally demixed to recover the
 desired neural activity. Furthermore, these large-scale recordings demand computationally fast analyses.
@@ -7878,8 +7664,6 @@ We observe that appropriate combination of masks can effectively mold network co
 changed environment. Speciﬁcally, we demonstrate how synaptic modulation can facilitate performance of the
 network on varying tasks of pattern discrimination and detection and link the (minimum) number of modulatory
 controls to the degrees of freedom in task variation. Our approach creates a useful framework for improving the
-
-106
 
 COSYNE 2023
 
@@ -7948,8 +7732,6 @@ with learning. This indicates that plasticity-dependent synaptic modiﬁcations 
 
 COSYNE 2023
 
-107
-
 1-120 – 1-121
 
 1-120. Neural representation and predictive processing of dynamic visual signals
@@ -8008,8 +7790,6 @@ investigated how other aspects of retinal waves, such as their propagation bias,
 and network performance on both retinal wave and natural movie datasets. Overall, our work sheds light on the
 functional role of spatiotemporally patterned spontaneous activity in the processing of motion in natural scenes,
 suggesting that they provide a training signal to prepare the developing visual system for adult visual processing.
-
-108
 
 COSYNE 2023
 
@@ -8074,8 +7854,6 @@ neural networks (Geadah et al, 2020). Examining how single neurons multiplex dif
 interesting functional implications for network computation.
 
 COSYNE 2023
-
-109
 
 1-124 – 1-125
 
@@ -8144,8 +7922,6 @@ pronounced for low frequency activity (< 1Hz). Increased input combined with a l
 near the SOZ.
 Modeling supports increased multiple timescale adaptation as a reasonable explanation for decreased interictal
 
-110
-
 COSYNE 2023
 
 1-126 – 1-127
@@ -8203,8 +7979,6 @@ hippocampal organization, as in this study, can elucidate mechanisms underlying 
 navigation, and memory formation.
 
 COSYNE 2023
-
-111
 
 1-128 – 1-129
 
@@ -8269,8 +8043,6 @@ and (2) vulnerability to adversarial stimulus perturbations is one of the hallma
 biological perception. This is an important ﬁrst step demonstrating that coding efﬁciency can serve as a normative
 principle underlying robust object recognition.
 
-112
-
 COSYNE 2023
 
 1-130 – 1-131
@@ -8328,8 +8100,6 @@ dimensions capture 85% of the variance, while SPLAT infers no more than 6 patter
 through a sequence of low-dimensional neural computations.
 
 COSYNE 2023
-
-113
 
 1-132 – 1-133
 
@@ -8398,8 +8168,6 @@ temporal context and item-related information, allowing the hidden state of the 
 way during recall as it does during encoding. Our ﬁndings provide a possible answer to how the neural system
 can encode temporal context information and perform sequential memory retrieval. Importantly, the enhanced
 ﬂexibility of our model over TCM allows it to be employed in tasks other than free-recall such as decision making.
-
-114
 
 COSYNE 2023
 
@@ -8481,8 +8249,6 @@ the visual system using deep neural networks.
 
 COSYNE 2023
 
-115
-
 1-136 – 1-137
 
 1-136. NeuralPlayground: A Standardised Environment for Evaluating Models
@@ -8553,8 +8319,6 @@ of goal-directed behavior) but insensitive afterwards (a feature of habitual beh
 accompanied by signatures of automaticity in lick microstructure and pupillary dynamics. Surprisingly, some animals reverted to goal-directed mode after several sessions in habit mode suggesting that transitions to habitual
 decision-making are not permanent. Lesioning the dorso-lateral striatum (area essential for habit formation) im-
 
-116
-
 COSYNE 2023
 
 1-138 – 1-139
@@ -8623,8 +8387,6 @@ internal representation neuron under a hierarchical predictive processing model.
 
 COSYNE 2023
 
-117
-
 1-140 – 2-001
 
 1-140. Dynamical Neural Computation in Predictive Sensorimotor Control
@@ -8687,8 +8449,6 @@ death. Moreover, we demonstrate that in order to obtain such rapid and robust le
 not sufﬁcient, suggesting the need for a tight cholinergic interaction with local cortical circuits. Overall, our work
 provides a novel theoretical framework for cellular-systems neuroscience with which to link cholinergic cortical
 modulation to health and disease.
-
-118
 
 COSYNE 2023
 
@@ -8759,8 +8519,6 @@ even without external reinforcement.
 
 COSYNE 2023
 
-119
-
 2-004 – 2-005
 
 2-004. The tradeoff between ﬁne-tuning and accurate angular integration in
@@ -8828,8 +8586,6 @@ low convergence within HVC such that each HVC neuron receives input from only 2-
 information. Our observations are consistent with a model in which the brainstem-thalamocortical feedback loop
 acts at the syllable timescale (~100 ms) and does not support a model in which the brainstem-thalamocortical
 feedback loop acts at fast timescale (~10 ms) to generate sequences within cortex.
-
-120
 
 COSYNE 2023
 
@@ -8906,8 +8662,6 @@ deterministic) shape space.
 
 COSYNE 2023
 
-121
-
 2-008 – 2-009
 
 2-008. Striatal dopamine encodes movement and value at distinct time points
@@ -8976,8 +8730,6 @@ subpopulations of neurons. Assessing the models long-term predictions, we found 
 majority of neurons would become responsive to the set of sounds used in our study, at least transiently. This
 provides an interesting twist on the common observation that it is difﬁcult to evoke a sensory response in a neuron:
 It may not have been the wrong stimulus, but the wrong day.
-
-122
 
 COSYNE 2023
 
@@ -9061,8 +8813,6 @@ These ﬁndings suggest that with big data, V1 neurons CNN models capture more a
 
 COSYNE 2023
 
-123
-
 2-012 – 2-013
 V1 neurons, providing compelling evidence in support of the complexity and diversity of the neural codes, and
 overcomplete sparse coding theory. The results also demonstrate that these models can potentially be used as
@@ -9129,8 +8879,6 @@ USV playback compared to pure tones, while activity was equivalent during USV an
 This sustained activity may reﬂect increased excitability in a network of recurrently-linked cortical and subcortical
 areas. To examine whether this activity develops with experience, we imaged corticocollicular neurons over co-
 
-124
-
 COSYNE 2023
 
 2-014 – 2-015
@@ -9196,8 +8944,6 @@ during odors. We thus propose that the role of this very ﬁne-timed but non-spe
 inhibition, is to silence background activity during a cue and thus increase the signal-to-noise-ratio of the few PYs
 
 COSYNE 2023
-
-125
 
 2-016 – 2-017
 that encode the cue presentation and initiate the ensuing spiking sequence.
@@ -9270,8 +9016,6 @@ visual patterns, supporting the functional interpretation of the ﬂy behavior. 
 measurements of neural activity, we constrain microcircuit mechanisms of stationary pattern detection, which we
 ﬁnd to include a visual neuron type called Mi4. Overall, our results exemplify how the compact brain of ﬂies takes
 
-126
-
 COSYNE 2023
 
 2-018 – 2-019
@@ -9342,8 +9086,6 @@ results provide new insights and interpretations of brain-wide neural activity a
 for coordinating global neural activity patterns.
 
 COSYNE 2023
-
-127
 
 2-020 – 2-021
 
@@ -9427,8 +9169,6 @@ Serotonin signaling is evolutionarily ancient and controls many aspects of behav
 understood. Here, we examine how serotonin released from a food-responsive neuron in C. elegans alters neural activity at whole-brain scale to induce adaptive behaviors, such slow locomotion and increased pharyngeal
 pumping. A comprehensive in vivo genetic analysis of the six C. elegans serotonin receptors identiﬁes three core
 
-128
-
 COSYNE 2023
 
 2-022 – 2-023
@@ -9497,8 +9237,6 @@ observed a consistent increase in alpha-band synchronization (phase-locking valu
 
 COSYNE 2023
 
-129
-
 2-024 – 2-025
 substantially more pronounced over the hemisphere ipsilateral, rather than contralateral, to the microsaccade
 (p<0.001, permutation test). Demonstrating the robustness of this association, we replicated this ﬁnding in two
@@ -9565,8 +9303,6 @@ neurons of mice escaping from threatening stimuli. Head-restrained mice navigate
 zone and are exposed to threatening stimuli that cause escape-to-shelter responses. To modulate escape behavior we presented repeated stimuli, which caused an increase in the probability and vigor of escape, indicating
 a decrease in the escape threshold. Using this sensitization paradigm and whole-cell recordings we studied the
 cellular mechanisms of escape threshold modulation. We found that repeated presentation of escape-eliciting
-
-130
 
 COSYNE 2023
 
@@ -9645,8 +9381,6 @@ ambiguous. Additionally, we show that sensory information across modalities play
 
 COSYNE 2023
 
-131
-
 2-028 – 2-029
 wing usage. Furthermore, using genetic manipulations, optogenetics, and patch-clamp electrophysiology, we
 explore the roles of individual neurons in wing choices and song patterning. Our ongoing study focuses on the
@@ -9708,8 +9442,6 @@ a neural model with tuned bidirectional connections between oculomotor and senso
 to other task-optimized models, this model correctly predicted that leading principal components of the monkey
 posterior parietal cortex activity should encode their position relative to the goal. These results explain the computational signiﬁcance of motor signals in evidence-integrating circuits and suggest that plasticity between those
 circuits might enable efﬁcient learning of complex tasks.
-
-132
 
 COSYNE 2023
 
@@ -9781,8 +9513,6 @@ JAN . RAMIREZ @ SEATTLECHILDRENS . ORG
 
 COSYNE 2023
 
-133
-
 2-033
 Breathing is a vital sensorimotor behavior maintained throughout life that must be concurrently robust and ﬂexible. Despite the relative simplicity of this behavior, the neural circuits that drive and maintain breathing are
 distributed throughout a large population of anatomically distributed and molecularly diverse neural population
@@ -9832,8 +9562,6 @@ have increased representation of non-chosen actions, reﬂecting knowledge of th
 suggesting credit assignment towards relevant, non-chosen actions. SWR sequences between trials are biased
 towards previously rewarded outcomes but show no signiﬁcant choice modulation. These results suggest that
 theta sequences, but not SWR sequences, support choice evaluation and model-based credit assignment.
-
-134
 
 COSYNE 2023
 
@@ -9922,8 +9650,6 @@ Further, the neurons responded to glutamatergic agonists. Performing visually-gu
 
 COSYNE 2023
 
-135
-
 2-036 – 2-037
 living embryos, we found that embryonic L5 PNs showed tetrodotoxin-sensitive active conductances during both
 periods of increased activity. Together, these results suggest that embryonic activity is mediated similarly as in
@@ -9995,8 +9721,6 @@ Serial thinking is a cognitive function underpinning almost any of our daily act
 and learns ordered sequences that we can remember, process and replay as in motor planning and language
 production. Despite the pervasiveness of such computation, a full understanding of the neuronal machinery un-
 
-136
-
 COSYNE 2023
 
 2-038 – 2-039
@@ -10065,8 +9789,6 @@ motif strength results in lower dimensionality and decreased chaos. To assess th
 effects of partial symmetry and self-coupling on dimensionality, we initialize RNNs with these motifs and train
 
 COSYNE 2023
-
-137
 
 2-040 – 2-041
 them on a multidimensional integration task. RNNs initialized with a wide range of motif strengths have variable
@@ -10143,8 +9865,6 @@ biologically-plausible implementation as a shallow neural circuit. Here we exten
 by optimizing or “reshaping" the random projections themselves. The reshaping of projections is akin to changing
 synaptic connections in the neural circuit implementation of RP models. Applied to recordings of tens of cortical
 
-138
-
 COSYNE 2023
 
 2-042 – 2-043
@@ -10215,8 +9935,6 @@ towards lower forward and higher angular velocities, and an increase in the auto
 
 COSYNE 2023
 
-139
-
 2-044
 These changes drive localized search that persists for seconds after odor loss. To account for these changes, we
 constructed a physiologically-inspired computational model of locomotor control, consisting of units whose sums
@@ -10272,8 +9990,6 @@ cell-body responses. Second, contributions of nonlinear dendritic summation were
 reconstruction of cell-body responses to approaching, receding and dimming stimuli mandates strong low pass
 ﬁltering along the extensive dendritic arbor. The precise input-output mapping allowed to model the dendritic
 properties necessary to reproduce physiological neural responses.
-
-140
 
 COSYNE 2023
 
@@ -10337,8 +10053,6 @@ indicate the brain-wide nature of slow ﬂuctuations in arousal and pose importa
 and movement can be isolated from slow drifts in neural activity (potentially through isolated subspaces).
 
 COSYNE 2023
-
-141
 
 2-047 – 2-048
 
@@ -10411,8 +10125,6 @@ associated with denoising of network representations and alterations in layer di
 the model captures brain data outside of the speech domain. Overall, this work demonstrates that predictive
 dynamics are a candidate mechanism for denoising representations in the human auditory system. Furthermore,
 our network model provides a testbed for hypotheses regarding the dynamics of auditory robustness.
-
-142
 
 COSYNE 2023
 
@@ -10488,8 +10200,6 @@ the impact of cell-type-speciﬁc synaptic plasticity on a wide range of computa
 
 COSYNE 2023
 
-143
-
 2-051 – 2-053
 
 2-051. Hippocampal coding during visual deliberation in freely moving birds
@@ -10558,8 +10268,6 @@ M . HENNIG @ ED. AC. UK
 5 Institute for Adaptive and Neural Computation
 
 Recent studies of motor control have shown that the neural population activity in motor cortical areas has a lowdimensional structure: a low number of latent dynamical factors that explain a large fraction of neural variability.
-
-144
 
 COSYNE 2023
 
@@ -10634,8 +10342,6 @@ a hiring algorithm used by Amazon was inevitably trained to favor men over women
 
 COSYNE 2023
 
-145
-
 2-056 – 2-057
 US hospitals to estimate the need for additional medical care favored white patients over black patients. While
 the danger of biased algorithms automating and perpetuating existing human biases is known, here we suggest
@@ -10699,8 +10405,6 @@ a combined neural-behavioral dynamical model. By simultaneously accounting for n
 measured input during learning, this method dissociates intrinsic behaviorally relevant neural dynamics from both
 measured input dynamics and other intrinsic neural dynamics and prioritizes their learning so that they are not
 missed/masked by other intrinsic neural dynamics. First, in simulations, we show that accounting for input but not
-
-146
 
 COSYNE 2023
 
@@ -10766,8 +10470,6 @@ but not during non-fearful pausing prior to fear induction. Supporting this, NR 
 by behavioral information using a gradient boosted decision trees model following fear induction, but poorly predicted before. By selectively inactivating CA1-projecting NR neurons following fear induction, we extended the
 
 COSYNE 2023
-
-147
 
 2-060 – 2-061
 length of fear-induced freezing epochs, both during inactivation and on the following day when NR was no longer
@@ -10839,8 +10541,6 @@ lateral visual cortex as mice passively viewed two distinct visual stimuli for h
 a stimulus resulted in transient, stimulus-speciﬁc reactivations during the following minute. Stimulus reactivation
 rates decreased across time, and strongly reﬂected the content of the most recently presented stimulus. These
 reactivations depended on local circuit activity, as they were abolished by local silencing during the preceding
-
-148
 
 COSYNE 2023
 
@@ -10920,8 +10620,6 @@ TONYLICY @ ION . AC. CN
 
 COSYNE 2023
 
-149
-
 2-064 – 2-065
 5 Institute of Neuroscience, Center for Excellence in Brain Science and Intelliigence Technology, CAS
 
@@ -10989,8 +10687,6 @@ MICHAEL . REIMANN @ EPFL . CH
 1 EPFL
 2 Blue Brain Project
 3 BBP
-
-150
 
 COSYNE 2023
 
@@ -11065,8 +10761,6 @@ TATJANA . TCHUMATCHENKO @ UNI - MAINZ . DE
 
 COSYNE 2023
 
-151
-
 2-068 – 2-069
 4 Goethe University
 5 Max Planck Institute for Brain Research
@@ -11124,8 +10818,6 @@ FEE @ MIT. EDU
 2 Brain and Cognitive Science
 3 Allen Institute
 4 Massachusetts Institute of Technology
-
-152
 
 COSYNE 2023
 
@@ -11188,8 +10880,6 @@ of perceptual as opposed to decision certainty in V1, and suggest that perceptua
 variability rather than the magnitude of neural responses.
 
 COSYNE 2023
-
-153
 
 2-071 – 2-072
 
@@ -11254,8 +10944,6 @@ compound of forward and backward cues, regardless of whether they predicted the 
 general excitatory response to the backward cues when delivered unexpectedly. These results suggest dopamine
 release contributes to backward reward-cue associations, demonstrating dopamine acts as a universal teaching
 signal for learning regardless of motivational signiﬁcance of the predicted outcome.
-
-154
 
 COSYNE 2023
 
@@ -11333,8 +11021,6 @@ olfactory system. This allows us to uncover a novel result, namely that there is
 
 COSYNE 2023
 
-155
-
 2-075 – 2-076
 the representation of food related odorants in the lateral horn that is directly related to the small structural bias
 of the mushroom body. This opens a new perspective on the interaction between innate and learned olfactory
@@ -11403,8 +11089,6 @@ subspaces. Finally, and most critical for the present results, distinct computat
 one another. We applied SCA to four diverse neural datasets: motor cortex activity recorded from a reaching
 monkey, motor cortex activity from monkeys performing a unimanual and bimanual cycling task, and C. elegans
 interacting in an open ﬁeld. In all cases, SCA found not only the structure previously reported using more su-
-
-156
 
 COSYNE 2023
 
@@ -11476,8 +11160,6 @@ and allow the agent to survive with orders of magnitude less neural activity.
 
 COSYNE 2023
 
-157
-
 2-079 – 2-080
 Our framework allows researchers to explore in silico how ecology shapes visual processing, and how behavioral
 goals and object relevance emerges from an agent’s drive for survival. In future work we aim to study the effects
@@ -11543,8 +11225,6 @@ neural networks (DNNs) also demonstrate a similar property, i.e., α is close to
 impacts α of emergent representations. This observation begs the question: how does the neural population
 geometry vary with the “size of a biological neural network? Furthermore, could α be used to compare functional properties of brain areas across species? We show that well-trained DNNs of sufﬁcient width and depth
 optimized with self-supervised objectives on natural images exhibit α similar to mammalian V1. However, shallower networks do not exhibit the same behavior, raising questions about neural population geometry across
-
-158
 
 COSYNE 2023
 
@@ -11622,8 +11302,6 @@ the initial synapse weights is primarily responsible for the deviation from in�
 
 COSYNE 2023
 
-159
-
 2-083 – 2-084
 variance vanishes as the network width goes to inﬁnity, and establish connections to kernel methods. Representation learning can reduce both bias and variance for some learning rules (DFA, FA, GD) but not others (Hebb).
 At a ﬁxed synapse count, the optimal allocation of resources is to use averages over several separately trained
@@ -11692,8 +11370,6 @@ score each encoding model relative to the behavior data. This revealed one model
 were gated by multiplicative adaptation (MA)predicted locomotion far better than others, suggesting this model
 better reﬂects song coding in natural courtship. Iterating our procedure revealed the MA code relied on slowly
 
-160
-
 COSYNE 2023
 
 2-085 – 2-086
@@ -11755,8 +11431,6 @@ to internal perceptions, subjective utilities, and beliefs instead of external s
 for behavior in navigation tasks.
 
 COSYNE 2023
-
-161
 
 2-087 – 2-088
 
@@ -11833,8 +11507,6 @@ and noise level in orthogonal directions. Furthermore, the noise estimation matc
 observer, suggesting that the network learned the structure of the task. Our results show that neural networks
 can learn ﬂexible task structures and adapt their response online. This study advances our understanding of how
 
-162
-
 COSYNE 2023
 
 2-089 – 2-090
@@ -11903,8 +11575,6 @@ consistent with other results reported in the experiment.
 
 COSYNE 2023
 
-163
-
 2-091 – 2-092
 
 2-091. Inﬂuence of Learning Rules on Representation Dynamics in Wide Neural Networks.
@@ -11958,8 +11628,6 @@ MD subpopulations MD1 and MD2), which independently regulate signal ampliﬁcati
 Furthermore, our models made experimentally testable predictions that connect disrupted thalamocortical connectivity with prefrontal excitation-inhibition (E/I) imbalance and dysfunctional inhibitory cell types. In summary,
 our biologically realistic PFC-MD models replicate important behavioral and neurophysiological ﬁndings, reveal a
 key computational mechanism of context-invariant, cell-type speciﬁc regulation of sensory uncertainty, and provide insight into parsing cognitive deﬁcits for mental disorders such as schizophrenia and autism spectral disorder.
-
-164
 
 COSYNE 2023
 
@@ -12038,8 +11706,6 @@ caused a massive collapse of the representational map that, however, was only tr
 
 COSYNE 2023
 
-165
-
 2-095 – 2-096
 sequent days. Together, the targeted elimination of tens of cortical neurons results in speciﬁc short-term changes
 in the local network dynamics, impairing its ability to form a distinct representation of the auditory world, however, in the following days the network homeostatically reinstates the representation, suggesting an underlying
@@ -12110,8 +11776,6 @@ in macaque V1 (not shown). In addition, the learned normalization weights allow 
 variations in surround suppression strength across different spatial locations found in V1. Finally, the normalized
 representation in our model provides a high-quality prediction of human perception of image quality. These results
 
-166
-
 COSYNE 2023
 
 2-097 – 2-098
@@ -12179,8 +11843,6 @@ pre-provided vocabularies. We lift this restriction by allowing language to deve
 
 COSYNE 2023
 
-167
-
 2-099 – 2-100
 gridworld model, we establish a communication protocol for navigation between ANN teacher and student agents.
 A message is passed by the teacher (trained on task) to an untrained student to improve goal-ﬁnding. However,
@@ -12247,8 +11909,6 @@ symmetry leads to an effective retarded self-interaction that slows down the dyn
 cross-correlations between pairs of neurons. These, however, are actively suppressed in the balanced regime,
 leading to strongly correlated network states with weak pair-wise correlations. We illustrate the computational
 relevance of this regime by showing that the network can dynamically (and robustly) retain the memory of a
-
-168
 
 COSYNE 2023
 
@@ -12320,8 +11980,6 @@ Our data reveals that VIP-INs contribute signiﬁcantly to the encoding of low c
 
 COSYNE 2023
 
-169
-
 2-103 – 2-104
 task, perceptual thresholds for stimulus detection were signiﬁcantly higher when VIP-IN were inhibited, an effect
 that was ampliﬁed for small stimuli, indicating that VIP-INs cells play a powerful functional non-linear role in visual
@@ -12389,8 +12047,6 @@ combine memorization and the rank representation. Our account can parsimoniously
 observed behavioral patterns. Further, we (iv) ﬁnd analytically that it explains transitive generalization and TI
 behaviors in neural networks (NNs) in the inﬁnite-width limit and, through simulations, conﬁrm this for slim NNs as
 well. Our ﬁndings show systematically how minimal statistical learning principles can explain the rich behaviors
-
-170
 
 COSYNE 2023
 
@@ -12464,8 +12120,6 @@ inﬂuential on its dynamics.
 
 COSYNE 2023
 
-171
-
 2-107 – 2-108
 
 2-107. Towards understanding the microcircuit in monkey primary visual cortex in-vivo
@@ -12538,8 +12192,6 @@ cell ﬁring dynamics, we showed that cellular Ca2+ ﬂuctuations are overall in
 local NE ﬁeld and by the global NE ﬁeld. During periods of local/global NE ﬁeld decoupling, the heterogeneous
 local ﬁeld and not the global ﬁeld drives cell ﬁring dynamics. To further clarify the relationship between NE and cell
 ﬁring, we can use the population coding approach to understand how local and global neuromodulation functions
-
-172
 
 COSYNE 2023
 
@@ -12619,8 +12271,6 @@ the brain learn to distinguish self-generated prosthetic stimulation? To do this
 
 COSYNE 2023
 
-173
-
 2-111 – 2-112
 neural pathways and behavior readouts of the vestibular system. A monkey was implanted with a vestibular
 prosthesis that restores sensory information via nerve stimulation and trained to make coordinated eye-head
@@ -12681,8 +12331,6 @@ coding [Naud and Sprekeler, 2018], and provide a substrate for powerful and biol
 joint spiking and bursting activity in cortical networks.
 Here, we study a simple stochastic model of dendrite-dependent bursting. Using tools from statistical ﬁeld theory, we develop the joint probability density functional of spikes and bursts in recurrent networks. This allows
 the prediction of mean spike and burst rates, as well as pairwise and higher-order correlations between spikes
-
-174
 
 COSYNE 2023
 
@@ -12756,8 +12404,6 @@ to adjust to stimulus statistics.
 We trained two macaques on a random-dot motion task where we manipulated context stability via “changepoints,” or abrupt switches in motion direction. We recorded activity of neurons in middle temporal area (MT),
 
 COSYNE 2023
-
-175
 
 2-115 – 2-116
 which contribute causally to decisions about motion direction [3]. Preliminary results suggest that monkeys were
@@ -12838,8 +12484,6 @@ BLAKE . RICHARDS @ MCGILL . CA
 
 Pyramidal neurons have apical dendrites that are both physically and electrically segregated from their cell bodies.
 
-176
-
 COSYNE 2023
 
 2-117 – 2-118
@@ -12908,8 +12552,6 @@ substrate for continual learning, we sought to understand how and when they aris
 
 COSYNE 2023
 
-177
-
 2-119 – 2-120
 To probe the effects of different learning processes on the memory trace, we modeled motor cortical neural activity
 during the same BCI paradigm using a recurrent neural network. We replicated several experimental results by
@@ -12968,8 +12610,6 @@ of olfactory and associated contextual spaces. These predictions will be tested 
 level of the neural circuit through synaptic plasticity. This is a striking result that reconnects our theoretical ﬁndings to biologically plausible processes, thus bridging normative and mechanistic levels of analysis. Our theory
 is generalizable to other sensory systems and establishes a conceptual foundation for studying sensory coding
 associated with behavior.
-
-178
 
 COSYNE 2023
 
@@ -13033,8 +12673,6 @@ short timescales (as described in a parallel submitted abstract), interpolation 
 merger at long timescales all enshrined within the same architecture.
 
 COSYNE 2023
-
-179
 
 2-123 – 2-124
 
@@ -13104,8 +12742,6 @@ state expression across cortical areas, such as absence of REM in certain areas.
 as patterns of SWS to REM propagation from the visual cortex or persistence of slow rhythm in the frontal cortex
 in transition to wake. These results provide strong evidence of the non-global nature of brain states, refuting the
 accepted notion of global uniform states and adding to the growing literature of heterogeneous brain states.
-
-180
 
 COSYNE 2023
 
@@ -13178,8 +12814,6 @@ ANDREAS . SCHAEFER @ CRICK . AC. UK
 
 COSYNE 2023
 
-181
-
 2-128 – 2-129
 Why does the olfactory bulb contain two projection neuron populations? Called mitral and tufted cells (MCs and
 TCs), both sample receptor input at glomeruli but lie in different bulb layers, project to different regions of piriform
@@ -13242,8 +12876,6 @@ monkeys (n=3) ﬁxated images (640) presented (100ms) in their central (8 deg) �
 also performed binary object discrimination tasks (8 objects; 640 images; 28 binary tasks). We performed PCA
 (and spike shape) based spike sorting analysis to categorize the recorded neural signals into two groups: broadspiking (125; putative excitatory) and narrow-spiking (37; putative inhibitory) neurons. We observed that decoding
 strategies (205 linking hypotheses tested) derived from excitatory neurons signiﬁcantly outperform those produced
-
-182
 
 COSYNE 2023
 
@@ -13315,8 +12947,6 @@ during prey capture shift the behavior to cruising, aversive stimuli promote roa
 dichotomy in the structure of motor strategies adopted by larval zebraﬁsh to adjust navigation to external stimuli.
 
 COSYNE 2023
-
-183
 
 2-132 – 2-133
 
@@ -13390,8 +13020,6 @@ that this dataset can serve as an empirical benchmark for tuning, evaluating, an
 mapping. Moreover, these results motivate future work characterizing and comparing the geometric determinants
 of spatial representations across brain regions, species, and levels of explanation with this paradigm.
 
-184
-
 COSYNE 2023
 
 2-134 – 2-135
@@ -13459,8 +13087,6 @@ demonstrate DNI’s data imputation ability across many metrics and integrate DN
 data analysis pipeline.
 
 COSYNE 2023
-
-185
 
 2-136 – 2-137
 
@@ -13531,8 +13157,6 @@ individual cues of the structure across a delay. Using single-cell calcium imagi
 how neurons in vCA1 represent unique features in this task, in particular the means by which odour information is
 maintained across the delay period. Together, the project aims to understand how vCA1 contributes to structural
 learning and its generalisation.
-
-186
 
 COSYNE 2023
 
@@ -13617,8 +13241,6 @@ augmentation in an end-to-end pipeline, from manual GT annotation of a few image
 
 COSYNE 2023
 
-187
-
 2-140 – 3-001
 images. We apply the method to simultaneously measure activity in the second-layer interneurons in C. elegans:
 RIA, RIB, and RIM, including the RIA neurite. We ﬁnd that these neurons show rich behaviors, including switching
@@ -13678,8 +13300,6 @@ memory is consistent with an object ﬁle representation where the assignment of
 the spatial conﬁguration of the objects in the visual ﬁeld. Moreover, we found that neural activity is not consistent
 with a variety of alternative models. Our results reject some but not all models of multi-object representation in
 the brain.
-
-188
 
 COSYNE 2023
 
@@ -13746,8 +13366,6 @@ neural populations that encode the optogenetic stimulus and the ﬂys rotational
 strategies and neural computations underlying decision-making during naturalistic behaviors.
 
 COSYNE 2023
-
-189
 
 3-004 – 3-005
 
@@ -13824,8 +13442,6 @@ head-ﬁxed marmosets revealed a similar sequence of temporal response following
 progression of SF tuning. Together, our results demonstrate that active vision in both mice and marmosets
 consists of a dynamic temporal sequence of neural activity associated with visual sampling.
 
-190
-
 COSYNE 2023
 
 3-006 – 3-007
@@ -13887,8 +13503,6 @@ representations emerge from a realignment of feedforward and recurrent networks 
 patterns of visually driven activity.
 
 COSYNE 2023
-
-191
 
 3-008 – 3-009
 
@@ -13963,8 +13577,6 @@ of our learning objective to estimate this attribution map from the Jacobian mat
 Empirically, our model estimates the connections between neurons and auxiliary variables with high accuracy and
 outperforms a supervised learning baseline.
 
-192
-
 COSYNE 2023
 
 3-010 – 3-011
@@ -14030,8 +13642,6 @@ perception via an array of cortical stimulators. We aim to further benchmark the
 already acquired auditory discrimination performances of normally-hearing mice.
 
 COSYNE 2023
-
-193
 
 3-012 – 3-013
 
@@ -14110,8 +13720,6 @@ which simulates developmental processes such as eye-speciﬁc segregation, depen
 recurrent inhibition: a selective neuron will activate inhibitory feedback, which in turn causes depression of afferent
 synapses from the same pathway to other neurons. This work predicts that plasticity is sensitive to fast membrane
 
-194
-
 COSYNE 2023
 
 3-014 – 3-015
@@ -14186,8 +13794,6 @@ stores a memory of location and induces an error signal in the inferior olive to
 
 COSYNE 2023
 
-195
-
 3-016 – 3-017
 Activity of SLO-MO neurons integrates visual motion into a persistent signal, with individual neurons persisting
 for a variety of timescales. Ablating one functional class of SLO-MO cells, such as those encoding forward displacements, abolishes the memory capacity of the other functional class (such as neurons encoding backward
@@ -14257,8 +13863,6 @@ behavior, a fundamentally unresolved problem. The dynamical systems approach pos
 (X) are parameterized by a state equation (dX/dt=F(X)+U) with varying initial conditions (x0) and that evolves
 in time by combining at each time step, recurrent activity (F) and inputs (U). We considered different dynamical
 systems that make predictions about whether 1) initial conditions substantially predict subsequent dynamics and
-
-196
 
 COSYNE 2023
 
@@ -14332,8 +13936,6 @@ thus investigated the organization of LMN activity across brain states, and its 
 
 COSYNE 2023
 
-197
-
 3-020 – 3-021
 recorded ADN-LMN neuronal ensembles during exploration and sleep. Here we show that during non Rapid-EyeMovement sleep (nREM), LMN-HD cells coordination was reduced while simultaneously recorded ADN neurons
 maintained the same level of mutual coherence. The decreased level of correlation in LMN resulted, at least
@@ -14401,8 +14003,6 @@ neuronal activity at DOWN-to-UP (DU) transitions have functional relevance beyon
 sensory coding during wakefulness and support homeostatic processes and memory consolidation. Despite this
 functional importance, the factors that organize these spiking patterns remain unknown but mechanisms that rely
 on network connectivity or intrinsic excitability have been proposed.
-
-198
 
 COSYNE 2023
 
@@ -14479,8 +14079,6 @@ BERNARDO. RUDY @ NYULANGONE . ORG
 
 COSYNE 2023
 
-199
-
 3-024
 3 McGill University
 4 Montreal Neurological Institute
@@ -14535,8 +14133,6 @@ in which we relaxed one or more of these constraints. Analysis of these lesioned
 bottlenecks, working memory noise, and self-supervision were crucial constraints for the emergence of humanlike strategies in RNNs. Finally, we found that distinct cognitive algorithms (e.g., hierarchical and counterfactual)
 are mere subdivisions in a strategy continuum including optimal, counterfactual, postdictive, and hierarchical, that
 the RNN may adopt depending on the level of noise in working memory.
-
-200
 
 COSYNE 2023
 
@@ -14609,8 +14205,6 @@ to the current reward function. We show that replay in an agent with this object
 in which replay is systematically focused on different goals than the animal’s current behavior.
 
 COSYNE 2023
-
-201
 
 3-027 – 3-028
 
@@ -14687,8 +14281,6 @@ learning techniques, unfortunately, produce highly-distorted embeddings, which s
 since neural data are often noisy, sparse, and nonhomogenous. To address this, we leverage recurrent neural
 network models (RNN), which can reliably replicate neural dynamics underlying several behaviors. We use RNNs
 
-202
-
 COSYNE 2023
 
 3-029 – 3-030
@@ -14760,8 +14352,6 @@ summarized by a simple nonlinear transformation of naive neuronal ﬁring rates 
 
 COSYNE 2023
 
-203
-
 3-031 – 3-033
 for motor-associated stimuli.
 
@@ -14830,8 +14420,6 @@ MOEHLIS @ UCSB . EDU
 MLOUIS @ UCSB . EDU
 
 University of California, Santa Barbara
-
-204
 
 COSYNE 2023
 
@@ -14902,8 +14490,6 @@ Neural oscillations are ubiquitously observed in many brain areas. One proposed 
 
 COSYNE 2023
 
-205
-
 3-036 – 3-037
 In line with this hypothesis, there have been many empirical observations of this phase code in the brain. What
 are the latent dynamics and circuits that support phase coding with neural oscillations? Here, we propose a new
@@ -14965,8 +14551,6 @@ PILLOW @ PRINCETON . EDU
 3 Champalimaud Foundation
 
 A central problem in systems neuroscience is to understand the relationship between sensory stimuli, neural activity, and decision-making behavior. Latent linear dynamical systems (LDS) models are one powerful framework
-
-206
 
 COSYNE 2023
 
@@ -15035,8 +14619,6 @@ the dynamics of a network that relies solely on synaptic modulations to process 
 
 COSYNE 2023
 
-207
-
 3-040 – 3-041
 the multi-plasticity network (MPN). We thoroughly examine the neural population dynamics of the MPN trained
 on integration-based tasks and compare it to known RNN dynamics, ﬁndings the two to have fundamentally
@@ -15104,8 +14686,6 @@ model allows us to estimate and quantify the directional “messages” communic
 timepoint. We ﬁrst applied the model to a multiregion evidence accumulation simulation, ﬁnding the model accurately recovered latent states and dynamics. We then applied the model to multi-region, cellular-resolution
 two-photon mesoscope recordings. We simultaneously imaged excitatory neurons in 3 cortical areas, visual AM,
 
-208
-
 COSYNE 2023
 
 3-042 – 3-043
@@ -15172,8 +14752,6 @@ reports. Trials with more overall spiking activity were associated with more con
 studied the temporal evolution of this association and found it to reach signiﬁcance immediately after response onset. Together, these results suggest that V1 responsiveness directly informs downstream estimates of perceptual
 
 COSYNE 2023
-
-209
 
 3-044 – 3-045
 orientation certainty, which in turn impact conﬁdence in orientation categorization decisions.
@@ -15251,8 +14829,6 @@ layered structure, but also resolve ﬁner connectivity patterns to downstream a
 network analysis with cell type data, we are able to identify repeated cell type-speciﬁc wiring patterns composed
 of as few as three neurons. These methods show that the ﬁne-scale, local network reconstruction made possible
 
-210
-
 COSYNE 2023
 
 3-046 – 3-047
@@ -15315,8 +14891,6 @@ component of brain plasticity, coordinating neural responses to support the impl
 neural computations.
 
 COSYNE 2023
-
-211
 
 3-048 – 3-049
 
@@ -15387,8 +14961,6 @@ but stronger iso-orientation surround suppression in the lower compared to the u
 method enables image-computable models of stable, supralinear E-I networks that allow for detailed comparison
 with heterogeneous cortical circuits.
 
-212
-
 COSYNE 2023
 
 3-050 – 3-051
@@ -15445,8 +15017,6 @@ with movement-related predictions, presumably relayed via top-down feedback. Usi
 inputs with predictions.
 
 COSYNE 2023
-
-213
 
 3-052 – 3-053
 
@@ -15522,8 +15092,6 @@ representation of outcome, value, and switching in all four regions, with layer-
 encoding in the retrosplenial cortex (RSC) and of action values encoding in the anterior cingulate cortex (ACC).
 Outcome representation was enhanced in high-performance behavioral states but only weakly represented in lowperformance states. Together, these results revealed specialized and state-dependent distributions of outcome,
 value, and switch representations across large-scale cortical circuits.
-
-214
 
 COSYNE 2023
 
@@ -15601,8 +15169,6 @@ anesthesia - whereas in wakefulness they quickly stabilize - presenting a neural
 
 COSYNE 2023
 
-215
-
 3-056 – 3-057
 information integration in unconsciousness. Given the hypothesized changes of stability in neuropsychiatric conditions like depression, anxiety, and schizophrenia, the impact of our rigorous stability estimation approach could
 provide a quantitative link across multiple ﬁelds of study.
@@ -15670,8 +15236,6 @@ blocks of perception and memory in the brain: representations of speciﬁc conce
 signals the presence of its associated concept to downstream targets. An efﬁcient implementation should allow
 similar concepts to be represented by similar assemblies, sharing a subset of neurons. However, learning overlapping assemblies in computational models is difﬁcult. Similar assemblies tend to either merge or diverge during
 the learning process. The same mechanism also leads to a problem known as ‘catastrophic forgetting’, where the
-
-216
 
 COSYNE 2023
 
@@ -15745,8 +15309,6 @@ et al., 2021). The model inferred the context depth, showing that it varied subs
 
 COSYNE 2023
 
-217
-
 3-060 – 3-061
 variability was syllables forming alternating and repeating chunks, i.e. strings of ﬁxed subsequences. When ﬁtted
 at the chunk-level, our model revealed different chunk-motifs that characterize how bouts typically start, unfold,
@@ -15816,8 +15378,6 @@ memory before possible actions are known. How does decision-making occur if sens
 actions to report choice are not simultaneously represented? Is there a brain area that supports these decisionrelated computations in such settings?
 Here, we trained a monkey in a perceptual decision-making task that separated the deliberation on sensory
 
-218
-
 COSYNE 2023
 
 3-062 – 3-063
@@ -15882,8 +15442,6 @@ quantiﬁed moment-to-moment cortical wave with optical ﬂow methods and found 
 
 COSYNE 2023
 
-219
-
 3-064 – 3-065
 propagation direction of the cortical wave could be predicted using rich subcortical spiking data from striatum and
 thalamus. Together these results demonstrate that the propagating waves of neural activity are shared across
@@ -15942,8 +15500,6 @@ perform the ﬁrst brain-wide recording of neuronal activity at single-cell reso
 at a volume rate of 1 Hz. We ﬁnd scale-free decay of cellular correlations and, remarkably, spatial self-similarity
 of predictive power. In other words, a set of randomly sampled neurons and the same number of coarse-grained
 macrovoxels predict cellular activity throughout the brain-wide population equally well.
-
-220
 
 COSYNE 2023
 
@@ -16010,8 +15566,6 @@ from the environment. Finding evidence for the formation of neural coalitions un
 suggests one mechanism by which representations of latent states are formed.
 
 COSYNE 2023
-
-221
 
 3-068 – 3-069
 
@@ -16089,8 +15643,6 @@ measured participants (N = 42) naturalistic attention while they actively explor
 an abstract semantic feature space (using a natural language processing model, BERT) in N-1 scenes, and
 iteratively predicted attention in a left-out scene. In brief, we ﬁnd evidence for reliable, individuating patterns of
 
-222
-
 COSYNE 2023
 
 3-070 – 3-071
@@ -16163,8 +15715,6 @@ as to how the brain’s remarkable computational abilities could be realized.
 
 COSYNE 2023
 
-223
-
 3-072 – 3-073
 
 3-072. Mechanisms of prediction in linear networks
@@ -16230,8 +15780,6 @@ similarity between the clusters and optotagged cell classes (using the modiﬁed
 Across Louvain resolutions, MARI was higher for the combined vs. individual modalities.
 Thus, PhysMAP provides a principled way for unsupervised identiﬁcation of cell types from electrophysiology.
 Long term, multi-modal composition is a path towards a physiological database to “lookup” cell types in-vivo.
-
-224
 
 COSYNE 2023
 
@@ -16314,8 +15862,6 @@ within parallel continuous sensory streams.
 
 COSYNE 2023
 
-225
-
 3-076 – 3-077
 
 3-076. Coordinated geometric representations of learned knowledge in hippocampus and frontal cortex
@@ -16388,8 +15934,6 @@ rapidly developed non-overlapping ensembles that encoded the different task cont
 populations exhibited no large-scale improvement in stimulus decoding but, instead, exhibited ﬁne-scale changes
 in stimulus selectivity that matched learning trajectories. Latent knowledge of the task was thus manifested in
 
-226
-
 COSYNE 2023
 
 3-078 – 3-079
@@ -16457,8 +16001,6 @@ presence of time uncertainty by ﬁne-tuning preparatory-activity in a way to re
 
 COSYNE 2023
 
-227
-
 3-080 – 3-081
 
 3-080. An attractor model explains space-speciﬁc distractor biases in visual
@@ -16519,8 +16061,6 @@ surface of tongue. For visuomotor control, SC has been shown to have a sensorimo
 stimulus in the contralateral visual ﬁeld directs saccades to unexpected targets. Our ﬁndings suggest that the SC
 may have an analogous somato-sensorimotor map of tongue space for rapid adjustment of tongue kinematics
 during licking.
-
-228
 
 COSYNE 2023
 
@@ -16586,8 +16126,6 @@ stage at >30Hz. We ﬁnd that the overall quality of real-SEUDO matches ofﬂine
 outperformes the current on-line approach (OnACID).
 
 COSYNE 2023
-
-229
 
 3-084 – 3-086
 
@@ -16663,8 +16201,6 @@ HAIM @ FIZ . HUJI . AC. IL
 1 Harvard University
 2 Center for Brain Science
 
-230
-
 COSYNE 2023
 
 3-087 – 3-088
@@ -16732,8 +16268,6 @@ GOPALA @ BERKELEY. EDU
 
 COSYNE 2023
 
-231
-
 3-089 – 3-090
 
 Finding a low-dimensional manifold of neural signals is crucial for understanding neural computation and developing a robust brain-computer interface (BCI). Latent variable models have been proposed to ﬁnd such manifolds,
@@ -16797,8 +16331,6 @@ H . SPREKELER @ TU - BERLIN . DE
 4 Berlin Institute of Technology & Bernstein Center for Computational Neuroscience Berlin
 
 Accurate perception requires the integration of external (bottom-up) and internally generated (top-down) information. The main recipient of top-down projections in cortex is layer 1, which houses the dendrites of pyramidal cells
-
-232
 
 COSYNE 2023
 
@@ -16874,8 +16406,6 @@ CCHANDR 1@ BU. EDU
 
 COSYNE 2023
 
-233
-
 3-093
 4 Anatomy & Neurobiology
 
@@ -16930,8 +16460,6 @@ rest before maze exposure, during rapid eye movement sleep, and following the in
 sleep. In sum, the novel decoding approach described here allowed us to infer and characterize the retuning of
 place ﬁelds during ofﬂine periods, revealing the rapid emergence of representations following novel exploration
 and the active role of sleep in the representational dynamics of the hippocampus.
-
-234
 
 COSYNE 2023
 
@@ -17011,8 +16539,6 @@ closely correlated with higher levels of remyelination and behavioral performanc
 
 COSYNE 2023
 
-235
-
 3-096 – 3-097
 nation alters cortical microcircuits and neural synchrony to inﬂuence behavior will provide insights into the role of
 myelin in neural computation and strategies for recovery from myelin loss.
@@ -17083,8 +16609,6 @@ networks, solving this "minimax entropy" problem is computationally prohibitive.
 topologies, we present an exact solution; that is, we propose a method for efﬁciently inferring the maximally
 informative tree of interactions in large populations.
 
-236
-
 COSYNE 2023
 
 3-098 – 3-099
@@ -17152,8 +16676,6 @@ of ﬂuctuations, it is unclear if they support the proposed mechanisms. To test
 estimate the attentional modulation of directed information across and shared information within the stages of
 
 COSYNE 2023
-
-237
 
 3-100 – 3-101
 visual hierarchy. Using network-based statistical modeling of laminar activity in visual area V4, we estimated the
@@ -17233,8 +16755,6 @@ NAJIB . MAJAJ @ NYU. EDU
 3 York University
 4 Drew University
 
-238
-
 COSYNE 2023
 
 3-102
@@ -17292,8 +16812,6 @@ models (Fig.3). Together, these results highlight the potential of credit-based 
 presented here in replicating the cortical topography in modern ANNs.
 
 COSYNE 2023
-
-239
 
 3-103 – 3-104
 
@@ -17365,8 +16883,6 @@ neurons respond reliably to the same stimulus across trials, h∆J neurons show 
 stimulus. h∆J neurons instead accumulated stable patterns of activity over minutes, suggesting a role in estimating wind direction from noisy sensory input. Together, these models and experiments illuminate circuit principles
 for estimating the direction of an external force from complex multi-sensory experience.
 
-240
-
 COSYNE 2023
 
 3-105 – 3-107
@@ -17437,8 +16953,6 @@ during this initial stage can permanently impair the development of a skill, bot
 
 COSYNE 2023
 
-241
-
 3-108 – 3-109
 biological systems where the phenomenon is known as a critical learning period (Wiesel, 1982). Critical periods
 have since been described in many different species and sensory organs: for example, barn owls originally
@@ -17506,8 +17020,6 @@ unknown. To address this question, we studied step-related activity in cerebella
 (MLIs) which provide direct, fast control of Purkinje cell activity. We trained mice to walk on a motorized, runged
 treadmill while simultaneously acquiring behavioral videos and electrophysiological recordings from MLIs. Paw
 trajectories were extracted from videos and divided into swing and stance phases. Over several days of learning,
-
-242
 
 COSYNE 2023
 
@@ -17577,8 +17089,6 @@ the previous trial was heavily shifted towards the mis-remembered item (shift 16
 
 COSYNE 2023
 
-243
-
 3-112 – 3-113
 order that expectations are applied in this hidden process, we ﬁt 6 alternative models and evaluated the resulting
 cross-validated likelihoods. Responses were best explained when the inducing stimulus included all known biases
@@ -17640,8 +17150,6 @@ optimally balance quantities like decision speed and accuracy. These theories ha
 include adaptive components that are necessary for effective decision making in dynamic environments. However, these extensions remain incomplete, because they have focused primarily on how an unconstrained agent
 manages single, independent decisions [1]. In contrast, real-world decision-makers are often constrained by limitations on resources like energy and time. These constraints can have complicated effects on not just single
 decisions, but also on sequences of decisions in volatile environments. Here we present a new theoretical frame-
-
-244
 
 COSYNE 2023
 
@@ -17707,8 +17215,6 @@ highly ipsilateral or contralateral input-selective, to responding equally to bi
 investigation of neural coding in the chemical senses.
 
 COSYNE 2023
-
-245
 
 3-115 – 3-116
 
@@ -17790,8 +17296,6 @@ more constraints, such as local update rules and no reliance on external memory.
 In this work, we propose two biologically plausible neural networks with multi-compartment neurons for online
 ﬁxed-point detection. The ﬁrst neuronal circuit (circuit A) employs mostly local learning rules to update synaptic
 
-246
-
 COSYNE 2023
 
 3-117 – 3-118
@@ -17861,8 +17365,6 @@ positive correlations across excitatory populations. However, this result is hig
 
 COSYNE 2023
 
-247
-
 3-119 – 3-120
 considering an inhibition-stabilized network (ISN) the viable parameter regime shrinks dramatically into a narrow
 band close to the edge of stability. We ﬁnd that both non-ISN and ISN regimes can recover the ability to robustly
@@ -17930,8 +17432,6 @@ dynamical accuracy. Unfortunately, most SAE readouts, the component of an SAE th
 activity to predicted neural activity, have critical shortcomings. First, they are usually simple linear models and
 therefore cant capture potential nonlinearities between the latent and neural spaces. Second, they have a nullspace, or a set of latent dimensions that dont affect neural reconstruction. This null-space permits models to
 learn “superﬂuous” dynamics that improve reconstruction performance at the expense of dynamical accuracy.
-
-248
 
 COSYNE 2023
 
@@ -18003,8 +17503,6 @@ as 27 µm; and 2) individual SC neurons integrate inputs from around 5.5 RGCs on
 
 COSYNE 2023
 
-249
-
 3-123 – 3-124
 less precise retinotopy on the postsynaptic side. These results highlight the precision of wiring in the brain even
 for a long-range projection such as the retinocollicular pathway, and suggest that retinotopy arises largely from
@@ -18075,8 +17573,6 @@ a time-varying stimulus generically use recurrent inhibition to increase the inf
 networks trained to transmit multiple independent time-varying signals spontaneously form multiple local inhibitory
 clusters, one for each input channel. Lastly, we conﬁrm our theoretical ﬁndings in recurrent spiking networks.
 
-250
-
 COSYNE 2023
 
 3-125 – 3-126
@@ -18144,8 +17640,6 @@ DNN-based encoding models of stimulus-conditioned responses. We ﬁtted a Hoyer-
 neural-network system identiﬁcation models. We found that the NSH model was outperformed by even a simple
 
 COSYNE 2023
-
-251
 
 3-127 – 3-128
 linear- nonlinear model. While this is somewhat expected, the size of the performance gap clearly indicates that
@@ -18217,8 +17711,6 @@ the storage and consolidation of spatial memories. This phenomenon is commonly s
 spatial environment. However, sleeping rats can replay trajectories of the spatial environment they previously
 experienced and awake rats can replay spatial trajectories of the spatial environment they are in and previously
 experienced environments. This means that care is needed when interpreting replay, as it may represent a replay
-
-252
 
 COSYNE 2023
 
@@ -18292,8 +17784,6 @@ onto layer 5 (L5) PCs. Although this is a motif found throughout the neocortex, 
 
 COSYNE 2023
 
-253
-
 3-131 – 3-132
 tecture is not known. Here, inspired by recent observations showing that ﬁrst-order thalamic input also targets
 L5 PCs, we introduce a model in which the canonical microcircuit enables the brain to learn through temporal
@@ -18360,8 +17850,6 @@ and map sensory information to actions. In a non-stationary environment, explora
 an optimal strategy to optimise reward at any given context. Even in stationary environments, animals may
 perform this innate exploratory behaviour and exhibit unexpected biases. In this work, we investigate how previous
 experience sensory priors, as well as choice and outcome history can inform subjects decision-making in a
-
-254
 
 COSYNE 2023
 
@@ -18431,8 +17919,6 @@ distances from the mouse and motion parallax was the only cue for depth, and rec
 
 COSYNE 2023
 
-255
-
 3-135 – 3-136
 V1 using two-photon calcium imaging. We found that the majority of excitatory neurons in layer 2/3 of V1 were
 selective for virtual depth. Neurons with different depth preferences were spatially intermingled, with nearby cells
@@ -18494,8 +17980,6 @@ generate inhibition-stabilized dynamics and that their instability is caused by 
 weight classes that overcome the paradoxical effect and robustly lead to the emerge of stable dynamics. These
 local rules shed new light on how the brain may reach its default dynamic state and provide a valuable tool to
 self-assemble artiﬁcial neural networks into ideal computational regimes.
-
-256
 
 COSYNE 2023
 
@@ -18569,8 +18053,6 @@ results establish mice as a viable model to study generalization from one exampl
 of neuroscience techniques to be used for identifying the generalization algorithms used by the brain.
 
 COSYNE 2023
-
-257
 
 3-139 – 3-140
 
@@ -18648,8 +18130,6 @@ recovers comprehension. Our model further predicts that delta-implemented word c
 parsing without a precise locking of the theta-rhythmic activity. In general, we propose a potential resolution to
 the debated role of brain oscillations as mechanisms to control bottom-up and top-down ﬂows of information to
 
-258
-
 COSYNE 2023
 
 3-140
@@ -18657,13 +18137,8 @@ contextualize sensory inference processes.
 
 COSYNE 2023
 
-259
-
 A–B
 
-Author Index
-
-Author Index
 A Buice M., 202
 Abbott L., 131, 170
 Abd el Hay M., 78
@@ -18721,8 +18196,6 @@ Avansino D., 98
 Axel R., 131
 Ba D., 30, 40, 203
 Babkin S., 229
-
-260
 
 Bachschmid Romano L., 230
 Badman R. P., 131
@@ -18785,7 +18258,6 @@ Benson B., 77
 
 COSYNE 2023
 
-Author Index
 Berens P., 65, 157
 Bergles D., 50
 Berl F., 249
@@ -18922,8 +18394,6 @@ Chklovskii D., 89, 93, 180, 246
 Cho C. J., 231
 Cho H. L. H., 46
 
-261
-
 D–E
 Choe M., 76
 Choi C. H. J., 245
@@ -18991,9 +18461,6 @@ de Sa V., 195
 de Waal F., 32
 De-la-garza P., 41
 
-262
-
-Author Index
 DeAngelis G., 84
 Dehghani A., 239
 Deisseroth K., 44
@@ -19062,7 +18529,6 @@ Elliott V., 38
 
 COSYNE 2023
 
-Author Index
 Elnozahy S., 226
 elteto N., 217
 Engel T., 29, 34, 36, 180
@@ -19198,8 +18664,6 @@ Greenspan N., 173
 Grewe B., 89
 Grifﬁn N., 238
 
-263
-
 H–J
 Grifﬁths C., 112
 Grogan M., 60
@@ -19267,9 +18731,6 @@ Hiroi M., 225
 Hoang I., 154
 Hochberg L., 98
 
-264
-
-Author Index
 Hoffmann M., 220
 Hoﬂing L., 65
 Hollingsworth L., 116
@@ -19337,7 +18798,6 @@ Johnston R., 141
 
 COSYNE 2023
 
-Author Index
 Johnston W. J., 102
 Jones E., 78
 Jordan J., 136
@@ -19473,11 +18933,8 @@ Lee D., 249
 Lee G., 238
 Lee H., 76, 80
 
-265
-
 M
 
-Author Index
 Lee H. D., 83
 Lee J., 76
 Lee J. H., 192, 212
@@ -19544,8 +19001,6 @@ Loewenstein Y., 165
 Lohani S., 155
 Lohmann M., 57
 Loidl R., 89
-
-266
 
 Lombardi F., 124
 Lombardi O., 62
@@ -19615,7 +19070,6 @@ May C., 240
 
 COSYNE 2023
 
-Author Index
 May L., 108
 Mayzel J., 138
 Mazzucato L., 59, 183
@@ -19751,8 +19205,6 @@ Ott T., 39
 Ott W., 66
 Ottenheimer D., 230
 
-267
-
 P–R
 Pachitariu M., 257
 Packard K., 222
@@ -19821,9 +19273,6 @@ Pitkow X., 210
 Plattner V., 254
 Podlaski W., 58, 215
 
-268
-
-Author Index
 Polti I., 171
 Ponte Costa R., 55, 118, 146, 188, 205, 253
 Pophale A., 225
@@ -19891,7 +19340,6 @@ Rodrigues T., 135
 
 COSYNE 2023
 
-Author Index
 Rollik L., 39
 Romani S., 87, 120, 162
 Romero Pinto S., 90
@@ -20028,8 +19476,6 @@ Smith G., 42, 139
 Smith M., 82, 141
 Smith S., 47
 
-269
-
 T–V
 So P., 214
 Soatto S., 241
@@ -20097,9 +19543,6 @@ Talluri B. C., 32
 Talukder S., 185
 Tanaka R., 126
 
-270
-
-Author Index
 Tang C., 200
 Tang S., 123
 Tang V., 47
@@ -20167,7 +19610,6 @@ Valiante T., 60
 
 COSYNE 2023
 
-Author Index
 Valley M. T., 176
 van Breugel F., 240
 van Meegen A., 45
@@ -20302,11 +19744,8 @@ Yorita A., 38
 Young E., 93
 Young J., 115
 
-271
-
 Z
 
-Author Index
 Yu A., 141, 258
 Yu B., 69, 82
 Yu E., 48
@@ -20354,8 +19793,4 @@ Zumwalt K., 59
 Zwart M., 195
 Zylberberg J., 163, 176
 
-272
-
 COSYNE 2023
-
-

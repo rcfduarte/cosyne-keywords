@@ -1,11 +1,3 @@
-COSYNE 2004 - Final abstracts book - Cosyne
-Source: https://www.yumpu.com/en/document/view/34813202
-Total pages: 290
-============================================================
-
-
---- Page 1 ---
-
 Abstracts of papers presented
 at the 2004 meeting on
 COMPUTATIONAL & SYSTEMS
@@ -13,7 +5,6 @@ NEUROSCIENCE
 March 24–March 28, 2004
 Arranged by
 Carlos Brody, Cold Sp...
-
 
 Alexandre Pouget, University of Rochester
 Michael Shadlen, University of Washington
@@ -25,9 +16,6 @@ Alexandre Pouget, University of Rochester
 Michael Shadlen, University of Washington
 Anthony Zador, Cold Spring Harbor Laboratory
 Cold Spring Harb...
-
-
---- Page 2 ---
 
 Major funding for this meeting is provided by the Swartz Foundation and the
 Redwood Neuroscience Institute.
@@ -88,9 +76,6 @@ Albert B.
 
 Cover: Illustrated by Marjorie Domenowske.
 
-
---- Page 3 ---
-
 sion 9
 Poster sessions are located in Bush Lecture Hall
 * Airslie Lawn, weather permitting
@@ -139,9 +124,6 @@ Breakfast 7:30 am-9:00 am
 Lunch 11:30 am-1:30 pm
 Dinner 5:30...
 
-
---- Page 4 ---
-
 These abstracts should not be cited in bibliographies.
 
 Material contained
@@ -152,10 +134,6 @@ Please note that recording of oral sessions by audio, video or still
 photography is strictly prohibited except with the advance permission of
 the a...
 
-
---- Page 5 ---
-
-1
 THURSDAY, March 25—9:00 AM
 SESSION 1
 Meister, M., Harvard University, Cambridge, Massachusetts:
@@ -165,7 +143,6 @@ of Neurobiology, Stanford University School of
 Medicine, California: Decision-making and the neural representation
 of "experienced value".
 
-5
 Niv, Y., 1 Duff, M., 2 Dayan, P., 2 1 Interdisciplinary Center for Neural
 Computation, Hebrew University, Jerusalem, Israel; 2 Gatsby
 Computation...
@@ -174,7 +151,6 @@ of Biology,
 Brandeis University, Waltham, Massachusetts: Cascades and multitimescale
 plasticity.
 
-2
 Brainard, D.H., 1 Longère, P., 2 Kraft, J.M., 3 Delahunt, P.B., 4 Freeman,
 W.T., 5 Xiao, B., 1 1 University of Pennsylvania, Philadelphia; 2 24
 C...
@@ -184,11 +160,9 @@ WEDNESDAY, March 24—7:30 PM
 OPENING LECTURE
 Abbott, L.F., Volen Center for Complex Systems and Dept.
 
-4
 Newsome, W.T., Sugrue, L.P., Corrado, G.S., Howard Hughes Medical
 Institute and Dept.
 
-3
 Deneve, S., Gatsby Computational Neuroscience Unit, University
 College London, United Kingdom: Bayesian inference with recurrent
 spiking networks.
@@ -196,7 +170,6 @@ spiking networks.
 , University of Manchester, United Kingdom; 4 University
 of California, Davis; 5 Massachusetts Institute of Technology,
 Cambridge: Computational mo...
-
 
 Technology, University of Manchester, United Kingdom; 4 University
 of California, Davis; 5 Massachusetts Institute of Technology,
@@ -215,9 +188,6 @@ Cambridge: Computational models of human color constancy.
 , University College London,
 United Kingdom: The effects of uncertainty TD learning.
 
-
---- Page 6 ---
-
 of
 Biomedical Engineering, University of Southern California, Los
 Angeles: Stimulus competition and attentional modulation in V2/V4
@@ -228,7 +198,6 @@ Biomedical Engineering, University of Southern California, Los
 Angeles: Interactions between excitation and inhibition in biophysically
 detailed...
 
-12
 Aronov, D., Cossart, R., Yuste, R., Columbia University, New York,
 New York: Circuit attractors in the neocortex—Dynamics and
 mechanisms of netw...
@@ -249,20 +218,16 @@ Engineering, 2 Center for BioDynamics, 3 Hearing Research
 Center, 4 Center for Memory and Brain, Boston University,
 Massachusetts: Ba...
 
-8
 Andermann, M.L., Ritt, J., Neimark, M.A., Moore, C.I., Program in
 Biophysics, Harvard University, McGovern Institute for Brain
 Research, Massachu...
 
-9
 Anemüller, J., Sejnowski, T.J., Makeig, S., Swartz Center for
 Computational Neuroscience, University of California, San Diego,
 Computational Neur...
 
-10
 Archie, K.A., Mel, B.W., Neuroscience Graduate Program and Dept.
 
-11
 Archie, K.A., Mel, B.W., Neuroscience Graduate Program and Dept.
 
 logy, Cambridge:
@@ -274,22 +239,16 @@ SESSION 2
 POSTER SESSION I
 Aaron, G., 1 Ikegaya, Y., 1 Lampl, I., 2,3 Ferster, D., 2 Yuste, R., 1 1 Dept.
 
-7
 Acker, C.D., 1,2 Sen, K., 1,2,3 White, J.A., 1,2,4 1 Dept.
-
-
---- Page 7 ---
 
 of Molecular and
 Cellular Biology, Harvard University, Cambridge, Massachusetts:
 Circuit mechanisms of differential motion selectivity in the retina.
 
-16
 Baker, J.L., Yen, S.C., Gray, C.M., Center for Computational Biology,
 Montana State University, Bozeman: Multineuron response
 dynamics in cat vi...
 
-21
 Bethge, M., Redwood Neuroscience Institute, Menlo Park, California:
 How to "reset" a neural network 22
 Bohte, S.M., Mozer, M.C., University of C...
@@ -314,30 +273,23 @@ Molecular Medicine, University of Ottawa, Canada: Encoding
 communication signals with timescale separation by spike
 freque...
 
-20
 Bennett, T.J., Gutkin, B., Dayan, P., Gatsby Computational
 Neuroscience Unit, University College London, United Kingdom:
 Temporal cognition and ...
 
-18
 Bell, A.J., Redwood Neuroscience Institute, Menlo Park, California: A
 self-organizing sensorimotor spiking network.
 
-19
 Benda, J., Longtin, A., Maler, L., Depts.
 
 Atwal, G., Dept.
 
-14
 Averbeck, B.B., 1 Romanski, L.M., 2 1 Center for Visual Science, Depts.
 
-15
 Baccus, S.A., Ölveczky, B.P., Meister, M., Dept.
 
-17
 Bartlett, E.L., Wang, X., Dept.
 
-23
 Boloori, A.S., Stanley, G.B., Div.
 
 ng
@@ -347,9 +299,6 @@ dependent plasticity.
 cing
 spike train variance—A computational theory of spike-timing
 dependent plasticity.
-
-
---- Page 8 ---
 
 Bonin, V., Mante, V., Durand, S., Carandini, M., Smith-Kettlewell Eye
 Research Institute, San Francisco, California: Integration of
@@ -365,7 +314,6 @@ of
 2 Physics, University of California, San Diego:
 Identification of decision making neurons in the leech CNS.
 
-28
 Britten, K.H., Zhang, T., Maciokas, J.B., Center for Neuroscience,
 University of California, Davis: The perception of heading depends
 on multipl...
@@ -374,7 +322,6 @@ of Biology, California Institute of
 Technology, Pasadena: Aggregation pheromone processing in the
 locust antennal lobe.
 
-30
 Brown, E., 1 Moehlis, J., 1 Holmes, P., 1,2 Clayton, E., 3 Rajkowski, J., 3
 Aston-Jones, G., 3 1 Program in Applied and Computational
 Mathematic...
@@ -384,12 +331,10 @@ Laboratory of Neuromodulation and Behavior, University of
 Pennsylvania, Philadelphia: From spikes to speed—Accuracy via
 the locus...
 
-25
 Boucher, L., Logan, G.D., Palmeri, T.J., Schall, J.D., Vanderbilt
 University, Nashville, Tennessee: An interactive race model of
 countermanding ...
 
-26
 Bressler, S.L., 1 Ding, M., 1 Ledberg, A., 1 Brovelli, A., 1 Chen, Y., 1
 Nakamura, R., 2 1 Center for Complex Systems and Brain Sciences,
 Florid...
@@ -401,13 +346,10 @@ of Biology, California
 Institute of Technology, Pasadena; 2 Volen Center for Complex
 Systems, Brandeis University, Waltham, Massachusetts: Models o...
 
-31
 Brozovic, M., 1 Abbott, L., 2 Andersen, R., 1 1 Div.
 
-27
 Briggman, K.L., 1 Abarbanel, H., 2 Kristan, W.B., 1 Depts.
 
-29
 Broome, B., Laurent, G., Div.
 
 National Institutes of Health, Bethesda,
@@ -426,19 +368,14 @@ ic University, Boca Raton; 2 Laboratory of
 Neuropsychology, NIMH, National Institutes of Health, Bethesda,
 Maryland: Granger causality analysis of ...
 
-
---- Page 9 ---
-
 of Neurobiology, Harvard
 Medical School, Boston, Massachusetts: A burst-time dependent
 learning rule at the retinogeniculate synapse and implicatio...
 
-37
 Chen, B.L., Chklovskii, D.B., Cold Spring Harbor Laboratory, New
 York: Why are most neurons in the head of the animal 38
 Chigirev, D., Lewis-Sig...
 
-39
 Chklovskii, D.B., Cold Spring Harbor Laboratory, New York: Synaptic
 connectivity and neuronal morphology—Two sides of the same
 coin.
@@ -448,7 +385,6 @@ Physics, 4 Neurobiology, Ecole Normale Superieure, Paris, France;
 3 University of British Columbia, Vancouver, Canada: Silent
 synp...
 
-34
 Carandini, M., Smith-Kettlewell Eye Research Institute, San Francisco,
 California: Amplification of trial-to-trial response variability by
 neuro...
@@ -461,7 +397,6 @@ of Physiology, University College
 London, United Kingdom: Quantal analysis of sensory-evoked
 responses in cerebellar granule cells.
 
-40
 Cook, E., Meister, M., Harvard University, Cambridge, Massachusetts:
 Predictive encoding of time-varying signals using spike-timedependent
 plast...
@@ -470,30 +405,22 @@ of Neurobiology,
 Stanford University, California: Linear-nonlinear-probabilistic models
 of animal foraging—Behavioral metrics of subjective value.
 
-36
 Chadderton, P., Margrie, T., Häusser, M., Wolfson Institute for
 Biomedical Research and Dept.
 
 Brunel, N., 1 Hakim, V., 2 Nadal, J.-P., 2 Isope, P., 3 Barbour, B., 4 1 NPSM,
 CNRS, Université de Paris, Depts.
 
-33
 Butts, D.A., Kanold, P.O., Shatz, C.J., Dept.
 
-35
 Cassenaer, S., Laurent, G., Div.
 
-41
 Corrado, G.S., Sugrue, L.P., Newsome, W.T., Dept.
 
 titute for Integrative Genomics, Princeton
 University, New Jersey: Reading population codes—Rate
 estimation versus coincidence detection.
 
-
---- Page 10 ---
-
-44
 Date, A., Communication Research Laboratory, Kyoto, Japan: A
 computational model for bottom-up and top-down information flow in
 the visual cortex.
@@ -506,7 +433,6 @@ of Mathematics, King's College
 London, United Kingdom: Population dynamics of spiking
 neurons—Quantifying the contribution of spike timing to coding.
 
-49
 DeWeese, M.R., Zador, A.M., Cold Spring Harbor Laboratory, New
 York: Shared and private variabiology in the auditory cortex.
 
@@ -545,37 +471,27 @@ Neurobiology, Interdisciplinary Center for Neural Computation,
 Hebrew University of Jerusalem, Israel: Subthreshold voltage noise
 of cortical py...
 
-50
 Diba, K., 1 Jacobson, G., 2,3 Oz, Y., 2 Yaron, A., 2,3 Koch, C., 1 Segev, I., 2,3
 Yarom, Y., 2,3 1 Computation and Neural Systems Program, Div.
 
-45
 David, S.V., 1 Vinje, W.E., 2,3 Gallant, J.L., 3,4 1 Graduate Group in
 Bioengineering, 2 Dept.
 
-47
 de Vries, S.E.J., Meister, M., Program in Neuroscience, Dept.
 
-46
 Daw, N.D., 1,3 Touretzky, D.S., 1,3 Skaggs, W.E., 2,3 1 Dept.
 
 Czanner, G., Dept.
 
-43
 da Silveira, R.A., 1 Fisher, D.S., 1 Abbott, L.F., 2 1 Dept.
 
-48
 Del Prete, V., Coolen, A.C.C., Dept.
-
-
---- Page 11 ---
 
 of
 Neurobiophysics, University of Groningen, The Netherlands:
 Encoding of behaviorally generated optic flow by blowfly neurons
 thought to be involv...
 
-56
 Eisele, M., Miller, K.D., Keck Center for Integrative Neuroscience,
 University of California, San Francisco: Possible functional purpose
 for the...
@@ -603,7 +519,6 @@ adaptation in neural systems.
 
 of Neurobiology, Bielefeld University, Germany; 2 Dept.
 
-55
 Egger, V., Svoboda, K., Mainen, Z.F., Cold Spring Harbor Laboratory,
 New York: Glomerular input results in distinct modes of Ca 2+
 signaling in ...
@@ -618,19 +533,14 @@ of Biology and Otolaryngology, University of
 Washington, Seattle: Developing a statistical mechanics for neural
 populations.
 
-53
 Drew, P.J., Abbott, L.F., Volen Center for Complex Systems and Dept.
 
-52
 Dominguez, M., 1 Becker, S., 1 Bruce, I.C., 2 1 Dept.
 
-54
 Egelhaaf, M., 1 Kern, R., 1 van Hateren, J.H., 2 Lindemann, J.P., 1 1 Dept.
 
-57
 Escabi, M.A., 1,2 Nassiri, R., 2 Read, H.L., 3 Schreiner, C.E., 4 Depts.
 
-58
 Farries, M.A., Depts.
 
 alifornia, San
@@ -645,9 +555,6 @@ eoff in spectrotemporal feature selectivity, response
 sparsity, and mutual information and the effects of intracellular
 thresholding.
 
-
---- Page 12 ---
-
 of
 Physiology, Northwestern University, Chicago, Illinois: corrective
 submovements in the monkey—Predictive control under
@@ -657,7 +564,6 @@ of Mechanical and Aerospace
 Engineering, 2 Program in Applied and Computational Mathematics,
 Princeton University, New Jersey: Model reduction and ...
 
-65
 Geisler, C., Wang, X.-J., Volen Center for Complex Systems, Brandeis
 University, Waltham, Massachusetts: A network model for theta
 oscillations ...
@@ -696,33 +602,23 @@ of
 Neuroscience, Brown University, Providence, Rhode Island:
 Bayesian composition systems for vision.
 
-63
 Freiwald, W.A., 1,2,3 Tsao, D.Y., 1,2 Tootell, R.B.H., 2 Livingstone, M.S., 1
 1 Dept.
 
-60
 Felsen, G., Touryan, J., Dan, Y., Div.
 
-66
 Geman, S., Bienenstock, E., Div.
 
-61
 Fishbach, A., Roy, S.A., Bastianen, C., Miller, L.E., Houk, J.C., Dept.
 
-62
 Franco, L., Rolls, E.T., Aggelopoulos, N.C., Dept.
 
-64
 Gao, J., 1 Holmes, P., 1,2 1 Dept.
 
-67
 Gilboa, G., 1 Brenner, N., 2 Depts.
 
 Bremen, Germany: Receptive field
 structure and shape processing in macaque area V4.
-
-
---- Page 13 ---
 
 Louis, Missouri: Evidence of a
 reinforcement-learning signal encoded by simple spike firing in the
@@ -748,7 +644,6 @@ Neurobiology, Barrow Neurological Institute, Phoenix, Arizona:
 Strength and timing of inhibition can explain a visual masking
 i...
 
-71
 Graf, A.B.A., Wichman, F.A., Bülthoff, H.H., Schölkopf, B., Max-Planck
 Institute for Biological Cybernetics, Tübingen, Germany:
 Classification a...
@@ -761,7 +656,6 @@ of Neurobiology,
 Bielefeld University, Germany: Gain modulation in fly motionsensitive
 neurons by visual background input.
 
-75
 Grinband, J., Ferrera, V.P., Center for Neurobiology and Behavior,
 Columbia University, New York, New York: Neural correlates of
 decision criteria.
@@ -770,29 +664,20 @@ of 1 Physiology, 2 Biomedical
 Engineering, 3 Physics and Astronomy, Northwestern University,
 Chicago, Illinois: Enhanced detection of temporally-co...
 
-70
 Goldman, M.S., 1,2 Olasagasti, I., 1,2 Hafer, V., 1 Martinez-Conde, S., 3
 Macknik, S.L., 3 1 Dept.
 
-74
 Grill-Spector, K., Kanwisher, N., Stanford University, California: Object
 categorization—Greater reliance on preferred than nonpreferred
 responses.
 
-69
 Gold, J.I., 1 Mazurek, M.E., 2 Roitman, J.D., 3 1 Dept.
 
-72
 Greger, B., 1 Norris, S.A., 2 Thach, W.T., 2 1 Div.
 
-73
 Grewe, J., Warzecha, A.-K., Egelhaaf, M., Dept.
 
-76
 Gruber, A.J., 1,2 Solla, S.A., 1,3 Depts.
-
-
---- Page 14 ---
 
 of Biology, California Institute of Technology,
 Pasadena: Odor processing by dynamic neural circuits in the
@@ -801,7 +686,6 @@ zebrafish olfactory bulb.
 y, Newark, New Jersey: Disintegration of cell
 assemblies under general anesthesia.
 
-82
 Hecht-Nielsen, R., Computational Neurobiology Program, Institute for
 Neural Computation, ECE Department, University of California, San
 Diego: Co...
@@ -818,39 +702,31 @@ of Biomedical
 Optics, Max-Planck Institute for Medical Research, Heidelberg,
 Germany; 2 Div.
 
-80
 Harris, K.D., Bartho, P., Zugaro, M.B., Monconduit, L., Marguet, S.,
 Buzsaki, G., Center for Molecular and Behavioral Neuroscience
 Rutgers Unive...
 
-81
 Hasenstaub, A., Kraushaar, U., Shu, Y., Haider, B., Duque, A.,
 McCormick, D., Yale University School of Medicine, New Haven,
 Connecticut: Recurr...
 
-86
 Hromadka, T., 1 DeWeese, M., 2 Zador, A., 2 1 Watson School of
 Biological Sciences, 2 Cold Spring Harbor Laboratory, New York: In
 vivo whole-cel...
 
-78
 Guyonneau, R., 1,2 Van Rullen, R., 1 Thorpe, S.J., 1,2 1 Faculté de
 Medecine, CerCo, Toulouse, 2 Spikenet Technology, Revel, France:
 Rapid visua...
 
-83
 Hill, S.A., Liu, X.-P., Borla, M.A., O'Malley, D.M., José, J.V., CIRCS
 and Depts.
 
-84
 Horwitz, G., Salk Institute for Biological Studies, La Jolla, California:
 Interactions between blue-yellow and luminance signals in V1.
 
-85
 Hosoya, T., Meister, M., Harvard University, Cambridge,
 Massachusetts: Retinal adaptation to space-time correlations.
 
-79
 Habermann, C.J., 1 Laurent, G., 2 Friedrich, R.W., 1 1 Dept.
 
 ributes strongly to membrane
@@ -859,20 +735,15 @@ potential variability during cortical network activity.
 ion contributes strongly to membrane
 potential variability during cortical network activity.
 
-
---- Page 15 ---
-
 Hsu, A., Woolley, S.M.N., Fremouw, T., Theunissen, F.E., Depts.
 
 of Bioengineering, University of
 Pennsylvania, Philadelphia: A neuromorphic model of the thalamic
 relay cell.
 
-90
 Jaramillo, S., Pearlmutter, B.A., National University of Ireland,
 Maynooth: Exploring the attentional modulation of neural codes.
 
-92
 José, J.V., Tiesinga, P.H.E., Fellous, J.-M., Salinas, E., Sejnowski,
 T.J., Center for the Interdisciplinary Research on Complex Systems
 and Dept.
@@ -914,19 +785,14 @@ and Biophysics, Georgetown University, Washington, D.C.: Order
 effects on neural representation of multisyllabic call sequences in a
 ...
 
-91
 Jin, D.Z., Howard Hughes Medical Institute and Dept.
 
-89
 Jacobs, A.L., Sinclair, J.R., Nirenberg, S., Dept.
 
-88
 Hynna, K., Boahen, K., Dept.
 
-93
 Kagan, I., Gur, M., Snodderly, M., Div.
 
-94
 Kanwal, J.S., Rao, P.D.P., Lai, Z., Clement, M., Dept.
 
  Institute, La Jolla, California: Synchronization of
@@ -935,10 +801,6 @@ inhibition as a mechanism for attentional gain modulation.
 atory, Salk Institute, La Jolla, California: Synchronization of
 inhibition as a mechanism for attentional gain modulation.
 
-
---- Page 16 ---
-
-96
 Kepecs, A., Cold Spring Harbor Laboratory, New York: Bumps move to
 remember—Accounting for the dynamics of persistent activity.
 
@@ -946,7 +808,6 @@ of Electrical and Computer Engineering,
 McMaster University, Hamilton, Canada: Lateral-inhibitory-network
 models of the central processing of audit...
 
-103
 Krekelberg, B., 1 van Wezel, R.J.A., 2 Albright, T.D., 1 1 Howard Hughes
 Medical Institute, Salk Institute, La Jolla, California; 2 Helmholtz
 I...
@@ -961,12 +822,10 @@ of Biomedical Engineering,
 Center for Biodynamics, Center for Memory and Brain, Boston
 University, Massachusetts: Dynamic responses of CA1 pyramida...
 
-97
 Knüsel, P., Wyss, R., König, P., Verschure, P.F.M.J., Institute of
 Neuroinformatics, University/ETH Zürich, Switzerland: Decoding a
 temporal pop...
 
-99
 Kohn, A., Smith, M.A., Movshon, J.A., Center for Neural Science, New
 York University, New York: Effect of prolonged and rapid adaptation
 on neur...
@@ -979,22 +838,15 @@ of Brain and Cognitive Science
 and McGovern Institute, Massachusetts Institute of Technology,
 Cambridge: Basal ganglia-projecting HVC neurons do no...
 
-104
 Kretzberg, J., 1,2 Egelhaaf, M., 3 Kristan, W., 2 Sejnowski, T., 1,2 1 Salk
 Institute, La Jolla, 2 University of California, San Diego; 3 Biele...
 
-101
 Koulakov, A., Cold Spring Harbor Laboratory, New York: How to find
 decision-makers in neural circuits.
 
-100
 Kositsky, M., Mussa-Ivaldi, F.A., Dept.
 
-102
 Kozhevnikov, A.A., Fee, M.S., Dept.
-
-
---- Page 17 ---
 
 of
 Biological Science, University of Southern California, Los Angeles:
@@ -1019,21 +871,17 @@ synaptic inputs to direction-selective simpl...
 
 Medicina, University of Coruña, Spain; 2 RNI, Menlo Park, 3 Dept.
 
-108
 THURSDAY, March 25—4:30 PM
 Wine and Cheese Party
 THURSDAY, March 25—7:30 PM
 SESSION 3
 Pillow, J.W., Paninski, L., Simoncelli, E.P., Howard Hugh...
 
-109
 Rust, N.C., 1 Schwartz, O., 2 Simoncelli, E.P., 1 Movshon, J.A., 1 1 Center
 for Neural Science, New York University, New York; 2 Salk Institute...
 
-111
 Martinez, L.M., 1 Sommer, F.T., 2 Wang, Q., 3 Hirsch, J.A., 3 1 Dept.
 
-112
 Sejnowski, T., Salk Institute for Biological Studies, La Jolla, California:
 Spike time patterns.
 
@@ -1042,13 +890,11 @@ estimation of a stochastic integrate-and-fire neural encoding model.
 
 Kulkarni, M., Zhang, K., Depts.
 
-107
 Kuriscak, E., Marsalek, P., Dept.
 
 expected spatio-temporal structure in V1
 simple and complex cells revealed by spike-triggered covariance.
 
-110
 Priebe, N.J., Ferster, D., Dept.
 
 te, New York University, New York: Maximum likelihood
@@ -1069,10 +915,6 @@ estimation of a stochastic integrate-and-fire neural encoding model.
 ected spatio-temporal structure in V1
 simple and complex cells revealed by spike-triggered covariance.
 
-
---- Page 18 ---
-
-114
 Romanski, L., University of Rochester, New York: Processing of
 communication stimuli by the primate prefrontal cortex.
 
@@ -1087,7 +929,6 @@ of Biomedical Engineering, Johns
 Hopkins University School of Medicine, Baltimore, Maryland: Neural
 coding of time-varying signals in auditory cortex.
 
-113
 Wills, S.A., Mackay, D.J.C., Cavendish Laboratory, University of
 Cambridge, United Kingdom: Simultaneous multiple recall with
 spiking neurons.
@@ -1096,7 +937,6 @@ of Psychology,
 University of California, Berkeley: Linear models of auditory tuning
 in songbird neurons reveal efficient coding of natural sounds.
 
-115
 Gardner, G., 1 Victor, J.D., 2 1 Laboratory of Neuroinformatics, Depts.
 
 of
@@ -1111,10 +951,6 @@ Gardner, G., 1 Victor, J.D., 2 1 Laboratory of Neuroinformatics, Depts.
 
 Wang, X., Lu, T., Liang, L., Dept.
 
-
---- Page 19 ---
-
-117
 Lau, B., Glimcher, P.W., Center for Neural Science, New York
 University, New York: Modeling how monkeys learn from their
 decisions.
@@ -1136,7 +972,6 @@ Larson, S.D., Computer Science and Artificial Intelligence Laboratory,
 Massachusetts Institute of Technology, Cambridge: Intrinsic
 representation—B...
 
-118
 Laurens, J., Droulez, J., Laboratoire de la Physiologie de la Perception
 et de l'Action, Paris, France: Bayesian modeling of vestibular
 illusions.
@@ -1157,36 +992,26 @@ Pharmacology, State University of New York Health Science
 Center, Brooklyn: Virtual conditioning of rat primary motor cortical
 en...
 
-123
 Likharev, K., Lee, J.H., Ma, X., Türel, Ö., State University of New York,
 Stony Brook: CrossNets—Possible high-performance neuromorphic
 networks.
 
-119
 Lauritzen, T., 1,2 Miller, K., 1 1 Graduate Group in Biophysics, Dept.
 
-122
 Li, L., Xu, S., Francis, J.T., Chapin, J.K., Dept.
 
-124
 Lin, S.-C., 1 Gervasoni, D., 1 Ribeiro, S., 1 Soares, E.S., 1 Pantoja, J., 1
 Nicolelis, M.A.L., 1-4 Depts.
 
-125
 Liu, J., Newsome, W.T., Howard Hughes Medical Institute, Dept.
 
-120
 Lazar, A.A., Dept.
 
-121
 Lesica, N.A., Stanley, G.B., Div.
 
 Global
 forebrain dynamics predict animal behavior states and their
 transitions.
-
-
---- Page 20 ---
 
 Liu, R.C., Schreiner, C.E., Sloan-Swartz Center for Theoretical
 Neurobiology, University of California, San Francisco:
@@ -1200,11 +1025,9 @@ of Physiology and Biophysics,
 Georgetown University, Washington, D.C.: Evoked gamma activity
 is sensitive to the spectrotemporal structure of commu...
 
-128
 Ma, W.J., Shams, L., California Institute of Technology, Pasadena:
 Bayesian interference in auditory-visual segregation and integration.
 
-129
 Machens, C., Brody, C., Cold Spring Harbor Laboratory, New York:
 A push-pull model of prefrontal cortex during a sequential
 discrimination task.
@@ -1218,43 +1041,32 @@ of Neuroscience, Brown University, Providence, Rhode
 Island; 2 Center for Neural Science, New York University, New York:
 Phase locking states promo...
 
-132
 Mante, V., Bonin, V., Carandini, M., Smith-Kettlewell Eye Research
 Institute, San Francisco, California: Interaction of gain control
 mechanisms...
 
-133
 Mayor, J., Gerstner, W., Laboratory of Computational Neuroscience,
 Brain and Mind Institute, Swiss Federal Institute of Technology,
 Lausanne, Z...
 
-127
 Long, M.A., Landisman, C.E., Connors, B.W., Dept.
 
-135
 Miller, P., Wang, X.-J., Volen Center for Complex Systems, Brandeis
 University, Waltham, Massachusetts: Frequency discrimination by
 integral fe...
 
-131
 Mancilla, J., 1 Lewis, T., 2 Pinto, D.J., 1 Rinzel, J., 2 Connors, B.W., 1
 1 Dept.
 
-130
 MacLean, J.N., Watson, B.O., Urban, R., Yuste, R., Dept.
 
-134
 Medvedev, A.V., Kanwal, J.S., Dept.
-
-
---- Page 21 ---
 
 Pierce
 Laboratory, Yale University, New Haven, Connecticut: Distributed
 coding of neuronal ensembles—Information theoretic and random
 forest analys...
 
-140
 Nassiri, R., 1 Escabí, M.A., 1,2 1 Biomedical Engineering, 2 Electrical and
 Computer Engineering, University of Connecticut, Storrs: The
 contri...
@@ -1267,7 +1079,6 @@ of Electrical Engineering, Stanford
 University, California: Subthreshold microstimulation of superior
 colliculus (SC) mediates attention—Behavior a...
 
-138
 Mysore, S.P., Quartz, S.R., Control and Dynamical Systems Program,
 California Institute of Technology, Pasadena: Structural plasticity
 and audi...
@@ -1281,7 +1092,6 @@ of Physics, University of California,
 San Diego: Positive sensory feedback in a rat brainstem
 sensorimotor loop.
 
-143
 Niell, C., Smith, S., Neurosciences Graduate Program, Stanford
 University, California: A local synaptotropic growth mechanism can
 result in eff...
@@ -1290,20 +1100,15 @@ of Psychology and
 Center for Study of Brain, Mind and Behavior, Princeton University,
 New Jersey: How inhibitory oscillations can train neural netw...
 
-141
 Neimark, M.A., Meister, M., Program in Biophysics and Dept.
 
-137
 Müller, J.R., 1 Philiastides, M.G., 2 Newsome, W.T., 1 1 Howard Hughes
 Medical Institute, 2 Dept.
 
-142
 Nguyen, Q.T., Kleinfeld, D., Dept.
 
-139
 Narayanan, K., Kimchi, E., Luczak, A., Laubach, M., John B.
 
-144
 Norman, K.A., Newman, E.L., Polyn, S.M., Dept.
 
 lular thresholding to spike-timing jitter, trial-totrial
@@ -1322,9 +1127,6 @@ ellular thresholding to spike-timing jitter, trial-totrial
 reliability and information content in a dynamically activated
 neuron.
 
-
---- Page 22 ---
-
 of
 1 Psychology,
 2 Molecular Biology,
@@ -1340,7 +1142,6 @@ of Molecular and
 Cellular Biology, Harvard University, Cambridge, Massachusetts:
 Retinal response to the onset of differential motion.
 
-148
 Otazu, G.H., Zador, A.M., Cold Spring Harbor Laboratory, New York:
 Recordings in the rat auditory cortex during a two alternative forced
 choice...
@@ -1356,37 +1157,29 @@ of Biomedical Engineering,
 Columbia University, New York: Origins of response time variability
 in a rapid serial visual presentation task.
 
-150
 Pawelzik, K.R., Rotermund, D., Ernst, U.A., University of Bremen,
 Germany: Building representations spike by spike.
 
-151
 Pearlmutter, B.A., Zador, A.M., National University of Ireland,
 Maynooth;Cold Spring Harbor Laboratory, New York: Monaural
 source separation us...
 
-152
 Penel, A., Cold Spring Harbor Laboratory, New York: Influence of
 rhythmic grouping on time perception.
 
-153
 Penney, M.S., 1 Britton, N.F., 2 1 Modeling of Systems Biology, Novartis
 Pharmaceuticals AG, Basel, Switzerland; 2 Dept.
 
-154
 Pillow, J.W., 1 Paninski, L., Simoncelli, E.P., 1 Chichilnisky, E.J., 2
 1 Howard Hughes Medical Institute, New York University, New York;
 2 Sal...
 
 O'Connor, D.H., 1,3 Wittenberg, G.M., 2,3 Wang, S.S.-H., 2,3 Depts.
 
-146
 Olman, C.A., Dept.
 
-147
 Ölveczky, B.P., Baccus, S.A., Meister, M., Dept.
 
-149
 Parra, L., 1 Gerson, A., 2 Sajda, P., 2 1 Dept.
 
 e, La Jolla, California: Characterization of macaque
@@ -1394,9 +1187,6 @@ retinal ganglion cell responses using spike-triggered covariance.
 
 ifornia: Characterization of macaque
 retinal ganglion cell responses using spike-triggered covariance.
-
-
---- Page 23 ---
 
 of Physics
 and Center for Neural Computation, Hebrew University, Jerusalem,
@@ -1410,12 +1200,10 @@ Keck Center for Integrative
 Neurosciences, University of California, San Francisco: Naturalistic
 auditory contrast improves spectrotemporal coding ...
 
-162
 Read, J.C.A., Cumming, B.G., Laboratory of Sensorimotor Research,
 National Eye Institute, National Institutes of Health, Bethesda,
 Maryland: Mo...
 
-163
 Riecke, H., 1 Roxin, A., 1,3 Solla, S.A., 1,2 1 Engineering Sciences and
 Applied Mathematics, 2 Physiology and Physics and Astronomy,
 Northwest...
@@ -1431,7 +1219,6 @@ of Biology, Brandeis
 University, Waltham, Massachusetts: Using a database of 20 million
 model networks to study a pacemaker circuit.
 
-159
 Raghavachari, S., Lisman, J.E., Volen Center for Complex Systems,
 Brandeis University, Waltham, Massachusetts: Properties of quantal
 transmissi...
@@ -1446,22 +1233,17 @@ of
 Connecticut, Storrs; 3 Helen Wills Neuroscience Institute, University
 of Cali...
 
-157
 Prinz, A.A., Marder, E., Volen Center and Dept.
 
-160
 Rajan, K., Marder, E., Abbott, L.F., Volen Center and Dept.
 
 Pitkow, X., 1 Fisher, D., 2 Sompolinsky, H., 3 Meister, M., 4 1 Program in
 Biophysics, Depts.
 
-161
 Read, H.L., 1 Escabí, M.A., 2 Miller, L.M., 3 Schreiner, C.E., 4 Depts.
 
-156
 Pouille, F., Scanziani, M., Neurobiology Section, Div.
 
-158
 Puchalla, J.L., Harris, R.A., Schneidman, E., Berry, M.J., Dept.
 
  Self-sustained activity and failure in a small-world
@@ -1479,18 +1261,13 @@ network of excitable neurons.
 and Physiology of the Motor System, Université René Déscartes,
 Paris, France: Self-sustained a...
 
-
---- Page 24 ---
-
 assachusetts Institute of Technology, Cambridge:
 Olfactory interneurons in the behaving odor-conditioned mouse.
 
-166
 Ritt, J., Andermann, M.L., Moore, C.I., McGovern Institute for Brain
 Research, Massachusetts Institute of Technology, Cambridge:
 Tactile natura...
 
-167
 Robbe, D., Buzsaki, G., Center for Molecular and Behavioral
 Neuroscience, Rutgers University, State University of New Jersey,
 Neurological Inst...
@@ -1526,38 +1303,27 @@ of Neuroscience and Biomedical
 Engineering, Johns Hopkins University, Baltimore, Maryland: Neural
 response parameters affecting accuracy and predic...
 
-168
 Rorie, A.E., Newsome, W.T., Howard Hughes Medical Institute and
 Dept.
 
-170
 Rumsey, C.C., Abbott, L.F., Volen Center for Complex Systems and
 Dept.
 
-165
 Ringach, D.L., Dept.
 
-169
 Rumpel, S., 1 LeDoux, J., 2 Malinow, R., 1 Zador, A., 1 1 Cold Spring
 Harbor Laboratory, 2 W.M.
 
-171
 Sabes, P.N., Sober, S.J., Dept.
 
-172
 Sadagopan, S., Wang, X., Depts.
 
 f New Jersey, Newark: Cannabinoids and
 endocannabinoids on the hippocampal network of behaving rats.
 
-
---- Page 25 ---
-
-174
 Schenk, K., Bonasera, S.J., Tecott, L.H., Doupe, A.J., Sloan-Swartz
 Center for Theoretical Neuroscience, Depts.
 
-177
 Schwartz, D.A., Purves, D., Duke University, Durham, North Carolina:
 Pitch reflects the statistical relationship between auditory stimuli and
 n...
@@ -1579,12 +1345,10 @@ of Psychology, University of
 Minnesota, Minneapolis: Planning for uncertainty—Bayesian model
 for human reach and grasp.
 
-176
 Schmid, A.M., Martin, K.A.C., Institute of Neuroinformatics, University
 of Zurich/ETH Zurich, Switzerland: How feature discontinuities are
 dete...
 
-178
 Schwartz, O., 1 Sejnowski, T.J., 1 Dayan, P., 2 1 Howard Hughes Medical
 Institute, Salk Institute, La Jolla, California; 2 GCNU, University
 Col...
@@ -1594,7 +1358,6 @@ Sciences, University of Rochester, New York; 2 Gatsby
 Computational Neuroscience Unit, London, United Kingdom:
 Decoding orie...
 
-180
 Shlens, J., Kennel, M., Abarbanel, H.D.I., Chichilnisky, E.J., Salk
 Institute, La Jolla, University of California, San Diego: Estimating
 entrop...
@@ -1603,16 +1366,10 @@ of Neurobiology, Weizmann Institute of Science,
 Rehovot, Israel: Optimal information representation in sensor
 recurrent networks that operate near ...
 
-175
 Schlicht, E.J., Schrater, P.R., Dept.
 
-179
 Seriès, P., 1 Latham, P., 2 Pouget, A., 1 1 Dept.
 
-
---- Page 26 ---
-
-183
 Singh, R., Eliasmith, C., University of Waterloo, Canada: A dynamic
 model of working memory in the PFC during a somatosensory
 discrimination task.
@@ -1631,7 +1388,6 @@ of the sound localization circuit suggests that co...
 of Biological Science, University of Southern California, Los
 Angeles; 3 Dept.
 
-189
 Stephens, G.J., 1 Bettencourt, L.M.A., 1 Gross, G., 2 1 Los Alamos
 National Laboratory, New Mexico; 2 University of North Texas,
 Denton: From n...
@@ -1642,7 +1398,6 @@ California, San Diego: Cortical feedback in the visual system.
 Singh, R., Eliasmith, C., University of Waterloo, Canada: A
 neurobiological simulation of deductive reasoning.
 
-186
 Song, S., 1 Sjöstrom, P., 2 Reigl, M., 1 Nelson, S.B., 2 Chklovskii, D.B., 1
 1 Cold Spring Harbor Laboratory, New York;
 2 Brandeis University,
@@ -1652,33 +1407,24 @@ of Medicine, University of Coruña, Spain; 4 Ruhr-
 Universitat Bochum, Germany: "Potential" connectivity in local
 cortical circuits.
 
-190
 Stocker, A., Simoncelli, E., Howard Hughes Medical Institute and
 Center for Neural Science, New York University, New York:
 Quantitative Bayesia...
 
-185
 Snyder, L.H., Dickinson, A.R., Lawrence, B.M., Washington University,
 St.
 
-187
 Spain, W.J., 1,2 Schwindt, P.C., 1 1 Dept.
 
-188
 Stepanyants, A.B., 1 Hirsch, J.A., 2 Martinez, L.M., 3 Kisvarday, Z.F., 4
 Chklovskii, D.B., 1 1 Cold Spring Harbor Laboratory, New York; 2 Dept.
 
-191
 Sullivan, T.J., de Sa, V.R., Dept.
-
-
---- Page 27 ---
 
 , New Haven, Connecticut: Impaired
 and enhanced spatial representations of the post synaptic density-
 95 knockout mouse.
 
-198
 Thomson, E.E., Kristan, W.B., Neuroscience Graduate Program,
 University of California, San Diego: Encoding and decoding
 representations of stim...
@@ -1707,7 +1453,6 @@ of Neurobiology and
 Behavior, State University of New York, Stony Brook, 2 Cold Spring
 Harbor Laboratory, New York: Discrimination of short tones i...
 
-197
 Tan, A.Y.Y., Schreiner, C.E., Coleman Laboratory and Keck Center for
 Integrative Neuroscience, University of California, San Francisco:
 Spectro...
@@ -1716,26 +1461,20 @@ of Physics and Astronomy, University of North
 Carolina, Chapel Hill: Chaos-induced modulation of reliability boosts
 output firing rate in downstrea...
 
-193
 Sun, L.D., 1,3 Lee, A.K., 1 Jung, J., 1 Grant, S.G.N., 2 Wilson, M.A., 1
 1 Picower Center for Learning and Memory, Depts.
 
-194
 Swinehart, C.D., Abbott, L.F., Volen Center for Complex Systems and
 Dept.
 
-199
 Tiesinga, P.H.E., Dept.
 
-200
 Todorov, E., Dept.
 
 Sullivan, T.J., de Sa, V.R., Dept.
 
-195
 Tadross, M.R., Zhang, K., Dept.
 
-196
 Tai, L.-H., 1,2 Moita, M., 2 Zador, A., 2 1 Dept.
 
 inburgh, United Kingdom; 3 Yale
@@ -1754,9 +1493,6 @@ en, Connecticut: Impaired
 and enhanced spatial representations of the post synaptic density-
 95 knockout mouse.
 
-
---- Page 28 ---
-
 of Physics and Astronomy,
 University of North Carolina, Chapel Hill: Investigating the presence
 and informational relevance of patterns in neural s...
@@ -1769,7 +1505,6 @@ of Molecular and
 Cell Biology, University of California, Berkeley: Estimating complex
 cell receptive fields using natural images.
 
-207
 Uzzell, V.J., 1,2 Field, G.D., 3 Rieke, F., 3 Chichilnisky, E.J., 1,2 1 Salk
 Institute, La Jolla, 2 University of California, San Diego; 3 Univ...
 
@@ -1783,50 +1518,38 @@ cortex of a...
 of Biology, Brandeis University, Waltham, Massachusetts: Signal
 propagation in large networks of integrate-and-fire neurons.
 
-210
 Wehr, M., Zador, A., Cold Spring Harbor Laboratory, New York:
 Thalamocortical mechanisms of auditory adaptation.
 
-205
 Uchida, N., Mainen, Z.F., Cold Spring Harbor Laboratory, New York:
 Concentration-invariant olfactory categorization—Behavior and ratio
 coding.
 
-209
 Vogels, T., Abbott, L.F., Volen Center for Complex Systems and Dept.
 
-202
 Toups, J.V., Tiesinga, P.H.E., Dept.
 
-203
 Touryan, J., Felsen, G., Dan, Y., Group in Vision Science, Helen Willis
 Neuroscience Institute, Div.
 
-204
 Tsao, D.Y., 1,2 Freiwald, W., 1,2 Livingstone, M.S., 1 Tootell, R.B.H., 2
 1 Dept.
 
 Martinos Center for Biomedical Imaging, Massachusetts General
 Hospital, Charlestown: Encoding 3D structure in area CIPS.
 
-206
 Urban, N., Carnegie Mellon University, Pittsburgh, Pennsylvania:
 Synaptic integration in accessory olfactory bulb mitral cells.
 
 Togashi, K., 1 Yoshida, N., 1 Kitajima, T., 2 Hong, K., 1 Nishiyama, M., 1
 1 Dept.
 
-208
 Van Hooser, S.D., 1 Heimel, J.-A.F., 1 Chung, S., 1 Nelson, S.B., 1 Toth,
 L.J., 2 1 Dept.
 
  Detection sensitivity and temporal resolution
 of primate retinal ganglion cells near absolute threshold.
 
-
---- Page 29 ---
-
-214
 Womelsdorf, T., Treue, S., Cognitive Neuroscience Laboratory,
 German Primate Center, Göttingen, Germany: Spatial attention
 shifts receptive fie...
@@ -1860,7 +1583,6 @@ of Physiology and Pharmacology, State
 University of New York Downstate Medical Center, Brooklyn:
 Encoding in rat primary somatosensory cortex of el...
 
-216
 Yanagihara, S., Hessler, N.A., RIKEN Brain Science Institute, Saitama,
 Japan: Neuronal activity of midbrain ventral tegmental area (VTA)
 neuron...
@@ -1877,19 +1599,14 @@ Engineering, Johns Hopkins University School of Medicine,
 Baltimore, Maryland: Saddle-point property of nonlinear sensory
 response.
 
-217
 Yang, Z., Purves, D., Center for Cognitive Neuroscience and Dept.
 
-218
 Yu, B.M., 1 Ryu, S.I., 1,2 Churchland, M.M., 1 Shenoy, K.V., 1,3 Depts.
 
-219
 Yu, H.-H., 1 Landau, Z., 2 de Sa, V., 1 1 Dept.
 
-220
 Zhang, K., Anderson, M.J., Young, E.D., Dept.
 
-215
 Xu, S., Chapin, J.K., Dept.
 
 Wessel, R., 1 Khanbabaie, R., 1 Luksch, H., 2 1 Dept.
@@ -1897,13 +1614,8 @@ Wessel, R., 1 Khanbabaie, R., 1 Luksch, H., 2 1 Dept.
 Louis, Missouri: Delay period
 microstimulation perturbs memory guided saccade behavior.
 
-213
 Wielaard, J., Sajda, P., Dept.
 
-
---- Page 30 ---
-
-225
 Tank, D., Princeton University, New Jersey: Persistent activity in the
 oculomotor neural integrator.
 
@@ -1932,34 +1644,26 @@ Stanford University, California; 2 Dept.
 of Pediatrics, Washington
 University School of Medicine, St.
 
-226
 SATURDAY, March 27—9:00 AM
 SESSION 7
 Bialek, W., Princeton University, New Jersey: Efficient representation
 of predictive information.
 
-224
 Pesaran, B., Andersen, R.A., Div.
 
 Zhigulin, V., Dept.
 
-222
 FRIDAY, March 26—7:30 PM
 SESSION 6
 Wolpert, D., University College London, United Kingdom: Uncertainty
 in sensorimotor control.
 
-223
 Wyder, M., Salinas, E., Dept.
 
 Boyden, E.S., 1 Chatila, T.A., 2 Raymond, J.L., 1 1 Dept.
 
-227
 Sharpee, T., 1,2 Rebrik, S., 1 Sugihara, H., 1 Stryker, M.P., 1,2 Miller,
 K.D., 1,2 1 Dept.
-
-
---- Page 31 ---
 
 Gollisch, T., Herz, A.V.M., Institute for Theoretical Biology, Humboldt
 University, Berlin, Germany: Disentangling sensory transduction
@@ -1969,7 +1673,6 @@ of Neurobiology, University of
 California, Los Angeles: Yet another analysis of the role of
 correlations in the neural code.
 
-231
 SATURDAY, March 27—2:00 PM
 SESSION 8
 Wilson, M., Massachusetts Institute of Technology, Cambridge:
@@ -1983,7 +1686,6 @@ Engineering and Applied Sciences, Harvard University, Cambridge,
 Massachusetts: New places and new representations—Place field
 formation and sta...
 
-233
 Laurent, G., California Institute of Technology, Pasadena: Olfactory
 receptor neurons—Then what
 SATURDAY, March 27
@@ -1996,21 +1698,15 @@ Molecular Biology, Physics and Lewis-Sigler Institute for Integrative
 Genomics, Princeton University, New Jersey: Redundant,
 independent and syn...
 
-232
 Quirk, M.C., Feierstein, C.E., Mainen, Z.F., Cold Spring Harbor
 Laboratory, New York: Local competitive interactions in rat
 orbitofrontal corti...
 
-229
 Schneidman, E., Puchalla, J., Bialek, W., Berry, M.J., Depts.
 
-230
 Latham, P.E., Nirenberg, S., Dept.
 
 Frank, L.M., 1,2 Stanley, G.B., 2 Brown, E.N., 1 1 Dept.
-
-
---- Page 32 ---
 
 SUNDAY, March 28—9:00 AM
 SESSION 9
@@ -2025,517 +1721,14 @@ of Brain and Cognitive Science,
 Institute, Massachusetts Institute of Technology, Cambridge: Rapid
 learning by reinforcemen...
 
-234
 Johnston, D., Baylor College of Medicine, Houston, Texas: Dendritic
 K+ channels in hippocampal pyramidal neurons—Biophysics,
 diversity and func...
 
-
---- Page 33 ---
-
-
-Brown, E.N., 232
-Brozovic, M., 32
-Bruce, I.C., 53, 99
-Brunel, N., 33
-Bülthoff, H.H., 72
-Butts, D.A., 34
-Buzsaki, G., 81, 168
-Carandini, M., 25, 35...
-
-AUTHOR INDEX
-Aaron, G., 7
-Abarbanel, H., 28, 181
-Abbott, L.F., 1, 32, 44, 54,
-161, 171, 195, 210
-Acker, C.D., 8
-Aggelopoulos, N.C., 63
-Albright, T....
-
-nderson, M.J., 221
-Anemüller, J., 10
-Archie, K.A., 11, 12
-Aronov, D., 13
-Aston-Jones, G., 31
-Atwal, G., 14
-Averbeck, B.B., 15
-Baccus, S.A., 16, 148...
-
-pin, J.K., 123, 216
-Chatila, T.A., 226
-Chen, B.L., 38
-Chen, Y., 27
-Chichilnisky, E.J., 155, 181, 208
-Chigirev, D., 39
-Chklovskii, D.B., 38, 40, 187...
-
-
-Anemüller, J., 10
-Archie, K.A., 11, 12
-Aronov, D., 13
-Aston-Jones, G., 31
-Atwal, G., 14
-Averbeck, B.B., 15
-Baccus, S.A., 16, 148
-Baker, J.L., 17
-B...
-
-Atwal, G., 14
-Averbeck, B.B., 15
-Baccus, S.A., 16, 148
-Baker, J.L., 17
-Barbour, B., 33
-Bartho, P., 81
-Bartlett, E.L., 18
-Bastianen, C., 62
-Becker, ...
-
-
-Archie, K.A., 11, 12
-Aronov, D., 13
-Aston-Jones, G., 31
-Atwal, G., 14
-Averbeck, B.B., 15
-Baccus, S.A., 16, 148
-Baker, J.L., 17
-Barbour, B., 33
-Bar...
-
-
-Anderson, M.J., 221
-Anemüller, J., 10
-Archie, K.A., 11, 12
-Aronov, D., 13
-Aston-Jones, G., 31
-Atwal, G., 14
-Averbeck, B.B., 15
-Baccus, S.A., 16, 1...
-
-, 175
-Bonin, V., 25, 133
-Borla, M.A., 84
-Boucher, L., 26
-Boyden, E.S., 226
-Brainard, D.H., 3
-Brenner, N., 68
-Bressler, S.L., 27
-Briggman, K.L., 28
-...
-
-
---- Page 34 ---
-
-pe, A.J., 175
-Drew, P.J., 54
-Droulez, J., 119
-Duff, M., 6
-Duque, A., 82
-Durand, S., 25
-Egelhaaf, M., 55, 74, 105
-Egger, V., 56
-Eisele, M., 57
-Elias...
-
-Del Prete, V., 49, 106
-Delahunt, P.B., 3
-Deneve, S., 4
-DeWeese, M.R., 50, 87
-Diba, K., 51
-Dickinson, A.R., 186
-Ding, M., 27
-Ditterich, J., 52
-Domin...
-
-2
-Grant, S.G.N., 194
-Gray, C.M., 17
-Greger, B., 73
-Grewe, J., 74
-Grill-Spector, K., 75
-Grinband, J., 76
-Gross, G., 190
-Gruber, A.J., 77
-Gu, M., 78
-...
-
-., 6
-Duque, A., 82
-Durand, S., 25
-Egelhaaf, M., 55, 74, 105
-Egger, V., 56
-Eisele, M., 57
-Eliasmith, C., 183, 184
-Ernst, U.A., 151
-Escabí, M.A., 58,...
-
-Gerstner, W., 134
-Gervasoni, D., 125
-Gilboa, G., 68
-Glimcher, P.W., 118
-Globerson, A., 69
-Gold, J.I., 70
-Goldman, M.S., 71
-Gollisch, T., 229
-Graf, ...
-
-
-Grant, S.G.N., 194
-Gray, C.M., 17
-Greger, B., 73
-Grewe, J., 74
-Grill-Spector, K., 75
-Grinband, J., 76
-Gross, G., 190
-Gruber, A.J., 77
-Gu, M., 78
-G...
-
-2
-Durand, S., 25
-Egelhaaf, M., 55, 74, 105
-Egger, V., 56
-Eisele, M., 57
-Eliasmith, C., 183, 184
-Ernst, U.A., 151
-Escabí, M.A., 58, 141, 162
-Farries...
-
-er, V., 71
-Haider, B., 82
-Hakim, V., 33
-Harris, K.D., 81
-Harris, R.A., 159
-Hasenstaub, A., 82
-Häusser, M., 37
-Hecht-Nielsen, R., 83
-Heimel, J.-A.F....
-
-
---- Page 35 ---
-
-ühn, R., 106
-Kulkarni, M., 107
-Kuriscak, E., 108
-Lai, Z., 95
-Lampl, I., 7
-Landau, Z., 220
-Landisman, C.E., 128
-Larson, S.D., 117
-Latham, P., 180
-La...
-
-Jacobs, A.L., 90
-Jacobson, G., 51
-Jaramillo, S., 91
-Jin, D.Z., 92
-José, J.V., 84, 93
-Jung, J., 194
-Kagan, I., 94
-Kanold, P.O., 34
-Kanwal, J.S., 95,...
-
-P., 55
-Lisman, J.E., 160
-Liu, J., 126
-Liu, R.C., 127
-Liu, X.-P., 84
-Livingstone, M.S., 64, 205
-Logan, G.D., 26
-Long, M.A., 128
-Longère, P., 3
-Longt...
-
-N.A., 122
-Lewicki, M.S., 185
-Lewis, T., 132
-Li, L., 123
-Liang, L., 113
-Likharev, K., 124
-Lin, S.-C., 125
-Lindemann, J.P., 55
-Lisman, J.E., 160
-Liu,...
-
-., 95
-Lampl, I., 7
-Landau, Z., 220
-Landisman, C.E., 128
-Larson, S.D., 117
-Latham, P., 180
-Latham, P.E., 231
-Lau, B., 118
-Laubach, M., 140
-Laurens, ...
-
-kov, A., 102
-Kozhevnikov, A.A., 103
-Kraft, J.M., 3
-Kraushaar, U., 82
-Krekelberg, B., 104
-Kretzberg, J., 105
-Kristan, W.B., 28, 105, 199
-Kühn, R., 1...
-
-, A., 140
-Luksch, H., 212
-Ma, W.J., 129
-Ma, X., 124
-Machens, C., 130
-Maciokas, J.B., 29
-Mackay, D.J.C., 114
-Macknik, S.L., 71
-MacLean, J.N., 131
-Ma...
-
-
---- Page 36 ---
-
-, 140
-Nassiri, R., 58, 141
-Neimark, M.A., 9, 142
-Nelson, S.B., 187, 209
-Netoff, T.I., 96
-Newman, E.L., 145
-Newsome, W.T., 5, 42, 126,
-138, 169
-Nguy...
-
-rman, K.A., 145
-Norris, S.A., 73
-O'Connor, D.H., 146
-Olasagasti, I., 71
-Ollinger, F., 165
-Olman, C.A., 147
-Olson, C.R., 137
-Ölveczky, B.P., 16, 148...
-
-., 140
-Nassiri, R., 58, 141
-Neimark, M.A., 9, 142
-Nelson, S.B., 187, 209
-Netoff, T.I., 96
-Newman, E.L., 145
-Newsome, W.T., 5, 42, 126,
-138, 169
-Ngu...
-
-Mayor, J., 134
-Mazurek, M.E., 70
-McCormick, D., 82
-Medvedev, A.V., 135
-Meister, M., 2, 16, 41, 48,
-86, 142, 148, 156
-Mel, B.W., 11, 12
-Miller, K.D....
-
-, P., 136
-Mo, C., 78
-Moehlis, J., 31
-Moita, M., 197
-Moldakarimov, S., 137
-Monconduit, L., 81
-Moore, C.I., 9, 167
-Movshon, J.A., 100, 110
-Mozer, M.C...
-
-Ivaldi, F.A., 101
-Mysore, S.P., 139
-Nadal, J.-P., 33
-Nakamura, R., 27
-Narayanan, K., 140
-Nassiri, R., 58, 141
-Neimark, M.A., 9, 142
-Nelson, S.B., 1...
-
-, 51
-Palmeri, T.J., 26
-Paninski, L., 109
-Pantoja, J., 125
-Parra, L., 150
-Pawelzik, K.R., 151
-Paz, R., 69
-Pearlmutter, B.A., 91, 152
-Penel, A., 153
-...
-
-126,
-138, 169
-Nguyen, Q.T., 143
-Nicolelis, M.A.L., 125
-Niell, C., 144
-Nirenberg, S., 90, 231
-Nishiyama, M., 202
-Niv, Y., 6
-Norman, K.A., 145
-Norris...
-
-01
-Mysore, S.P., 139
-Nadal, J.-P., 33
-Nakamura, R., 27
-Narayanan, K., 140
-Nassiri, R., 58, 141
-Neimark, M.A., 9, 142
-Nelson, S.B., 187, 209
-Netoff,...
-
-
---- Page 37 ---
-
-R., 196
-Tai, L.-H., 197
-Tan, A.Y.Y., 198
-Tecott, L.H., 175
-Thach, W.T., 73
-Theunissen, F.E., 88, 115
-Thomson, E.E., 199
-Thorpe, S.J., 79
-Tiesinga, ...
-
-Rolls, E.T., 63
-Romanski, L.M., 15
-Rorie, A.E., 169
-Rotermund, D., 151
-Roxin, A., 164
-Roy, S.A., 62
-Rumpel, S., 170
-Rumsey, C.C., 171
-Rust, N.C., 1...
-
-B., 24, 122, 232
-Stark, E., 69
-Stepanyants, A.B., 189
-Stephens, G.J., 190
-Stocker, A., 191
-Stryker, M.P., 228
-Sugihara, H., 228
-Sugrue, L.P., 5, 42...
-
-96
-Tai, L.-H., 197
-Tan, A.Y.Y., 198
-Tecott, L.H., 175
-Thach, W.T., 73
-Theunissen, F.E., 88, 115
-Thomson, E.E., 199
-Thorpe, S.J., 79
-Tiesinga, P.H.E...
-
- 185
-Smith, M.A., 100
-Smith, S., 144
-Snodderly, M., 94
-Snyder, L.H., 186
-Soares, E.S., 125
-Sober, S.J., 172
-Solla, S.A., 77, 164
-Sommer, F.T., 112
-...
-
-115
-Thomson, E.E., 199
-Thorpe, S.J., 79
-Tiesinga, P.H.E., 93, 200, 203
-Tishby, N., 69
-Todorov, E., 201
-Togashi, K., 202
-Tootell, R.B.H., 64, 205
-To...
-
- C.J., 34
-Shenoy, K.V., 219
-Shlens, J., 181
-Shriki, O., 182
-Shu, Y., 82
-Simoncelli, E.P., 109, 110, 155,
-191
-Sinclair, J.R., 90
-Singh, R., 183, 184...
-
-E.J., 176
-Schmid, A.M., 177
-Schneidman, E., 159, 230
-Schölkopf, B., 72
-Schrater, P.R., 176
-Schreiner, C.E., 58, 127, 162,
-198
-Schwartz, D.A., 178
-S...
-
-ogashi, K., 202
-Tootell, R.B.H., 64, 205
-Toth, L.J., 209
-Toups, J.V., 203
-Touretzky, D.S., 47
-Touryan, J., 61, 204
-Treue, S., 215
-Tsao, D.Y., 64, 2...
-
-yu, S.I., 219
-Sabes, P.N., 172
-Sadagopan, S., 173
-Sajda, P., 150, 214
-Salinas, E., 93, 224
-Scanziani, M., 157
-Schaefer, A.T., 174
-Schall, J.D., 26
-...
-
-es, P.N., 172
-Sadagopan, S., 173
-Sajda, P., 150, 214
-Salinas, E., 93, 224
-Scanziani, M., 157
-Schaefer, A.T., 174
-Schall, J.D., 26
-Schenk, K., 175
-S...
-
-.J., 34
-Shenoy, K.V., 219
-Shlens, J., 181
-Shriki, O., 182
-Shu, Y., 82
-Simoncelli, E.P., 109, 110, 155,
-191
-Sinclair, J.R., 90
-Singh, R., 183, 184
-S...
-
-
---- Page 38 ---
-
-Uchida, N., 206
-Urban, N., 207
-Urban, R., 131
-Uzzell, V.J., 208
-Vaadia, E., 69
 van Hateren, J.H., 55
 Van Hooser, S.D., 209
 Van Rullen, R., 79
-van W...
-
-., 146
-Wang, X., 18, 113, 173
-Wang, X.-J., 66, 136
-Warzecha, A.-K., 74
-Watson, B.O., 131
-Wehr, M., 211
-Wessel, R., 212
-White, J.A., 8, 96
-White, R....
-
-chman, F.A., 72
-Wielaard, J., 214
-Wills, S.A., 114
-Wilson, M.A., 194
-Wittenberg, G.M., 146
-Wolpert, D., 223
-Womelsdorf, T., 215
 Woolley, S.M.N., 88...
-
-
---- Page 39 ---
 
 Furthermore, these dynamics appear
 to be scale-invariant rather than being characterized by fixed time constants.
@@ -2550,9 +1743,6 @@ Neurons, synapses, and neural circuit...
 
 CASCADES AND MULTI-TIMESCALE PLASTICITY
 L.F.
-
-
---- Page 40 ---
 
 ADAPTATION IN THE NEURAL CODE OF THE RETINA
 Markus Meister
@@ -2569,9 +1759,6 @@ for extracting those visual features that are unexpected and not already
 Recent work shows that the retina can adapt these
 functions dynamically to the spatial and temporal statistics of the visual
 environment, leading t...
-
-
---- Page 41 ---
 
 Freeman 5 , and Bei Xiao 1 1)
 University of Pennsylvania 2) 24 Chemin de la Cavalerie,
@@ -2655,9 +1842,6 @@ hallenge of perception arises because the retinal image
 provides ambiguous information about the physical
 properties of a viewed scene.
 
-
---- Page 42 ---
-
 BAYESIAN INFERENCE WITH RECURRENT SPIKING NETWORKS
 Sophie Deneve
 Gatsby Computational Neuroscience Unit
@@ -2714,9 +1898,6 @@ integ...
 otor tasks performed by the central nervous system
 are essentially probabilistic.
 
-
---- Page 43 ---
-
 Decision-making and the neural representation of ‘experienced value’
 William T.
 
@@ -2746,9 +1927,6 @@ signals from multiple sources within the brain, including representations of
 sensory stimuli as well as internal v...
 
 Sugrue and Gregory S.
-
-
---- Page 44 ---
 
 THE EFFECTS OF UNCERTAINTY ON TD LEARNING
 Yael Niv 1 , Michael Duff 2 and Peter Dayan 2
@@ -2808,16 +1986,12 @@ ce Unit, University College London
 Substantial evidence suggests that the phasic activities of dopamine (DA)
 neurons in the primate midbrain repres...
 
-
 Substantial evidence suggests that the phasic activities of dopamine (DA)
 neurons in the primate midbrain represent a temporal difference (TD) err...
 
 ests that the phasic activities of dopamine (DA)
 neurons in the primate midbrain represent a temporal difference (TD) error
 in the predictions of f...
-
-
---- Page 45 ---
 
 of Neurobiology,
 Weizmann Institute of Science, Rehovot 76100,Israel
@@ -2887,9 +2061,6 @@ Biological Sciences, Columbia University, New York, NY
 find repeated temporal patterns of spontaneous synaptic
 inputs, consistent with the predictions of the synfire chain hypothesis.
 
-
---- Page 47 ---
-
 Moore
 Program in Biophysics, Harvard University and
 McGovern Institute For Brain Research, MIT,
@@ -2931,9 +2102,6 @@ Neimark and Christopher I.
 Recently, we discovered that vibrissae (whiskers)
 resonate, generating several-fold increases in motion amplitude when stimulated
 at specific frequ...
-
-
---- Page 48 ---
 
 Neurobiology Lab., The Salk Institute, La Jolla, California 92037
 The phenomenon of spatio-temporal dynamics observed in recordings of neuronal
@@ -3013,9 +2181,6 @@ esentations
 of the separated signals (Anemüller, Sejnwoski, Makeig, Neural Networks
 16:1311-1323, November 2003).
 
-
---- Page 49 ---
-
 of Biomedical Engineering
 University of Southern California, Los Angeles, CA 90089-2520
 Neurons in V2 and V4 exhibit competition between simultaneo...
@@ -3058,9 +2223,6 @@ and V4.
 presented
 stimuli: given two stimuli A and B, the response to the combined stimulus
 A + B lies between the responses to A and B presented individua...
-
-
---- Page 50 ---
 
 of Biomedical Engineering
 University of Southern California, Los Angeles, CA 90089-2520
@@ -3139,9 +2301,6 @@ linearly within each branch p...
 itation and inhibition that could
 in principle contribute to many forms of cortical computation.
 
-
---- Page 51 ---
-
 CIRCUIT ATTRACTORS IN THE NEOCORTEX: DYNAMICS AND
 MECHANISMS OF NETWORK UP STATES
 Dmitriy Aronov, Rosa Cossart, and Rafael Yuste
@@ -3214,9 +2373,6 @@ implement...
 We reinforce
 this idea by demonstrating that network UP states can be initiated by electric
 stimulation, which serves as an initial state for netwo...
-
-
---- Page 52 ---
 
 TOPOGRAPHIC PLASTICITY IN BARN OWLS
 Gurinder Atwal
@@ -3293,9 +2449,6 @@ costs are high, in agreement with recent experimental
 reports of increased plasticity of the auditory space map in adult barn owls
 due to increment...
 
-
---- Page 53 ---
-
 Feature elimination can be used to explore the components
 of the stimuli that are driving neural responses.
 
@@ -3370,9 +2523,6 @@ ciences, University of Rochester, Rochester NY
 Neurons in high-level sensory cortical areas respond to complex elements in
 sensory stimuli.
 
-
---- Page 54 ---
-
 CIRCUIT MECHANISMS OF DIFFERENTIAL MOTION
 SELECTIVITY IN THE RETINA
 Stephen A.
@@ -3419,9 +2569,6 @@ movements (Olveczky, Baccus & Meister, Nature, 2003).
 ackground, but are
 strongly suppressed by global motion, as produced by fixational eye
 movements (Olveczky, Baccus & Meister, Nature, 2003).
-
-
---- Page 55 ---
 
 MULTINEURON RESPONSE DYNAMICS IN CAT VISUAL CORTEX DURING THE
 PRESENTATION OF TIME-VARYING NATURAL SCENES.
@@ -3470,7 +2617,6 @@ Thus, periods of joint activity could reflect independent
 responses to the stimulus as well as interactions within the cortical network that vary d...
 
 Supported by the National Eye Institute, and a Kopriva Fellowship to JLB
-17
 
 While this approach has been highly successful, very little has been learned about how
 groups of neurons jointly respond to natural scenes.
@@ -3534,9 +2680,6 @@ During significate response episodes, how reli...
 
 nse What is the distribution of response durations and firing rates across cells
 During significate response episodes, how reliable do individual n...
-
-
---- Page 57 ---
 
 Bell
 Redwood Neuroscience Institute
@@ -3624,9 +2767,6 @@ nsistent with each other (a maximum-entropy
 problem) (4) learn by altering synaptic weights, W, and leakages, w, using
 Contrastive Divergence appro...
 
-
---- Page 58 ---
-
 Many of the observed
 phenomena are network effects mediated by inhibitory feedback, feedforward
 inhibition, or depressing synapses.
@@ -3702,9 +2842,6 @@ the weakly electric fish Apteronotus leptorhynchus.
 nication signals
 (chirps) from slow background beat patterns in the electrosensory system of
 the weakly electric fish Apteronotus leptorhynchus.
-
-
---- Page 59 ---
 
 ndra House, 17 Queen Square, London, WC1N 3AR, UK
 Psychological studies of the way in which animals time intervals show a key
@@ -3784,9 +2921,6 @@ time across trials scales linearly the with mean activity of the cell at that ti
 Psychological studies of the way in which animals time intervals show a key
 scalar regularity.
 
-
---- Page 60 ---
-
 HOW TO ’RESET’ A NEURAL NETWORK
 Matthias Bethge
 Redwood Neuroscience Institute
@@ -3858,9 +2992,6 @@ neuronal processing.
 
 nnections put strong emphasis on the role of the internal network state in
 neuronal processing.
-
-
---- Page 61 ---
 
 Reducing spike train variance: A computational theory of spike-timing dependent
 plasticity
@@ -3942,9 +3073,6 @@ train, we show that an STDP learning rule emerges.
 timing of pre- and post-synaptic action potentials determines the sign and
 magnitude of the resu...
 
-
---- Page 62 ---
-
 IMPLICATIONS OF NONLINEAR CENTER-SURROUND INTERACTIONS
 IN THE RAT CORTEX FOR TEXTURE DISCRIMINATION
 Alireza S.
@@ -3990,15 +3118,11 @@ bottom: solid lines show CTRs).
 We quantified various pair-wise response
 interactions (see Fig.
 
-1
 bottom, dashed lines).
 
 Figure 1: Data are averages over 15 cells.
 
 PW: primary whisker, AW: adjacent whisker.
-
-
---- Page 64 ---
 
 Infrequently, the fixation point reappears (stop signal)
 indicating that the saccade to the target must be inhibited.
@@ -4063,9 +3187,6 @@ to an eccentric target that appears coincident with a disappeara...
 Logan, T.J.
 
 Palmeri, & J.D.
-
-
---- Page 65 ---
 
 A;
 2 Laboratory of Neuropsychology, National Institute of Mental Health,
@@ -4157,9 +3278,6 @@ sity, Boca Raton, FL 33431, USA;
 Bethesda, MD 20892, USA
 The role of postcent...
 
-
---- Page 66 ---
-
 IDENTIFICATION OF DECISION MAKING NEURONS IN THE
 LEECH CNS.
 
@@ -4203,9 +3321,6 @@ KL Briggman (1), H Abarbanel (2), WB Kristan Jr*(1).
 
 Neurobiology(1),
 Physics(2), UC San Diego, La Jolla CA 92093.
-
-
---- Page 67 ---
 
 THE PERCEPTION OF HEADING DEPENDS ON MULTIPLE CORTICAL AREAS
 Kenneth H.
@@ -4305,9 +3420,6 @@ Zhang, T.
 perception
 of heading on a two-alternative discrimination (Britten and van Wezel, 2002).
 
-
---- Page 68 ---
-
 AGGREGATION PHEROMONE PROCESSING IN THE LOCUST
 ANTENNAL LOBE
 Bede Broome, Gilles Laurent
@@ -4345,9 +3457,6 @@ neurons in a manner similar to that observed with general odors.
 
 e behaviorally relevant odor compounds used for
 communication and survival by many insects.
-
-
---- Page 69 ---
 
 FROM SPIKES TO SPEED-ACCURACY VIA THE LOCUS COERULEUS
 Eric Brown 1 , Jeff Moehlis 1 , Philip Holmes 1,2 , Ed Clayton 3 , Janusz Rajkowski 3
@@ -4426,9 +3535,6 @@ lower but display greater synchrony.
 
 hrony; in the former, associated with good performance, firing rates are
 lower but display greater synchrony.
-
-
---- Page 70 ---
 
 Brandeis University, Waltham, Massachusetts 02454
 We are interested in how the parietal cortex processes auditory signals and
@@ -4527,9 +3633,6 @@ h, Pasadena, California 91125
 Brandeis University, Waltham, Massachusetts 02454
 We are interested in how the pa...
 
-
---- Page 71 ---
-
 Here, we address the question of what can be deduced about
 the learning process from experimental measurements of synaptic weight
 distributions.
@@ -4564,9 +3667,6 @@ Nicolas Brunel 1 , Vicent Hakim 2 , Jean-Pierre Nadal 2 , Ph...
 
 It is widely believed that synaptic modifications underlie learning
 and memory.
-
-
---- Page 72 ---
 
 A BURST-TIME DEPENDENT LEARNING RULE AT THE RETINOGENICULATE
 SYNAPSE AND IMPLICATIONS FOR ACTIVITY-DEPENDENT DEVELOPMENT.
@@ -4635,9 +3735,6 @@ of spike-time dependent learni...
 es the total input to the LGN neuron as observed in theoretical studies
 of spike-time dependent learning rules.
 
-
---- Page 73 ---
-
 Amplification of trial-to-trial response variability by
 neurons in visual cortex
 Matteo Carandini
@@ -4660,9 +3757,6 @@ mean.
 
 iring rate of neurons in visual cortex is highly variable across trials of
 stimulus presentation.
-
-
---- Page 74 ---
 
 Laurent
 Division of Biology
@@ -4694,9 +3788,6 @@ ASSOCIATIVE MEMORY AND OLFACTORY REPRESENTATION
 S.
 
 Cassenaer and G.
-
-
---- Page 75 ---
 
 logy, University College London, Gower Street, London WC1E
 6BT
@@ -4785,9 +3876,6 @@ understand the computations performed b...
 understand the computations performed by the input layers of
 cortical structures.
 
-
---- Page 76 ---
-
 WHY ARE MOST NEURONS IN THE HEAD OF THE ANIMAL
 Beth L.
 
@@ -4846,9 +3934,6 @@ us understand their function in the network We address
 these questions by computing the optimal position of
 neurons ...
 
-
---- Page 77 ---
-
 READING POPULATION CODES: RATE ESTIMATION VERSUS COIN-
 CIDENCE DETECTION
 Denis Chigirev
@@ -4893,9 +3978,6 @@ brain in the form of a population response.
 
 e that information is represented in the
 brain in the form of a population response.
-
-
---- Page 78 ---
 
 SYNAPTIC CONNECTIVITY AND NEURONAL MORPHOLOGY:
 TWO SIDES OF THE SAME COIN
@@ -4958,9 +4040,6 @@ dendrites, which come at a considerable cost.
 Axons and dendrites take up
 valuable space, introduce delays and attenuation, require material and
 metabolic energy, and rely on genetic informatio...
-
-
---- Page 79 ---
 
 Given this hypothesized role for spike
 trains, what is the best way for single neurons to encode time-varying signals using
@@ -5043,9 +4122,6 @@ converting analog signals into digital representations.
 
 1 can be optimized to transmit X(t) with minimal spikes,
 which maximizes encoding efficiency.
-
-
---- Page 80 ---
 
 Stanford University, Stanford, CA 94305
 Animal foraging behavior has received much attention of late from researchers
@@ -5133,9 +4209,6 @@ hidden variables which regress well on the neural signals.
 g behavior, and generate
 hidden variables which regress well on the neural signals.
 
-
---- Page 81 ---
-
 ic integrate-and-fire (I&F) models of membrane potential
 which incorporate the spike-frequency adaptation.
 
@@ -5196,9 +4269,6 @@ which incorporate the spike-frequency adaptation.
 
  studying stochastic integrate-and-fire (I&F) models of membrane potential
 which incorporate the spike-frequency adaptation.
-
-
---- Page 82 ---
 
 Anatomical measurements in the cortex indicate that any neuron is
 connected to any other neuron through paths of up to about six intermediary
@@ -5311,9 +4381,6 @@ linear.
 approximate quantitative arguments
 about simple issues of connectivity and dynamics, motivated by experiments.
 
-
---- Page 83 ---
-
 A COMPUTATIONAL MODEL FOR BOTTOM-UP AND TOP-DOWN
 INFORMATION FLOW IN THE VISUAL CORTEX
 Akira Date
@@ -5393,9 +4460,6 @@ the best interpretation of bounding contours.
 n degraded environments; Given a degraded image, the model try to find
 the best interpretation of bounding contours.
 
-
---- Page 84 ---
-
 cortex (V1) have produced models that account
 for neuronal responses to synthetic stimuli such as sinusoidal gratings.
 
@@ -5431,9 +4495,7 @@ The majority of these shifts lay in
 suppressive, rather than excitatory, elements of the spatial response profile.
 
 Gallant 3,4
-1
 Graduate Group in Bioengineering, University of California, Berkeley
-2
 Department of Molecular and Cellular Biology, University of Ca...
 
 During natural stimulation, temporal responses often showed a stronger late
@@ -5493,9 +4555,6 @@ for neuronal responses to synthetic stimuli such as sinusoidal gratings.
 tment of Psychology, University of California, Berkeley
 Studies of primary visual cortex (V1) have produced models that account
 for neuronal respon...
-
-
---- Page 85 ---
 
 CONTRASTING NEURONAL CORRELATES BETWEEN DORSAL AND
 VENTRAL STRIATUM IN THE RAT
@@ -5589,9 +4648,6 @@ associated areas of cortex and striatum.
 tivational role than the dorsal striatum, which receives
 input from sensorimotor cortices.
 
-
---- Page 87 ---
-
 POPULATION DYNAMICS OF SPIKING NEURONS: QUANTIFYING
 THE CONTRIBUTION OF SPIKE TIMING TO CODING.
 
@@ -5682,16 +4738,12 @@ code versus a temporal code.
 as a sum of independent inputs and treated as a signal term plus gaussian
 noise.
 
-
 as a sum of independent inputs and treated as a signal term plus gaussian
 noise.
 
 se complexity does not allow for an analytical treatment of the population
 dynamics) and the extremely simplified description of the integrate and
 ...
-
-
---- Page 88 ---
 
 SHARED AND PRIVATE VARIABILITY IN THE AUDITORY CORTEX
 Michael R.
@@ -5721,9 +4773,6 @@ Our observations
 indicate that neurons in the auditory cortex may operate in the low noise regime.
 
 DeWeese & Anthony M.
-
-
---- Page 89 ---
 
 2 Department of Neurobiology and 3 The Interdisciplinary Center for Neural
 Computation, The Hebrew University, Jerusalem 91904, Israel.
@@ -5777,15 +4826,11 @@ Koch 1 , Idan...
 
 Voltage noise increases significantly with holding potential.
 
-
 1 Computation and Neural Systems Program, Division of Biology 139-74,
 California Institute of Technology, Pasadena 91125, USA.
 
 utation and Neural Systems Program, Division of Biology 139-74,
 California Institute of Technology, Pasadena 91125, USA.
-
-
---- Page 90 ---
 
 Here we explore
 whether such models account for the speed and accuracy of perceptual decisions in a reactiontime
@@ -5877,7 +4922,6 @@ We analyzed published behavioral and neurophysiological data from two monkeys (R
 and Shadlen, 2001).
 
 (Supported by DFG (DI 819/1-1), HHMI, and EY11378.)
-52
 
  response time
 distributions, and the pattern of neural responses recorded from the parietal cortex of the
@@ -5888,9 +4932,6 @@ of neurons recorded from the parietal cortex.
 
 tributions, and the pattern of neural responses recorded from the parietal cortex of the
 monkey while performing a perceptual decision.
-
-
---- Page 91 ---
 
 Surviving auditory nerve fibers in the impaired region exhibit elevated and
 broadened frequency tuning and the tonotopic representation of broadban...
@@ -5936,9 +4977,6 @@ correlated firing.
 rticularly on recurrent
 cortical connectons that tend to reinforce Hebbian cell assemblies having
 correlated firing.
-
-
---- Page 92 ---
 
 Nevertheless, most models of adaptation are based
 on dynamics operating at only a few different time scales.
@@ -6014,9 +5052,6 @@ d this adaptation frequently
 takes a scale-invariant form, meaning that it has no single characteristic time
 scale (Thorson & Biederman-Thorson, 19...
 
-
---- Page 93 ---
-
 of Neurobiophysics, University of Groningen, 9747 AG Groningen,
 The Netherlands.
 
@@ -6085,9 +5120,6 @@ underlying neuronal information ...
  natural behavioral situations, because the mechanisms
 underlying neuronal information processing are often non-linear.
 
-
---- Page 95 ---
-
 POSSIBLE FUNCTIONAL PURPOSE FOR THE
 SPIKE-TIMING AND FREQUENCY DEPENDENCE
 OF NEOCORTICAL SYNAPTIC PLASTICITY
@@ -6096,7 +5128,6 @@ Michael Eisele and Ken D.
 Miller
 Keck Center for Integrative Neuroscience
 San Francisco, CA 94143-0444
-eisele@phy.ucsf.edu
 Neocortical synaptic plasticity depends not only o...
 
 Here a simple learning rule is presented,
@@ -6152,9 +5183,6 @@ Several functional interpretations are possible, but one fits particularly well.
 We call this interpretation a ”mending” rule.
 
 We have constructed such a mending rule.
-
-
---- Page 96 ---
 
 TRADEOFF IN SPECTROTEMPORAL FEATURE SELECTIVITY,
 RESPONSE SPARSITY, AND MUTUAL INFORMATION AND THE
@@ -6218,29 +5246,20 @@ and information encoding ability should be evident in other sensory systems.
 
 Schreiner
 Biomedical Engineering, and
-3
 Department
-4
 Keck Center for
 of Psychology, University of Connecticut, Storrs, CT 06109 and
 Integrative Neu...
 
 Read
-1
-2
 Electrical and Computer Engineering,
-3
 , Christoph E.
 
 formation on how sound patterns preceding each action
 potential contribute to the average sound waveform.
 
 1.2
-2
 Monty A.
-
-
---- Page 97 ---
 
 of
 Washington
@@ -6301,9 +5320,6 @@ statistical mechanics can be directly applied to neural systems.
 Farries Depts.
 
 This approach, proposed by E.T.
-
-
---- Page 98 ---
 
 reward-related) responses have been described in single
 unit recordings from both regions, and thus their respective contribution to
@@ -6368,9 +5384,6 @@ Feierstein, M.C.
 
 Quirk, Z.F.Mainen.
 
-
---- Page 99 ---
-
 University of California, Berkeley, CA 94720-3200
 Since sensory systems have evolved and developed in the natural world, they
 should be well suited...
@@ -6412,9 +5425,6 @@ spectrum but a random phase spectrum) and random noise.
 
 ower noise (a stimulus with a natural spatial power
 spectrum but a random phase spectrum) and random noise.
-
-
---- Page 100 ---
 
 CORRECTIVE SUBMOVEMENTS IN THE MONKEY:
 PREDICTIVE CONTROL UNDER UNCERTAINTY
@@ -6485,9 +5495,6 @@ Fishbach, S.A.
 
 Bastianen, L.E.
 
-
---- Page 101 ---
-
 Information
 theoretic techniques were used to analyse recordings from simultaneously
 recorded neurons from the macaque inferior temporal cortex.
@@ -6542,9 +5549,6 @@ hat we could measure
 whether stimulus-dependent cross-correlations between neurons were
 present in a natural vision task requiring segmentation aga...
 
-
---- Page 102 ---
-
 of Bremen, FRG
 Area V4 is an important intermediate stage in the ventral shape processing
 pathway.
@@ -6597,7 +5601,6 @@ and independent, was repeatedly observed.
 
 Support Contributed By: NIH, R01 MH67529 A01, R01 EB00790 A01,
 EY13135, and DFG, SFB 517
-64
 
 MGH,
 Athinoula A.
@@ -6625,9 +5628,6 @@ for Biomed.
 re
 Here we used a novel reverse correlation technique (Livingstone et al.,
 Neuron 30, 2001, 781ff.) to analyze RF substructure of neurons in cortic...
-
-
---- Page 103 ---
 
 Holmes 1,2
 1 Department of Mechanical and Aerospace Engineering,
@@ -6699,9 +5699,6 @@ choice (TAFC) task is explored.
 
  among three different models of the two alternative forced
 choice (TAFC) task is explored.
-
-
---- Page 104 ---
 
 A NETWORK MODEL FOR THETA OSCILLATIONS IN THE SEPTO-
 HIPPOCAMPAL SYSTEM
@@ -6783,9 +5780,6 @@ during theta oscillations and (3) how the ac...
 ls
 during theta oscillations and (3) how the activation of distinct neuron populations
 promotes oscillations at distinct frequencies.
-
-
---- Page 105 ---
 
 BAYESIAN COMPOSITION SYSTEMS FOR VISION
 Stuart Geman and Elie Bienenstock
@@ -6902,9 +5896,6 @@ lower layer.
 able to
 emulate, even remotely, the ability of brains to interpret natural visual scenes.
 
-
---- Page 106 ---
-
 Of Mathematics and Chemical Engineering
 Technion, Israel Institute of Technology, Haifa, ISRAEL
 Inactivation following high levels of neural activi...
@@ -6999,9 +5990,6 @@ signal processing.
  systems indicate this phenomenon may have an important functional role in
 signal processing.
 
-
---- Page 108 ---
-
 The trials are distinct because stimulus information presented on an
 individual trial is sufficient to respond correctly on that trial.
 
@@ -7078,9 +6066,6 @@ Gold 1 , Mark E.
 
 Roitman 3 .
 
-
---- Page 109 ---
-
 Here we model a visual
 masking illusion, the standing wave of invisibility, in which a target bar of
 light is presented in alternation with a neigh...
@@ -7151,9 +6136,6 @@ imperceptible by a previously (forward masking) or subsequently
 ogy Division, Phoenix, AZ
 Visual masking is a phenomenon in which a target can be rendered
 imperceptible by a previously (forward masking) or subse...
-
-
---- Page 110 ---
 
 Bülthoff and Bernhard Schölkopf
 Max Planck Institute for Biological Cybernetics
@@ -7241,9 +6223,6 @@ learning.
 and memorization of visual stimuli in the human brain using methods from machine
 learning.
 
-
---- Page 111 ---
-
 EVIDENCE OF A REINFORCEMENT-LEARNING SIGNAL ENCODED
 BY SIMPLE SPIKE FIRING IN THE MACAQUE POSTERIOR LATERAL
 CEREBELLUM
@@ -7318,9 +6297,6 @@ nforcement
 learning systems, and that this putative reinforcement-learning
 signal may have been both predictive and temporally extended.
 
-
---- Page 112 ---
-
 ld University, 33501 Bielefeld, Germany
 e-mail: jan.grewe@uni-bielefeld.de
 The limited operating range of sensory neurons given by their biophysica...
@@ -7364,7 +6340,6 @@ input might, thus, shape the selectivity of motion sensitive neurons for optic
 flow stimuli.
 
 Supported by the deutsche Forschungsgemeinschaft (DFG)
-74
 
 GAIN MODULATION IN FLY MOTION-SENSITIVE NEURONS BY VI-
 SUAL BACKGROUND INPUT
@@ -7410,9 +6385,6 @@ e-mail: jan.grewe@uni-bielefeld.de
 The limited operating range of sensory neurons given by their biophysical
 properties may not suffice to...
 
-
---- Page 114 ---
-
 Ferrera,
 Center for Neurobiology and Behavior, Columbia University
 One of the most important requirements for making accurate decisions is
@@ -7444,9 +6416,6 @@ NEURAL CORRELATES OF DECISION CRITERIA
 Jack Grinband, Joy Hirsch, & Vincent P.
 
 response selection.
-
-
---- Page 115 ---
 
 Northwestern University, Chicago, Illinois 60611
 The modulation of neuronal response properties by monoamines may enhance
@@ -7511,9 +6480,6 @@ and Astronomy 3 .
 mpared
 to the error in low dopamine, indicating a degradation of the input signal.
 
-
---- Page 116 ---
-
 This model is based on a local veto
 operation between excitation and inhibition of the shunting type, and keeps
 track of the calcium concentration ...
@@ -7562,9 +6528,6 @@ in neurons in visual cortex.
 
 rning model is proposed to account for direction selectivity
 in neurons in visual cortex.
-
-
---- Page 117 ---
 
 RAPID VISUAL PROCESSING AND STDP
 Guyonneau Rudy 1,2 , Rufin VanRullen 1 and SimonJ.Thorpe 1,2
@@ -7624,9 +6587,6 @@ constitutes a major challenge for computational models.
 few
 spikes in their afferents lends support for the idea that even complex visual
 recognition tasks can be performed using a single wave of spikes.
-
-
---- Page 118 ---
 
 ODOR PROCESSING BY DYNAMIC NEURAL CIRCUITS IN THE
 ZEBRAFISH OLFACTORY BULB
@@ -7722,9 +6682,6 @@ ng strategies
 operating on different time scales may coexist and multiplex information
 about complementary stimulus features in the same population...
 
-
---- Page 119 ---
-
 DISINTEGRATION OF CELL ASSEMBLIES UNDER GENERAL
 ANESTHESIA
 K.D.Harris; P.Bartho; M.B.Zugaro; L.Monconduit; S.Marguet; G.Buzsaki
@@ -7781,9 +6738,6 @@ organization of neurons into transiently synchronous cell assemblies.
 
 ains resulted from an
 organization of neurons into transiently synchronous cell assemblies.
-
-
---- Page 120 ---
 
 While low-frequency components are important for
 determining the general amplitude and timing of the action potential
@@ -7863,9 +6817,6 @@ Duque, David McCormick
 Synaptic activity, both spontaneous and sensory-evoked, in cortical
 networks contains a wide range of frequency ...
 
-
---- Page 121 ---
-
 CONFABULATION
 THE BUILDING BLOCK OF THOUGHT
 Robert Hecht-Nielsen
@@ -7907,9 +6858,6 @@ McKenna, T.
 
 [Eds] (2003) Computational Models for Neuroscience,
 Springer-Verlag).
-
-
---- Page 122 ---
 
 CIRCS & the Depts.
 
@@ -8024,9 +6972,6 @@ more faithfully replicated.
  are being tested to determine if the observed outputs of zebrafish spinal networks can be
 more faithfully replicated.
 
-
---- Page 123 ---
-
 INTERACTIONS BETWEEN BLUE-YELLOW AND LUMINANCE SIGNALS IN V1
 Greg Horwitz
 To elucidate the principles underlying color representation in V1, we stu...
@@ -8116,9 +7061,6 @@ computationally sensible manner: color signals are boosted at luminance disc...
 
 This result has two important implications.
 
-
---- Page 124 ---
-
 Toshihiko Hosoya 1,2 and Markus Meister 1
 1 Harvard University, 2 Present address: RIKEN Brain Science Institute
 Image processing in the retina ser...
@@ -8191,9 +7133,6 @@ gly
 correlated natural visual scenes, by removing redundant components and
 signaling deviation from the statistical regularities.
 
-
---- Page 125 ---
-
  about responses in auditory cortex is based on
 recordings obtained in anesthetized animals.
 
@@ -8244,9 +7183,6 @@ recordings obtained in anesthet...
 r to form a gigaohm seal,
 rather than on the basis of spontaneous neuronal activity or responsiveness
 to particular stimuli.
-
-
---- Page 126 ---
 
 Theunissen
 Department of Physics, Psychology, University of California Berkeley, Berkeley,
@@ -8314,9 +7250,6 @@ Anne Hsu, Sarah M.
 
 Woolley, Thane Fremouw, and Frédéric E.
 
-
---- Page 127 ---
-
 A NEUROMORPHIC MODEL OF THE THALAMIC RELAY CELL
 Kai Hynna and Kwabena Boahen
 Department of Bioengineering.
@@ -8351,9 +7284,6 @@ dynamics.
 
 This “morphing” occurs at all levels: from intrinsic
 neuronal currents to synaptic circuitry to population architecture.
-
-
---- Page 128 ---
 
 UCLA, Los Angeles, CA 90095
 One of the most basic functions of retinal ganglion cells is to extract information
@@ -8445,9 +7375,6 @@ mon to ganglion cells, the retina may be able to
 ensure that each point in visual space is covered by a wide range of spatial
 frequency tuning.
 
-
---- Page 129 ---
-
 EXPLORING THE ATTENTIONAL MODULATION OF NEURAL CODES
 Santiago Jaramillo and Barak A.
 
@@ -8480,9 +7407,6 @@ NUI Maynooth, Ireland.
 entional signal, and that the modulation of activity of
 the encoding units for different attentional states qualitatively matches that
 observed in ...
-
-
---- Page 130 ---
 
 How the downstream neurons read out such neural
 code is an important unsolved problem.
@@ -8520,9 +7444,6 @@ decoding scheme using a spiking recurrent neural network.
 uli
 with temporal structures, and encode temporally complex stimuli into
 spatiotemporal spikes.
-
-
---- Page 131 ---
 
 Center for the Interdisciplinary Research on Complex Systems & the Depts.
 
@@ -8640,9 +7561,6 @@ information that are transduced into spike trains along the visual sensory pathw
 ally occurring visual scenes contain large amounts of spatial and temporal
 information that are transduced into spike trains along the visual senso...
 
-
---- Page 132 ---
-
 However, several lines of evidence suggest that the view of complex
 cells as a uniform class is over-simplified, since energy models do not capture...
 
@@ -8752,9 +7670,6 @@ Technion, Haifa 32000,Israel
 Medical College of Georgia, Augusta, GA 30912
 Cortical complex cells are usually described as nonlinear energy operato...
 
-
---- Page 133 ---
-
 Prasada Rao, Zhicheng Lai and
 Matthew Clement
 Dept.
@@ -8813,9 +7728,6 @@ Supported by NIH/NIDCD research grant DC02054 to JK.
 Jagmeet S.
 
 Kanwal, Palle D.
-
-
---- Page 134 ---
 
 Tara Keck, Theoden I.
 
@@ -8897,9 +7809,6 @@ tep in
 understanding dynamic spatiotemporal patterns of activity in neural
 networks.
 
-
---- Page 135 ---
-
 BUMPS MOVE TO REMEMBER:
 ACCOUNTING FOR THE DYNAMICS OF PERSISTENT ACTIVITY
 Adam Kepecs
@@ -8977,9 +7886,6 @@ can be persistent at graded levels to encode stimuli.
 of non-stimulus coding but persistent
 neurons and the temporal features of firing.
 
-
---- Page 136 ---
-
 190, CH-8057 Zürich, Switzerland
 The neuronal encoding of sensory information requires decoding by other
 neural structures.
@@ -9049,10 +7955,6 @@ Wyss et al., Proc Natl Acad Sci USA, 100:324–9
 [2] W.
 
 Maass et al., Neural Comput, 14:2531–60
-98
-
-
---- Page 137 ---
 
 LATERAL-INHIBITORY-NETWORK MODELS OF THE CENTRAL
 PROCESSING OF AUDITORY NERVE ACTIVITY
@@ -9123,9 +8025,6 @@ Department of Electrical and Computer Engineering.
 the LIN to the format frequencies.
 
 A single layer, uniform, recurrent LIN structure was modeled.
-
-
---- Page 138 ---
 
 EFFECT OF PROLONGED AND RAPID ADAPTATION ON NEURONAL
 CORRELATION IN V1
@@ -9201,9 +8100,6 @@ on stimulus history.
 between
 the preferred orientations of the two cells–that evoked a moderate response
 in both cells.
-
-
---- Page 139 ---
 
 Mussa-Ivaldi
 Department of Physiology, Northwestern University, Chicago, IL 60611
@@ -9282,9 +8178,6 @@ between the stimulated and recorded populations.
 dynamics or multi-synaptic connections
 between the stimulated and recorded populations.
 
-
---- Page 140 ---
-
 HOW TO FIND DECISION-MAKERS IN NEURAL CIRCUITS
 Alexei Koulakov
 Neural circuits often face the problem of classifying stimuli into discrete
@@ -9307,9 +8200,6 @@ two definitions are shown to be equivalent, when they can be compared.
 We
 also suggest an experimental strategy for determining contributions to
 decision-making, which uses electric stimulation with time-varying random...
-
-
---- Page 141 ---
 
 Fee
 Department of Brain and Cognitive Science and McGovern Institute,
@@ -9388,9 +8278,6 @@ birds)...
 
 Alexay A.
 
-
---- Page 142 ---
-
 Albright 1
 1 The Salk Institute, Howard Hughes Medical Institute, La Jolla,USA.
 
@@ -9463,9 +8350,6 @@ Richard.
 J.A.
 
 van Wezel 2 , Thomas.
-
-
---- Page 143 ---
 
 TRANSMITTING MORE THAN SPIKES
 Jutta Kretzberg 1,2 , Martin Egelhaaf 3 , William Kristan 2 , Terrence Sejnowski 1,2
@@ -9542,7 +8426,6 @@ nia 92037
 The discussion about neural coding and synaptic transmission is usually focused
 on spikes.
 
-37
 3: Bielefeld University, Bielefeld, Germany
 The discussion about neural coding and synaptic transmission is usually focused
 on spikes.
@@ -9550,9 +8433,6 @@ on spikes.
 feld University, Bielefeld, Germany
 The discussion about neural coding and synaptic transmission is usually focused
 on spikes.
-
-
---- Page 144 ---
 
 REPRESENTATION AND PROCESSING OF NOVEL STIMULI BY AN
 ASSOCIATIVE NEURAL NETWORK
@@ -9612,9 +8492,6 @@ thereby continuously modified.
 s of
 the representation of previously learnt stimuli, and (iv) the average activity
 of the network.
-
-
---- Page 145 ---
 
 u
 Neurons in various brain regions demonstrate graded persistent activity: the ability
@@ -9676,9 +8553,6 @@ to sus...
 
 ain regions demonstrate graded persistent activity: the ability
 to sustain firing activity at multiple firing rates for seconds or, in some cases, ...
-
-
---- Page 146 ---
 
 U nemocnice 5, Praha 2, CZ 128 53, Czech Republic
 Basic building blocks of mammalian neocortex consist of the pyramidal excitatory
@@ -9761,9 +8635,6 @@ than classical synapses and no delays in network.
 One property which cannot be modeled solely
 by differential equations are delays.
 
-
---- Page 147 ---
-
 ctively reproduce a variety of spiking behaviors seen in vivo.We
 construct the maximum likelihood estimator for the model parameters,
 given only ex...
@@ -9806,16 +8677,12 @@ construct the maximum likelihood estimator for...
 given only extracellular spike train responses (not intracellular voltage
 data).Specifically, we prove that the log like...
 
-
 alternative to models based on Poisson (memoryless) spike generation, and
 can effectively reproduce a variety of spiking behaviors seen in vivo.We...
 
 pecifically, we prove that the log likelihood function is concave and
 thus has an essentially unique global maximum that can be found using
 gradien...
-
-
---- Page 148 ---
 
 Institute
 V1 neurons are commonly classed as simple and complex based upon their responses
@@ -9913,9 +8780,6 @@ J Anthony Movshon
 Center for Neural Science, New York University and *Salk Institute
 V1 neurons are commonly classed as simple and complex based up...
 
-
---- Page 150 ---
-
 INTRACELLULAR ANALYSES OF RECEPTIVE FIELD CLASS AND
 LAMINAR POSITION IN THE CAT'S VISUAL CORTEX.
 
@@ -9999,9 +8863,6 @@ Luis M.
 
 Supported by NIH EY09593.
 
-
---- Page 152 ---
-
 The network consists of identical spiking neurons.
 
 Inputs to each neuron
@@ -10044,16 +8905,12 @@ memories.
 Mackay
 Cavendish Laboratory, University of Cambridge,
 Madingley Rd, Cambridge, CB3 0HE, UK
-{saw27,mackay}@mrao.cam.ac.uk
 A spiking neural network a...
 
 Wills and David J.C.
 
 SIMULTANEOUS MULTIPLE RECALL WITH SPIKING NEURONS
 Sebastian A.
-
-
---- Page 153 ---
 
 Theunissen
 Department of Psychology, University of California Berkeley, Berkeley,
@@ -10141,9 +8998,6 @@ and 2) songbird brains contain well defined auditory processing regions.
 
 for each sound class and comparing them with the MTFs
 obtained from neural responses.
-
-
---- Page 154 ---
 
 sity, New York, NY 10021
 We announce a new collaborative thrust, funded by the NIH’s Human Brain Project, to
@@ -10287,9 +9141,6 @@ collected...
 es and bring them to bear on the fundamental
 problem of neural coding, the information content of spike trains and other neuronal signals.
 
-
---- Page 155 ---
-
 INTRINSIC REPRESENTATION: BOOTSTRAPPING SYMBOLS
 FROM EXPERIENCE
 Stephen David Larson
@@ -10344,9 +9195,6 @@ development of an understanding of the neural correlates of mental activity.
 
  is the
 development of an understanding of the neural correlates of mental activity.
-
-
---- Page 156 ---
 
 MODELLING HOW MONKEYS LEARN FROM THEIR DECISIONS
 Brian Lau and Paul W.
@@ -10424,7 +9272,6 @@ etter than ratios and 4) the only structure (in
 addition to that predicted by reward history) was a tendency to alternate.
 
 Supported by: EY-010536, DOD NDSEG Fellowship
-118
 
 ough not rewarded), 3) differences
 characterized choices slightly better than ratios and 4) the only structure (in
@@ -10437,9 +9284,6 @@ ind...
 ted as though not rewarded), 3) differences
 characterized choices slightly better than ratios and 4) the only structure (in
 addition to that predic...
-
-
---- Page 157 ---
 
 11 place Marcelin Berthelot, 75005 Paris, France
 Complex self-motion stimulations in the dark can be powerfully disorienting
@@ -10522,9 +9366,6 @@ and accelerations are more likely.
 ravity magnitude, in a context where low velocities
 and accelerations are more likely.
 
-
---- Page 158 ---
-
 EFFECTS OF NOISE ON THE TUNING OF RESPONSES IN V1
 Thomas Lauritzen (1,2) and Ken Miller (1)
 (1) Graduate Group in Biophysics, Department of Physiol...
@@ -10576,9 +9417,6 @@ by a cell balances or dominates the excitatory input to it (SFN2002,
 
 rge
 correlations between the membrane potential fluctuations of individual cells.
-
-
---- Page 160 ---
 
 Stanley
 Division of Engineering and Applied Sciences,
@@ -10677,9 +9515,6 @@ e field properties during a single trial, and 3) capture the
 behavior of a neuron more accurately by including history
 dependence in a point proces...
 
-
---- Page 161 ---
-
 More recently, studies have
 indicated that neural population (NP) functions extracted from neural
 ensemble recordings can replace overt movement as...
@@ -10728,9 +9563,6 @@ Francis; J.K.
 
 ical activity, and further, whether arbitrary neural
 activity patterns can be conditioned.
-
-
---- Page 163 ---
 
 GLOBAL FOREBRAIN DYNAMICS PREDICT ANIMAL
 BEHAVIORAL STATES AND THEIR TRANSITIONS
@@ -10811,9 +9643,6 @@ hippocampal, striatal, and thalamic LFP.
 nct clusters within
 a dynamic structure formed by the combined activity of cortical,
 hippocampal, striatal, and thalamic LFP.
-
-
---- Page 164 ---
 
 HOW LOCAL IS THE “LOCAL FIELD POTENTIAL”
 Jing Liu and William T.
@@ -10919,9 +9748,6 @@ cortical tissue.
 y by neurophysiologists to assess neural activity within a local volume of
 cortical tissue.
 
-
---- Page 165 ---
-
 Schreiner
 Sloan-Swartz Center for Theoretical Neurobiology
 University of California, San Francisco 94143-0444
@@ -10996,9 +9822,6 @@ a stimulus that naturally elicits an observable behavioral response.
 litates the discrimination
 of ultrasound categories downstream of auditory cortex.
 
-
---- Page 166 ---
-
 RHYTHMS SYNCHRONIZED BY ELECTRICAL SYNAPSES IN THE
 THALAMIC RETICULAR NUCLEUS
 Michael A.
@@ -11056,9 +9879,6 @@ Long: Dept.
  spiking occured in all neurons tested, similar
 to the response seen in neocortical LTS interneurons.
 
-
---- Page 167 ---
-
 While this attribute tremendously enriches our perception of the
 environment, it also poses the nervous system, at any instant, with the
 eminent pr...
@@ -11105,9 +9925,6 @@ combining auditory and visual information.
 cally optimal strategy used by the brain for
 combining auditory and visual information.
 
-
---- Page 168 ---
-
 In a typical such task, a subject is presented with a first stimulus (f1), and
 then, after a delay of a few seconds, with a second stimulus (f2), a...
 
@@ -11149,9 +9966,6 @@ Cold Spring Harbor Laboratory
  NY 11724
 machens@cshl.edu, brody@cshl.edu
 Sequential discrimination tasks are widely used in psychophysical studies.
-
-
---- Page 170 ---
 
 The barrel cortex of rodents has two networks of inhibitory interneurons,
 fast-spiking (FS) and low-threshold spiking (LTS).
@@ -11195,7 +10009,6 @@ PHASE LOCKING STATES PROMOTED BY ELECTRICAL OR
 SYNAPTIC CONNECTIONS BETWEEN PAIRS OF INHIBITORY
 INTERNEURONS.
 
-1
 1 Department of Neuroscience, Brown University, Providence, RI 02912.
 
 In some unconnected pairs,
@@ -11220,9 +10033,6 @@ Mancilla 1 , T.
 bistability.
 
 Lewis 2 , D.J.
-
-
---- Page 171 ---
 
 INTERACTION OF GAIN CONTROL MECHANISMS IN EARLY VISUAL SYSTEM
 Valerio Mante, Vincent Bonin and Matteo Carandini
@@ -11301,7 +10111,6 @@ At higher temporal
 frequencies both light adaptation and contrast gain control were less effective.
 
 McDonnell Foundation
-133
 
 other on surface reflectance), so there would seem to be an advantage
 to enforcing independence.
@@ -11320,9 +10129,6 @@ to enforcing independence.
 sco, CA, USA
 In the early visual system, visual signals are shaped by two fast, nonlinear gain-control
 mechanisms: light adaptation and contrast ga...
-
-
---- Page 172 ---
 
 Swiss Federal Institute of Technology, CH-1015 Lausanne, Switzerland
 The ultra-short-term memory properties of recurrent neural networks of spiking...
@@ -11355,9 +10161,6 @@ connected integrate-and-fire networks.
 TRANSIENT INFORMATION FLOW IN A CORTICAL-LIKE NETWORK
 Julien Mayor and Wulfram Gerstner
 Laboratory of Computational Neuroscience, Brain and Mind In...
-
-
---- Page 173 ---
 
 Evoked gamma activity is sensitive to the spectrotemporal
 structure of communication sounds
@@ -11426,9 +10229,6 @@ relatively independent of the low frequencies.
 ity 20-100 Hz is not part of a
 broadband complex signal but an oscillatory response that is
 relatively independent of the low frequencies.
-
-
---- Page 174 ---
 
 Labeling the initial stimulus, f1, and the second stimulus,
 f2, Brody et al.
@@ -11503,9 +10303,6 @@ Trans.
 
 Lond.
 
-
---- Page 175 ---
-
 Chow
 Some neurons in inferotemporal cortex (IT) of the macaque monkey
 respond to visual stimuli by firing action potentials in a series of bursts a...
@@ -11554,9 +10351,6 @@ Olson, and Carson
 C.
 
 Rollenhagen, Carl R.
-
-
---- Page 176 ---
 
 Electrical Engineering
 Stanford University, Stanford, CA 94305-5125
@@ -11638,9 +10432,6 @@ e
 SC MF contained the non-preferred stimulus, whether it fell within (♯2A) or
 outside (♯2B) the MT RF.
 
-
---- Page 177 ---
-
 California Blvd., MC 107-81
 Pasadena CA 91125 USA
 Traditionally, learning is viewed as a change in the connection strengths between
@@ -11706,9 +10497,6 @@ on localization plasticity in young owls.
 ns in visual space and are subsequently used to drive orienting behavioral
 responses.
 
-
---- Page 178 ---
-
 DISTRIBUTED CODING OF NEURONAL ENSEMBLES
 INFORMATION THEORETIC AND RANDOM FOREST ANALYSIS OF
 NEURONAL ENSEMBLES REVEALS DISTRIBUTED CODING OF IN-
@@ -11772,9 +10560,6 @@ Features were classified (i.e., short vs.
 
 2003) algorithms.
 
-
---- Page 179 ---
-
 THE CONTRIBUTION OF INTRACELLULAR THRESHOLDING TO
 SPIKE-TIMING JITTER, TRIAL-TO-TRIAL RELIABILITY AND
 INFORMATION CONTENT IN A DYNAMICALLY ACTIVATE...
@@ -11831,9 +10616,6 @@ l-to-trial reproducibility
 which provide physiologically plausible results as to the source of jitter and
 reproducibility noise in neuronal outputs.
 
-
---- Page 180 ---
-
 Neimark and Markus Meister
 Program in Biophysics and MCB Department
 Harvard University, Cambridge, MA
@@ -11872,9 +10654,6 @@ Maria A.
 
 We have found that visual saccades have a pronounced effect on retinal
 processing.
-
-
---- Page 181 ---
 
 POSITIVE SENSORY FEEDBACK IN A RAT BRAINSTEM
 SENSORIMOTOR LOOP
@@ -11943,9 +10722,6 @@ model to study active tactile sensation in mammals.
  areas are fed back to
 vibrissa motoneurons in the facial nucleus via oligosynaptic connections.
 
-
---- Page 182 ---
-
 A LOCAL SYNAPTOTROPIC GROWTH MECHANISM CAN RESULT
 IN EFFICIENT GENERATION OF SYNAPTIC CONNECTIVITY
 Cristopher Niell and Stephen Smith
@@ -11994,9 +10770,6 @@ mechanisms which will result in proper connectivity.
 
  results in an efficient largescale
 search for regions of high density pre-synaptic partners.
-
-
---- Page 183 ---
 
 of Psychology and Center for the Study of Brain, Mind, and Behavior.
 
@@ -12077,9 +10850,6 @@ active, these representations become less accessible.
 rning rule that is sensitive to the phase of the oscillation,
 can train neocortical networks.
 
-
---- Page 184 ---
-
 FUNCTIONAL DISSECTION OF A LEARNING RULE AT THE
 HIPPOCAMPAL CA3-CA1 SYNAPSE.
 
@@ -12152,9 +10922,6 @@ a range of assumptions, including
 the possibility that at single synapses, plasticity is an all-or-none event
 (Petersen et al.
 
-
---- Page 185 ---
-
 A WORKING MODEL OF SPATIALLY DISTRIBUTED ACTIVITY
 INCREASES THE EFFECTIVE RESOLUTION OF FUNCTIONAL
 IMAGING
@@ -12205,16 +10972,12 @@ ic response limits the
 resolution of standard Gradient Echo (GE) BOLD fMRI to a few
 millimeters, at best.
 
-
 resolution of standard Gradient Echo (GE) BOLD fMRI to a few
 millimeters, at best.
 
 in neural activity on
 columnar or sub-columnar scales, but the hemodynamic response limits the
 resolution of standard Gradient Echo (GE) BOLD fMRI ...
-
-
---- Page 186 ---
 
 RETINAL RESPONSE TO THE ONSET OF DIFFERENTIAL MOTION
 Bence P.
@@ -12290,9 +11053,6 @@ Nature 423 (6938): 401-8 (2003).
 
 & Meister M.
 
-
---- Page 187 ---
-
 RECORDINGS IN THE RAT AUDITORY CORTEX DURING A TWO
 ALTERNATIVE FORCED CHOICE AUDITORY TASK
 Gonzalo H.
@@ -12343,9 +11103,6 @@ task is not a simple function of cortical location.
 
 ting that tone-responsiveness during this
 task is not a simple function of cortical location.
-
-
---- Page 188 ---
 
 Thorpe et al.,
 Nature 1996; Johnson and Olshausen, Journal of Vision 2003) The earliest motor
@@ -12467,9 +11224,6 @@ response however is not observed until 350 ms after stimulus prese...
 2 Department of Biomedical Engineering, Columbia University
 Background: Several researchers have used electroencephalogra...
 
-
---- Page 189 ---
-
 Ernst
 Brains enable animals and humans to rapidly recognize and classify sensory scenes
 using spikes as signals, that come from the receptors and f...
@@ -12537,9 +11291,6 @@ Klaus R.
 zero
 error) is on average achieved from less than two spikes per neuron.
 
-
---- Page 190 ---
-
 Important cues include intra-aural intensity and phase disparity, and
 monaural spectral filtering by the head and pinnae (via the head-related tran...
 
@@ -12575,9 +11326,6 @@ Barak A.
 
 Zador
 NUI Maynooth, Co.
-
-
---- Page 191 ---
 
 INFLUENCE OF RHYTHMIC GROUPING ON TIME PERCEPTION
 Amandine Penel
@@ -12650,9 +11398,6 @@ Indeed, one
 explanation for this perceptual bias is that it results from “musical” expectations
 about what is usually produced.
 
-
---- Page 192 ---
-
 Britton, Department of Mathematical Sciences, University of Bath,
 Bath, UK.
 
@@ -12696,9 +11441,6 @@ AG, Basel, Switzerland.
 
 MODELLING SIMPLE OSCILLATIONS IN PARKINSON’S DISEASE
 M.S.
-
-
---- Page 193 ---
 
 2 The Salk Institute, La Jolla CA
 Light responses of retinal ganglion cells (RGCs) exhibit several types of nonlinear
@@ -12768,9 +11510,6 @@ flickering bars).
 
 Excitatory components (i.e.
 
-
---- Page 194 ---
-
 VISUAL ACUITY IN THE PRESENCE OF
 FIXATIONAL EYE MOVEMENTS
 Xaq Pitkow 1 , Dan Fisher 2 , Haim Sompolinsky 3 , Markus Meister 4
@@ -12825,9 +11564,6 @@ University
 4 Department of Molecular and Cellular Biology, Harvard University
 Fixational eye movements pose a cha...
 
-
---- Page 195 ---
-
 -0357, U.S.A
 Rate and timing of spikes are used to transmit information in the
 brain.
@@ -12876,7 +11612,6 @@ Thus a simple and stereotypical cortical circuit
 transforms different temporal properties of spike series in different
 spatial pattern of synaptic ...
 
-
 San Diego,
 9500 Gilman Drive, La Jolla, California 92093-0357, U.S.A
 Rate and timing of spikes are used to transmit information in the
@@ -12903,9 +11638,6 @@ brain.
 alifornia 92093-0357, U.S.A
 Rate and timing of spikes are used to transmit information in the
 brain.
-
-
---- Page 196 ---
 
 nt animals, or within one animal at
 different times in its life To address these questions, we created a database
@@ -12972,7 +11704,6 @@ ddress these questions, we created a database
 of 20 million model networks by varying cellular properties and synapse
 strengths in a circuit modell...
 
-
 different times in its life To address these questions, we created a database
 of 20 million model networks by varying cellular properties and syna...
 
@@ -12983,9 +11714,6 @@ strengths in a...
 n model networks by varying cellular properties and synapse
 strengths in a circuit modelled after the pyloric pattern-generating network
 in the cru...
-
-
---- Page 197 ---
 
 PARALLEL VISUAL PATHWAYS AND REDUNDANCY IN THE
 RETINA
@@ -13036,7 +11764,6 @@ Harris; E.
 Schneidman; M.J.
 
 Mathilda Ziegler Foundation (MB)
-159
 
  coding
 that is intrinsic to the circuitry of the retina; (2) spatially uniform flicker,
@@ -13049,9 +11776,6 @@ maximum redundanc...
 reveals the
 maximum redundancy possible given the functional diversity and noise of
 ganglion cells.
-
-
---- Page 198 ---
 
 Lisman
 Volen Center for Complex Systems
@@ -13120,9 +11844,6 @@ range than previously thought.
 
 ar, 3) at moderate and large synapses, evoked responses are
 generated by quasi-linear summation of multiple quanta.
-
-
---- Page 199 ---
 
 Abbott
 Volen Center & Department of Biology, Brandeis University, Waltham, MA
@@ -13193,9 +11914,6 @@ Marder and L.F.
 Dynamic clamp experiments have revealed a similar sensitivity
 in real neurons (Sharp, Skinner & Marder, 1996).
 
-
---- Page 200 ---
-
 NATURALISTIC AUDITORY CONTRAST IMPROVES
 SPECTROTEMPORAL CODING IN THE CAT INFERIOR
 COLLICULUS.
@@ -13264,9 +11982,6 @@ al., 1999; Stanley et al., 1999; Vinj...
 ics, although
 the exact mechanisms enabling such efficient processing have not been
 established.
-
-
---- Page 201 ---
 
 MODELING THE NEURONAL BASIS OF THE PULFRICH EFFECT
 Jenny C.
@@ -13377,9 +12092,6 @@ Read 1 , Bruce G.
 l delay is quite different from
 that predicted by joint motion-disparity encoding.
 
-
---- Page 202 ---
-
 Solla 1,2
 1 Engineering Sciences and Applied Mathematics, 2 Physiology and Physics
 & Astronomy, Northwestern University, Evanston, Il 60208
@@ -13473,13 +12185,9 @@ the netwo...
 ties of neurons during the last half century, much less can be said of
 the networks through which these neurons interact.
 
-
---- Page 203 ---
-
 OLFACTORY INTERNEURONS IN THE BEHAVING ODOR-
 CONDITIONED MOUSE
 Dima Rinberg 1 , Michale Fee 2 , Fred Ollinger 1 and Alan Gelperin 1
-1
 Monell Chemic...
 
 The
@@ -13547,13 +12255,9 @@ the animal, and the way in which the code may be modified by odor
 learning.
 
 s Center
-2
 Brain and Cognitive Science, MIT
 Recording neural activity in a sensory system in a behaving animal
 has three important aspects: 1.
-
-
---- Page 204 ---
 
 Jules Stein Eye Institute & Brain Research Institute
 University of California, Los Angeles
@@ -13590,9 +12294,6 @@ Dario L.
 
 Ringach
 Department of Neurobiology & Psychology.
-
-
---- Page 205 ---
 
 TACTILE NATURAL SCENES IN THE RAT VIBRISSA SYSTEM
 Jason Ritt, Mark L.
@@ -13645,9 +12346,6 @@ Andermann and Christopher I.
 For a given vibrissa, many conditions
 could elicit oscillations at a common high frequency ( ¢¡¤£ Hz), implicating
 mechanical resonance.
-
-
---- Page 206 ---
 
 CANNABINOIDS AND ENDOCANNABINOIDS ON THE
 HIPPOCAMPAL NETWORK OF BEHAVING RATS
@@ -13706,9 +12404,6 @@ Cannabinoids have an impact at various levels of neuronal functions.
 sey,
 Newark, NJ 07102 USA
 Cannabinoids have an impact at various levels of neuronal functions.
-
-
---- Page 207 ---
 
 THE ROLE OF AREA LIP IN A DIRECTION DISCRIMINATION TASK WITH
 MULTIPLE REWARD CONTINGENCIES.
@@ -13797,9 +12492,6 @@ previously mentioned fields we call utility.
 
 Coherence levels were chosen to span psychophysical threshold.
 
-
---- Page 208 ---
-
 DETECTING LEARNING-INDUCED SYNAPTIC PLASTICITY IN THE
 BRAIN.
 
@@ -13864,9 +12556,6 @@ me We have
 tested the hypothesis that long-term changes in the efficacy of synaptic
 transmission are a mechanism of memory formation.
 
-
---- Page 209 ---
-
 Abbott, Volen Center for Complex Systems
 and Department of Biology, Brandeis University, Waltham, MA 02454
 The impact of an individual synapse on t...
@@ -13927,9 +12616,6 @@ dependence opposite to conventional STDP, provides a mechan...
 ventional STDP, provides a mechanism for
 producing such an equalization of synaptic efficacy.
 
-
---- Page 210 ---
-
 Sober
 Department of Physiology and the W.M.
 
@@ -13989,7 +12675,6 @@ ows a
 minimum variance strategy in which less variable sensory signals are
 weighted more than noisier signals.
 
-
 the reach, and a second to convert that direction into a motor
 command (Sober and Sabes, 2003).
 
@@ -13997,10 +12682,6 @@ gration follows a
 minimum variance strategy in which less variable sensory signals are
 weighted more than noisier signals.
 
-
---- Page 211 ---
-
-5
 Spectrotemporal response fields (STRFs) are general characterizations of
 the linear component of a neuron’s response to complex auditory stimuli.
 
@@ -14061,9 +12742,6 @@ the linear component of a neuron’s resp...
 
  fields (STRFs) are general characterizations of
 the linear component of a neuron’s response to complex auditory stimuli.
-
-
---- Page 212 ---
 
 29, 69120 Heidelberg, Germany
 2 The Wolfson Institute for Biomedical Research
@@ -14160,9 +12838,6 @@ and providing a mechanistic explanation for the increased discrimination perform
 reflect input stimuli
 and providing a mechanistic explanation for the increased discrimination performance.
 
-
---- Page 213 ---
-
 Doupe
 Sloan-Swartz Center for Theoretical Neuroscience, Departments of Psychiatry
 and Internal Medicine, University of California, San Francisco
@@ -14234,7 +12909,6 @@ Tecott, A.J.
 
 Supported by NIH F32MH67423-02 (KAS) & K08MH065983-01 (SJB).
 
-
 0007070, 2001) to examine mouse home cage exploration following
 treatment with the dopamine (DA) reuptake blocker GBR 12909, & individual
 differen...
@@ -14247,9 +12921,6 @@ tal spiny neurons, leading to an inappropriate disinhibition of thalamic
 
  neurons, leading to an inappropriate disinhibition of thalamic
 & cortical motor output systems.
-
-
---- Page 214 ---
 
 University of Minnesota, Minneapolis, MN 55455
 If predictions about the expected quality of perceptual information are available,
@@ -14305,9 +12976,6 @@ Schlicht and Paul R.
 
 information to produce
 action plans that help maintain a desired level of task performance.
-
-
---- Page 215 ---
 
 d
 Borders help define objects and thus give us important information about the
@@ -14365,7 +13033,6 @@ Uni Zurich/ETH Zuric...
 Neurophysiol., 71(1): 347-374
 (2) Sillito et al., 1995, Nature, 378: 492-496
 Supported by EU and HFSP
-177
 
 In cat area 17 (V1) neurons are especially
 responsive to luminance borders.
@@ -14383,9 +13050,6 @@ structure of our visual environment.
 Zurich, Switzerland
 Borders help define objects and thus give us important information about the
 structure of our visual environment.
-
-
---- Page 216 ---
 
 PITCH REFLECTS THE STATISTICAL RELATIONSHIP BETWEEN
 AUDITORY STIMULI AND NATURALLY OCURRING PERIODIC
@@ -14441,7 +13105,6 @@ ognized that the pitch a listener hears in
 response to a sound stimulus is not a simple function of stimulus
 frequency structure or of any other ph...
 
-
 vicinity of 600 Hz in determining pitch; accurate pitch predictions
 could not be derived, however, from a similar analysis of periodic
 non-speech ...
@@ -14452,9 +13115,6 @@ frequency structure or of ...
 
  have contributed
 periodic sound energy to a given artificial complex tone stimulus.
-
-
---- Page 217 ---
 
 STATISTICAL NORMALIZATION OF SENSORY REPRESENTATIONS
 Odelia Schwartz 1 and Terrence J Sejnowski 1 and Peter Dayan 2
@@ -14529,9 +13189,6 @@ are as uniform as possible at every stage.
 in the neural representations of the sensory world, is how
 sensory systems can build multi-layer, hierarchical, representations whose semantics
 are...
-
-
---- Page 218 ---
 
 The origin of orientation selectivity in primary visual cortex (V1) is still a
 hotly debated issue, which often serves as a model problem for under...
@@ -14610,9 +13267,6 @@ input from the LGN is broadly tuned, and the activity is subsequently sharpene..
 S) model, in which the pooled
 input from the LGN is broadly tuned, and the activity is subsequently sharpened
 through cortical interactions.
-
-
---- Page 219 ---
 
 nd information rates in spike trains may be valuable
 tools for deciphering the neural code.
@@ -14694,9 +13348,6 @@ tools for deciphering the neural code.
 nformation rates in spike trains may be valuable
 tools for deciphering the neural code.
 
-
---- Page 220 ---
-
 The Weizmann Institute of Science, Rehovot, Israel 76100
 Recurrent connections are abundant in cortical circuitry but their functional
 role has bee...
@@ -14766,9 +13417,6 @@ This can be manifested as hypersensitivity and hallucinations.
 
 h helps to amplify the inputs to the network and
 span more efficiently the neuronal dynamic range.
-
-
---- Page 221 ---
 
 A NEUROBIOLOGICAL SIMULATION OF DEDUCTIVE REASONING
 Ray Singh and Chris Eliasmith
@@ -14848,9 +13496,6 @@ HRR information to select and apply the ...
 roscience
 and those in systems neuroscience, despite a similar interest in brainbased
 explanations of behavioral phenomena.
-
-
---- Page 222 ---
 
 A DYNAMIC MODEL OF WORKING MEMORY IN THE PFC DURING
 A SOMATOSENSORY DISCRIMINATION TASK
@@ -14934,9 +13579,6 @@ Miller et al.
 ibes how the ith neuron in a population represents a parameter, x(t), as a
 spike train, ∑ n δ(t − t in).
 
-
---- Page 223 ---
-
 Lewicki 2
 Departments of Psychology 1 & Computer Science 2
 Center for the Neural Basis of Cognition
@@ -14993,9 +13635,6 @@ of auditory tasks that require exquisite sensitivity in both time and frequency.
 scade
 of non-linearities, the computational principles that underlie the encoding
 as a whole remain poorly understood.
-
-
---- Page 224 ---
 
 PREPARATORY DELAY ACTIVITY IN THE PARIETAL CORTEX
 PREDICTS REACTION TIMES UNDER SOME CIRCUMSTANCES
@@ -15062,9 +13701,6 @@ Washington Univ, St.
 
 We tested preparatory activity in three delayed movement tasks.
 
-
---- Page 225 ---
-
 Chklovskii 1
 1 Cold Spring Harbor Laboratory, 2 Brandeis University
 In the quest to understand the basic rules of synaptic connectivity, we
@@ -15119,9 +13755,6 @@ Nelson 2 , D.B.
 
 tistics of connections among layer 5 pyramidal neurons from the
 rat visual cortex.
-
-
---- Page 226 ---
 
 A MODEL OF A PORTION OF THE SOUND LOCALIZATION CIRCUIT
 SUGGESTS THAT COUNTERINTUITIVE MECHANISMS IMPROVE ACTION
@@ -15222,9 +13855,6 @@ USA 2.
 action potentials (APs) that are phaselocked
 to the frequency of the tonal stimulus.
 
-
---- Page 227 ---
-
 A Coruña 15006 Spain;
 4 Ruhr-Universitat Bochum, Bochum, Germany
 Synaptic connectivity among cortical neurons may vary with time due to the
@@ -15298,9 +13928,6 @@ Hirsch 2 , Luis M.
 laminar positions and relative separation in the
 direction parallel to the cortical surface.
 
-
---- Page 228 ---
-
 FROM NEURON TO NETWORK: MAPPING THE STRUCTURE AND
 DYNAMICS OF CULTURED NEURAL TISSUE
 Greg J.
@@ -15345,9 +13972,6 @@ spike patterns observed in neural systems.
 
 imal lies in the
 ability of multi-neuron networks to both code and process information.
-
-
---- Page 229 ---
 
 eive visual motion veridically: Psychophysical experiments
 have shown that the perceived motion of visual stimuli clearly depends
@@ -15400,7 +14024,6 @@ and Simoncelli, E.
 
 and Adelson, E.: Motion illusions as optimal percept; Nature
 Neuroscience 5(6):598-604, 2002
-191
 
   (1)
 the prior reflects the model’s assumption that humans apply a priori information
@@ -15446,9 +14069,6 @@ than high ...
 mans do not perceive visual motion veridically: Psychophysical experiments
 have shown that the perceived motion of visual stimuli clearly depends
 o...
-
-
---- Page 232 ---
 
 Impaired and Enhanced Spatial Representations of the Post Synaptic Desnity-95
 Knockout Mouse
@@ -15507,9 +14127,6 @@ Sun†*, Albert K.
 Lee†, Jeenah Jung†, Seth G.N.
 
 Wilson†.
-
-
---- Page 233 ---
 
 Brandeis University, Waltham MA 02454-9110
 Neural network learning of specific tasks is typically achieved through the use
@@ -15590,12 +14207,8 @@ Swinehart & L.F.
 n the second principal eigenvector, and so on until an error criterion
 has been met.
 
-
 then the second principal eigenvector, and so on until an error criterion
 has been met.
-
-
---- Page 235 ---
 
 By adapting this paradigm in rodents, we can readily utilize a rich
 collection of molecular and pharmacological tools available to explore the
@@ -15650,9 +14263,6 @@ As a first step to
 study neural correlates of auditory perception in rats, we trained
 Long-Evans rats to discriminate pure tones imbedded in a whit...
 
-
---- Page 236 ---
-
 Schreiner
 Coleman Laboratory and Keck Center for Integrative Neuroscience
 University of California San Francisco
@@ -15670,9 +14280,6 @@ spectrotemporal receptive fields to produce direction selectivity.
 
 and inseparable
 spectrotemporal receptive fields which can underlie direction selectivity.
-
-
---- Page 238 ---
 
 Tiesinga
 Department of Physics & Astronomy, University of North Carolina,
@@ -15725,9 +14332,6 @@ power of gamma-frequency oscillations in a given cortical area can str...
 CHAOS-INDUCED MODULATION OF RELIABILITY BOOSTS OUT-
 PUT FIRING RATE IN DOWNSTREAM CORTICAL AREAS
 Paul H.E.
-
-
---- Page 240 ---
 
 γ-Aminobutyric acid (GABA)-mediated inhibition
 plays an important role in modulating hippocampal oscillatory activities at
@@ -15797,9 +14401,6 @@ g-term potentiation (LTP)
 and long-term depression (LTD), are essential in information processing
 and memory storage.
 
-
---- Page 241 ---
-
 INVESTIGATING THE PRESENCE AND INFORMATIONAL RELE-
 VANCE OF PATTERNS IN NEURAL SPIKE TRAINS.
 
@@ -15859,9 +14460,6 @@ unlikely spike patterns, and to quantify their informational relevance.
  as repeated, statistically
 unlikely spike patterns, and to quantify their informational relevance.
 
-
---- Page 242 ---
-
 University of California, Berkeley, CA 94720-3200
 Previous studies have shown that the receptive fields of complex cells in
 the primary visual cort...
@@ -15898,9 +14496,6 @@ of eigenvectors (typically two) of the spike-triggered stimulus ensemble
  well represented by a small number
 of eigenvectors (typically two) of the spike-triggered stimulus ensemble
 (Touryan et al., 2002).
-
-
---- Page 243 ---
 
 Imaging, Charlestown, MA, USA
 Although disparity-tuned cells have been reported in almost all areas of
@@ -15951,7 +14546,6 @@ disparity is processed in areas V3, V3A and CIPS.
 
 Support Contributed By:
 NIH, R01 MH67529 A01, R01 EB00790 A01, EY13135, and DFG, SFB 517
-205
 
 ENCODING 3D STRUCTURE IN AREA CIPS
 Doris Y.Tsao 1,2 , Winrich Freiwald 1,2 , Margaret S.Livingstone 1 , Roger
@@ -15965,9 +14559,6 @@ Neurobiology, Harvard Med.
 
  3) triplets of rotating, disparitydefined
 spots (which generated an illusion of a rotating plane).
-
-
---- Page 244 ---
 
 Mainen
 Cold Spring Harbor Laboratory
@@ -16050,9 +14641,6 @@ How are quality and intensity information extracted from the
 ensembles activity in the olfactory bulb in order to guide olfactory
 decisions Her...
 
-
---- Page 245 ---
-
 SYNAPTIC INTEGRATION IN ACCESSORY OLFACTORY BULB MITRAL
 CELLS
 Nathan Urban
@@ -16124,9 +14712,6 @@ rather than by calcium influx through calcium permeable synaptic channels.
 ritic morphology and the degree to which individual tufts can fire
 calcium spikes independently of the soma and each other.
 
-
---- Page 246 ---
-
 How can the visual system detect
 whether and when a sparse signal occurs in an array of noisy detectors We
 examined this question by comparing the ...
@@ -16177,10 +14762,6 @@ and midget cells) were obtained from isolated retinas.
 
 HHMI Predoctoral Fellowship (VJU), McKnight Foundation (EJC & FR),
 Sloan Foundation (EJC), NIH grants EY13150 (EJC) and EY11850 (FR)
-208
-
-
---- Page 247 ---
 
 ocortex, receptive field (RF) properties
 are thought to be organized along the cortical surface in smooth functional
@@ -16285,9 +14866,6 @@ ged in
 a semi-regular, smoothly varying map so that as one moves along the cortical
 surface, the orientation preference of neurons tends to change ...
 
-
---- Page 248 ---
-
 Abbott
 Volen Center for Complex Systems and Department of Biology
 Brandeis University, Waltham, MA 02454-9110
@@ -16350,9 +14928,6 @@ computationally in feedforward networks.
 
 nd allows the transmission of rate-encoded stimuli to
 directly neighboring neurons.
-
-
---- Page 249 ---
 
 THALAMOCORTICAL MECHANISMS OF AUDITORY ADAPTATION
 Michael Wehr and Anthony Zador
@@ -16439,9 +15014,6 @@ not well described by standard (exponential) models of synaptic depression.
 ression at the thalamocortical synapse to rapid
 adaptation in the auditory cortex.
 
-
---- Page 250 ---
-
 Biology II, RWTH, 52074 Aachen, Germany
 We, and other animals, generally perceive motion independent of the
 cues that define the moving object.
@@ -16475,9 +15047,6 @@ static stationary stimuli.
 
 including moving stimuli,
 but not to static stationary stimuli in a tectal neuron.
-
-
---- Page 251 ---
 
 Louis
 Previous experiments have shown that microstimulation above a threshold
@@ -16550,9 +15119,6 @@ of the spatial information.
 
 ulation of neurons that were involved in a distributed code
 of the spatial information.
-
-
---- Page 253 ---
 
 SPATIAL ATTENTION SHIFTS RECEPTIVE FIELDS IN MACAQUE
 AREA MT TOWARD THE ATTENTIONAL FOCUS
@@ -16642,9 +15208,6 @@ llnerweg 4, 37077 Goettingen, Germany
 Attention modulates the magnitude of sensory responses of single neurons
 in visual cortex.
 
-
---- Page 254 ---
-
 Chapin
 State University of New York Downstate Medical Center,
 Department of Physiology and Pharmacology, 450 Clarkson Ave,
@@ -16695,9 +15258,6 @@ somatosensory cortex (S1) of anesthetized and awake rats.
  discrete natural touch of the
 forepaw and electrical stimulation in somatosensory thalamus
 (ventroposterior lateral nucleus, VPL) were recorded in...
-
-
---- Page 255 ---
 
 Hessler
 RIKEN Brain Science Institute, Saitama, Japan
@@ -16773,9 +15333,6 @@ Such “type-2” neurons ceased firing during directed singing, but
 fired tonically during undirected singing.
 
 unpublished).
-
-
---- Page 257 ---
 
 ¤
 IMPROVING NEURAL PROSTHETIC SYSTEM PERFORMANCE FOR
@@ -16863,9 +15420,6 @@ e of neural prosthetic systems can be improved by increasing
 the number of neurons used, developing better decode algorithms, or increasing
 the amo...
 
-
---- Page 258 ---
-
 DISCOVERING THE RECEPTIVE FIELD STRUCTURE OF COMPLEX
 CELLS WITH A MAX MODEL OF SYNAPTIC SUMMATION
 Hsin-Hao Yu ∗ , Zeph Landau † and Virginia de Sa ...
@@ -16942,9 +15496,6 @@ the receptive field structure of early visual neurons.
 
 y used automated method for mapping
 the receptive field structure of early visual neurons.
-
-
---- Page 260 ---
 
 olla, CA 92093-0402
 Synchronous neural activity plays an important role in the functioning of the
@@ -17038,9 +15589,6 @@ brain.
 chronous neural activity plays an important role in the functioning of the
 brain.
 
-
---- Page 261 ---
-
 I will
 first describe how signal-dependent noise on the
 motor output places constraints on performance.
@@ -17068,9 +15616,6 @@ UNCERTAINTY IN SENSORIMOTOR CONTROL
 Daniel Wolpert
 Sensory and motor uncertainties form fundamental
 constraints on human sensorimotor control.
-
-
---- Page 262 ---
 
 of Neurobiology and Anatomy, Wake Forest University School of
 Medicine, Winston Salem, NC 27157, USA
@@ -17133,9 +15678,6 @@ Dept.
 
 and behaviors, and may partly explain the complex and
 rich behavioral repertoire of higher organisms.
-
-
---- Page 263 ---
 
 Andersen
 Division of Biology
@@ -17211,9 +15753,6 @@ as they performed the task.
 
 l activity and we compared performance of
 spiking and LFP activity in each cortical area.
-
-
---- Page 264 ---
 
 THE CONTRIBUTION OF INVERSE PLASTICITY
 MECHANISMS TO CEREBELLUM-DEPENDENT LEARNING
@@ -17298,9 +15837,6 @@ suggest that multiple plasticity mechanisms are involved.
  (Albus
 1971, Marr 1969), but our studies of the vestibulo-ocular reflex (VOR)
 suggest that multiple plasticity mechanisms are involved.
-
-
---- Page 265 ---
 
 EFFICIENT REPRESENTATION OF PREDICTIVE INFORMATION
 William Bialek (Princeton University)
@@ -17406,9 +15942,6 @@ information that a neuron carries about the future of its sensory inputs.
 the goal should be not the efficient representation of all information but rather
 the efficient representation of predictive inform...
 
-
---- Page 266 ---
-
 Miller 1,2
 Department of Physiology 1 and Sloan-Swartz Center for Theoretical Neurobiology 2 ,
 University of California, San Francisco
@@ -17513,9 +16046,6 @@ noise stimulus.
 varying images and compared them to receptive fields obtained from a white
 noise stimulus.
 
-
---- Page 267 ---
-
 Herz
 Institute for Theoretical Biology, Humboldt University Berlin, Germany
 Signal-processing chains underly the proper function of all sensory sys...
@@ -17587,9 +16117,6 @@ Preceding integration steps may thus be
 analyzed
 without any need ¡£¢ to model .
 
-
---- Page 268 ---
-
 Berry II
 Department of Molecular Biology, Department of Physics and
 the Lewis-Sigler Institute for Integrative Genomics
@@ -17653,7 +16180,6 @@ population encoding, which overcomes known difficulties with the interpretation
 of cross-corr...
 
 J 08544 USA
-{elads,puchalla,wbialek,berry}@princeton.edu
 Understanding the neural code of an ensemble of neurons relies on the characterization
 of ...
 
@@ -17661,7 +16187,6 @@ fic
 code words convey, thus giving a more complete characterization of the neural
 code.
 
-ialek,berry}@princeton.edu
 Understanding the neural code of an ensemble of neurons relies on the characterization
 of the activity patterns of group...
 
@@ -17679,9 +16204,6 @@ of cr...
 he characterization
 of the activity patterns of groups of neurons, and the information
 that these activity patterns encode.
-
-
---- Page 269 ---
 
 YET ANOTHER ANALYSIS OF THE ROLE OF CORRELATIONS IN THE
 NEURAL CODE
@@ -17785,9 +16307,6 @@ Nirenberg, S.M.
 Neuroreport
 14:1045-1050.
 
-
---- Page 270 ---
-
 NEW PLACES AND NEW REPRESENTATIONS: PLACE FIELD FORMATION
 AND STABILIZATION IN THE HIPPOCAMPUS
 Loren M.
@@ -17851,9 +16370,6 @@ Frank 1,2,3 , Garrett B.
 
 a new place, rather than the number of visits, was related to the observed
 plasticity.
-
-
---- Page 271 ---
 
 While much is known about the cellular and synaptic components of
 cortical circuits in vitro, considerably less is known about how these circuits
@@ -17935,9 +16451,6 @@ formation of a binary perceptual decis...
 representation of information within cortical microcircuits during the
 formation of a binary perceptual decision.
 
-
---- Page 272 ---
-
 and 2 H.H.M.I., M.I.T., Cambridge, MA 02139
 The adage that “practice makes perfect” refers to the gradual learning of complex
 skills through an ite...
@@ -17980,1619 +16493,58 @@ be compatible with that of real zebra finches.
  the correlation of a postsynaptic noise input with a global reinforcement
 signal.
 
-
---- Page 273 ---
-
 Kevin Archie
 University of Southern California
-karchie@lnc.usc.edu
 Mr.
 
 Matthew Banks
 University of Wisconsin
-mibanks@wisc.edu
 Mr.
 
 Jorn Anemuller
 University of California San Diego
-jorn@salk.edu
 Dr.
 
 Bruno Averbeck
 University of Rochester
-baverbeck@cvs.rochester.edu
 Dr.
 
 Sandra Aamodt
 Nature Neuroscience
-s.aamodt@natureny.com
 Dr.
 
 Larry Abbott
 Brandeis University
-abbott@brandeis.edu
 Mr.
 
 Mark Andermann
 Program in Biophysics, Harvard University
-anderman@fas.harvard.edu
 Dr.
 
 Michael Anderson
 Johns Hopkins
-anderson@bme.jhu.edu
 Dr.
 
 Emre Aksay
 Princeton University
-eaksay@princeton.edu
 Mr.
 
 Gurinder Atwal
 Princeton University
-gatwal@princeton.edu
 Dr.
 
 Edward Bartlett
 Johns Hopkins University
-bartlett@bme.jhu.edu
 Dr.
 
 Anthony Bell
 Redwood Neuroscience Institute
-tbell@rni.org
 
 Corey Acker
 Boston University
-cacker@bu.edu
 Mr.
 
-Participant List
-Dr.
-
-Gloster Aaron
-Columbia University
-ga264@columbia.edu
-Dr.
-
-Dmitriy Aronov
-Columbia University
-da2006@columbia.edu
-Dr.
-
-Stephen Baccus
-Harvard University
-baccus@fas.harvard.edu
-Mr.
-
-Steven Badelt
-UCLA
-sbadelt@ucla.edu
-Mr.
-
-Jonathan Baker
-Montana State University, Bozeman - CCB
-jbaker@nervana.montana.edu
-Dr.
-
-Boris Barbour
-Ecole Normale Superieure
-barbour@ens.fr
-Dr.
-
-Sue Becker
-McMaster University
-becker@mcmaster.ca
-Dr.
-
-
---- Page 274 ---
-
-Jan Benda
-University of Ottawa
-j.benda@biologie.hu-berlin.de
-Mr.
-
-Tom Bennett
-University College London
-t.bennett@ucl.ac.uk
-Prof.
-
-Elie Bienenstock
-Brown University
-elie@dam.brown.edu
-Prof.
-
-Kwabena Boahen
-University of Pennsylvania
-boahen@seas.upenn.edu
-Dr.
-
-Sander Bohte
-University of Colorado, Boulder
-bohtes@cs.colorado.edu
-Mr.
-
-Stephen Bonasera
-University of California, San Francisco
-bonaser@itsa.ucsf.edu
-Dr.
-
-Tobias Bonhoeffer
-Max-Planck-Institute of Neurobiology
-tobias.bonhoeffer@neuro.mpg.de
-Mr.
-
-David Brainard
-University of Pennsylvania
-brainard@psych.upenn.edu
-Dr.
-
-Naama Brenner
-Technion - Israel Institute of Technology
-nbrenner@tx.technion.ac.il
-Mr.
-
-Kevin Briggman
-University of California - San Diego
-kbriggma@ucsd.edu
-Dr.
-
-Leanne Boucher
-Vanderbilt University
-leanne.boucher@vanderbilt.edu
-Mr.
-
-Marina Belova
-Columbia University
-mab2058@columbia.edu
-Mr.
-
-Michael Berry II
-Princeton University
-berry@princeton.edu
-Dr.
-
-Matthias Bethge
-Redwood Neuroscience Institute
-mbethge@rni.org
-Dr.
-
-William Bialek
-NEC Research Institute
-wbialek@princeton.edu
-Dr.
-
-Vincent Bonin
-Smith-Kettlewell Eye Research Institute
-vincent@ski.org
-Dr.
-
-Carlos Brody
-Cold Spring Harbor Laboratory
-brody@cshl.edu
-Mr.
-
-Alireza Boloori
-Harvard University
-boloori@deas.harvard.edu
-Dr.
-
-Edward Boyden
-Stanford University
-boyden@stanford.edu
-Dr.
-
-Steven Bressler
-Florida Atlantic University
-bressler@fau.edu
-Mr.
-
-Ken Britten
-UC Davis
-khbritten@ucdavis.edu
-Dr.
-
-Bede Broome
-Caltech
-bede@caltech.edu
-
-
---- Page 275 ---
-
-Matteo Carandini
-The Smith-Kettlewell Eye Reserach Institute
-matteo@ski.org
-Mr.
-
-Stijn Cassenaer
-California Institute of Technology
-stijn@caltech.edu
-Mr.
-
-Gabriela Czanner
-University of Pittsburgh
-gamst24@pitt.edu
-Dr.
-
-Kofi DARKO
-obengkorankye@yahoo.com
-Dr.
-
-Stephen David
-University of California, Berkeley
-stephen@socrates.berkeley.edu
-Dr.
-
-Eric Brown
-Princeton University
-ebrown@math.princeton.edu
-Dr.
-
-Marina Brozovich
-Catech
-brozovic@vis.caltech.edu
-Dr.
-
-Beth Chen
-Cold Spring Harbor Laboratory
-chenb@cshl.edu
-Dr.
-
-Denis Chigirev
-Princeton University
-chigirev@princeton.edu
-Dr.
-
-Dmitri Chklovskii
-Cold Spring Harbor Laboratory
-mitya@cshl.edu
-Dr.
-
-Jinhoon Choi
-Sogang University
-choi@sogang.ac.kr
-Dr.
-
-Paul Chadderton
-University College London
-p.chadderton@ucl.ac.uk
-Ms.
-
-Akira Date
-Communications Research Laboratory
-date@crl.go.jp
-Mr.
-
-Nicolas Brunel
-CNRS
-nicolas.brunel@univ-paris5.fr
-Mr.
-
-Douglas Buchanan
-Columbia University
-drb2004@columbia.edu
-Dr.
-
-Daniel Butts
-Harvard Medical School
-daniel_butts@hms.harvard.edu
-Dr.
-
-Sen Cheng
-UC San Francisco
-chengs@phy.ucsf.edu
-Mr.
-
-Hirsh Cohen
-Alfred Pl Sloan Foundation
-cohen@sloan.org
-Dr.
-
-Erik Cook
-Harvard University
-epcook@fas.harvard.edu
-Mr.
-
-Greg Corrado
-Stanford University
-gcorrado@stanford.edu
-Ms.
-
-Rava da Silveira
-Harvard University
-rava@physics.harvard.edu
-Mr.
-
-Nathaniel Daw
-University College London
-daw
-
-
---- Page 276 ---
-
-Kamran Diba
-California Institute of Technology
-diba@klab.caltech.edu
-Dr.
-
-of California
-jd@shadlen.org
-Dr.
-
-Rodney Douglas
-Institute of Neuroinformatics
-simone@ini.phys.ethz.ch
-Mr.
-
-Patrick Drew
-Brandeis University
-drew@brandeis.edu
-Prof.
-
-Chris Eliasmith
-University of Waterloo
-eliasmith@uwaterloo.ca
-Ms.
-
-Monty Escabi
-University of Connecticut
-escabi@engr.uconn.edu
-Dr.
-
-Adrienne Fairhall
-University of Washington
-fairhall@u.washington.edu
-Dr.
-
-of Washington
-farries@u.washington.edu
-Ms.
-
-Claudia Feierstein
-Watson School of Biological Sciences,
-CSHL
-feierste@cshl.edu
-Mr.
-
-Gidon Felsen
-University of California, Berkeley
-gidonf@uclink.berkeley.edu
-Ms.
-
-Valeria Del Prete
-King's College London
-vale@mth.kcl.ac.uk
-Dr.
-
-Mike DeWeese
-Cold Spring Harbor Laboratory
-deweese@CSHL.edu
-Dr.
-
-Melissa Dominguez
-McMaster University
-domingm@mcmaster.ca
-Dr.
-
-Martin Egelhaaf
-Bielefeld University
-martin.egelhaaf@uni-bielefeld.de
-Dr.
-
-Veronica Egger
-Cold Spring Harbor Laboratory
-mail@veronicaegger.de
-Dr.
-
-Yasmine El-Shamayleh
-New York University
-yasmine@cns.nyu.edu
-Dr.
-
-Peter Dayan
-Gatsby Computational Neuroscience Unit
-dayan@gatsby.ucl.ac.uk
-Ms.
-
-Saskia de Vries
-Harvard University
-sdevries@fas.harvard.edu
-Dr.
-
-Sophie Deneve
-University College London
-sdeneve@gatsby.ucl.ac.uk
-Dr.
-
-Michael Eisele
-Keck Center, UC San Francisco
-eisele@phy.ucsf.edu
-Dr.
-
-Michael Farries
-Univ.
-
-Ila Fiete
-Harvard University/MIT
-prasad@physics.harvard.edu
-Dr.
-
-Alon Fishbach
-Northwestern University
-fishbach@northwestern.edu
-
-
---- Page 277 ---
-
-Leonardo Franco
-University of OXford
-Leonardo.Franco@psy.ox.ac.uk
-Dr.
-
-Loren Frank
-University of California, San Francisco
-loren@phy.ucsf.edu
-Dr.
-
-Juan Gao
-Princeton University
-JGAO@PRINCETON.EDU
-Prof.
-
-Caroline Geisler
-Brandeis University
-geisler@brandeis.edu
-Prof.
-
-Gail Gilboa
-Technion - Israel Institute of Technology
-gail@tx.technion.ac.il
-Mr.
-
-Joshua Gold
-University of Pennsylvania
-jigold@mail.med.upenn.edu
-Dr.
-
-Jack Grinband
-Columbia University
-jg2269@columbia.edu
-Mr.
-
-Winrich Freiwald
-Harvard Medical School
-freiwald@brain.uni-bremen.de
-Mr.
-
-Rainer Friedrich
-Max Planck Institute for Biochemistry
-rainer.friedrich@mpimf-heidelberg.mp
-Ms.
-
-Dileep George
-Redwood Neuroscience Institute, Stanford
-Univ
-dgeorge@rni.org
-Ms.
-
-Arnulf Graf
-Max Planck Institute for Biological
-Cybernetics
-arnulf.graf@tuebingen.mpg.de
-Dr.
-
-Ming Gu
-Caltech
-gu@its.caltech.edu
-Mr.
-
-Kalanit Grill-Spector
-Stanford University
-kalanit@psych.stanford.edu
-Dr.
-
-Gene Fridman
-UCLA
-gfridman@ucla.edu
-Dr.
-
-Daniel Gardner
-Cornell University
-dan@med.cornell.edu
-Ms.
-
-Stuart Geman
-Brown University
-geman@dam.brown.edu
-Mr.
-
-Amir Globerson
-Hebrew University, Jerusalem
-gamir@cs.huji.ac.il
-Dr.
-
-Mark Goldman
-Wellesley College
-mgoldma1@wellesley.edu
-Mr.
-
-Bradley Greger
-Caltech
-greger@vis.caltech.edu
-Mr.
-
-Jan Grewe
-Bielefeld University
-jan.grewe@uni-bielefeld.de
-Dr.
-
-Aaron Gruber
-Northwestern University
-a-gruber1@northwestern.edu
-Mr.
-
-Rudy Guyonneau
-CerCo
-rudy.guyonneau@cerco.ups-tlse.fr
-
-
---- Page 278 ---
-
-Judith Hirsch
-University of Southern California, Los
-Angeles
-jhirsch@usc.edu
-Dr.
-
-Greg Horwitz
-The Salk Institute for Biological Studies
-horwitz@salk.edu
-Dr.
-
-Bilal Haider
-Yale University School of Medicine
-bilal.haider@yale.edu
-Dr.
-
-Farid Hamzei-Sichani
-State University of New York Health
-Sciences Centr
-fh81@alumni-mail.gs.columbia.edu
-Dr.
-
-Tomas Hromadka
-Watson School of Biological Sciences,
-CSHL
-hromadka@cshl.edu
-Ms.
-
-of Penn
-yueh@mail.med.upenn.edu
-Mr.
-
-Kai Hynna
-University of Pennsylvania
-kmhynna@seas.upenn.edu
-Mr.
-
-Kenneth Harris
-Rutgers University
-kdharris@andromeda.rutgers.edu
-Ms.
-
-Andrea Hasenstaub
-Yale University Medical School
-snark@ugcs.caltech.edu
-Dr.
-
-Andreas Herz
-Humboldt University Berlin
-a.herz@biologie.hu-berlin.de
-Dr.
-
-Vincent Hakim
-cnrs
-hakim@lps.ens.fr
-Mr.
-
-Jeff Hawkins
-Redwood Neuroscience Institute
-jhawkins@rni.org
-Dr.
-
-Robert Hecht-Nielsen
-Institute for Neural Computation, UCSD
-r@fairisaac.com
-Dr.
-
-Neal Hessler
-RIKEN Brain Science Institute
-hessler@brain.riken.jp
-Dr.
-
-John Hopfield
-Princeton University
-jhopfield@princeton.edu
-Dr.
-
-Toshihiko Hosoya
-RIKEN Brain Seience Institute
-hosoya@brain.riken.jp
-Dr.
-
-Patrik Hoyer
-Helsinki University
-patrik.hoyer@helsinki.fi
-Mr.
-
-Anne Hsu
-UC Berkeley
-showen@uclink4.berkeley.edu
-Dr.
-
-Elias Issa
-Graduate Student/Johns Hopkins University
-eissa@jhu.edu
-Mr.
-
-Shimshon Jacobi
-Weizmann Institute
-shimshon.jacobi@weizmann.ac.il
-Dr.
-
-Adam Jacobs
-UCLA
-ajk@ucla.edu
-
-
---- Page 279 ---
-
-Jorge Jose
-Northeastern University
-jjv@neu.edu
-Mr.
-
-Peyman Khorsand
-Northeastern University
-pkhorsan@lynx.neu.edu
-Mr.
-
-Bart Krekelberg
-The Salk Institute
-bart@salk.edu
-
-Santiago Jaramillo
-National University of Ireland, Maynooth
-sjara@ieee.org
-Mr.
-
-Vivek Jayaraman
-California Institute of Technology
-vivek@caltech.edu
-Dr.
-
-Dezhe Jin
-Massachusetts Institute of Technology
-djin@mit.edu
-Dr.
-
-Daniel Johnston
-Baylor College of Medicine
-dan@mossy.bcm.tmc.edu
-Prof.
-
-Francois Klam
-University of Rochester
-fklam@bcs.rochester.edu
-Mr.
-
-Philipp Knuesel
-Institute of Neuroinformatics
-pknuesel@ini.phys.ethz.ch
-Ms.
-
-Hiroshi Kohsaka
-University of Tokyo
-kosaka@bio.phys.s.u-tokyo.ac.jp
-Dr.
-
-Richard Kempter
-Humboldt University Berlin
-r.kempter@biologie.hu-berlin.de
-Dr.
-
-Adam Kepecs
-Cold Spring Harbor Laboratory
-kepecs@cshl.edu
-Mr.
-
-Kilian Koepsell
-Redwood Neuroscience Institute
-kkoepsell@rni.org
-Dr.
-
-Jagmeet Kanwal
-Georgetown University
-Kanwalj@georgetown.edu
-Ms.
-
-Tara Keck
-Boston University
-tk@bu.edu
-Dr.
-
-Igor Kagan
-Caltech
-igor@vis.caltech.edu
-Dr.
-
-Eyal Kimchi
-Yale University
-e_kimchi@yahoo.com
-Dr.
-
-Jennifer Ko
-McMaster University
-jenko@ieee.org
-Dr.
-
-Adam Kohn
-New York University
-adamk@cns.nyu.edu
-Mr.
-
-Michael Kositsky
-Northwestern University
-kositsky@northwestern.edu
-Dr.
-
-Alexei Koulakov
-CSHL
-akula@cshl.edu
-Dr.
-
-Alexay Kozhevnikov
-MIT
-alexay@mit.edu
-Dr.
-
-
---- Page 280 ---
-
-Jutta Kretzberg
-The Salk Institute
-jutta@salk.edu
-Dr.
-
-William Kristan
-University of California, San Diego
-wkristan@ucsd.edu
-Mr.
-
-Eduard Kuriscak
-assistant professor
-ekuri@lf1.cuni.cz
-Mr.
-
-Gilles Laurent
-California Institute of Technology
-Mr.
-
-Daeyeol Lee
-University of Rochester
-dlee@cvs.rochester.edu
-Mr.
-
-Jing Liu
-HHMI and Stanford University
-jingliu@stanford.edu
-
-Mauktik Kulkarni
-Johns Hopkins University
-mkulkar1@jhmi.edu
-Dr.
-
-Stephen Larson
-MIT Computer Science Artificial
-Intelligence Lab
-stelar@alum.mit.edu
-Dr.
-
-Thomas Lauritzen
-Redwood Neuroscience Institute
-tzl@phy.ucsf.edu
-Dr.
-
-Konstantin Likharev
-SUNY, Stony Brook
-klikharev@notes.cc.sunysb.edu
-Dr.
-
-Susana Lima
-Memorial Sloan Kettering Cancer Center
-limas@mskcc.org
-Mr.
-
-Shih-Chieh Lin
-Duke University
-sclin@neuro.duke.edu
-Dr.
-
-Christiane Linster
-Cornell University
-CL243@cornell.edu
-Dr.
-
-Peter Latham
-UCLA
-pel@ucla.edu
-Mr.
-
-Brian Lau
-New York University
-blau@cns.nyu.edu
-Dr.
-
-Mark Laubach
-Yale University
-mark.laubach@yale.edu
-Mr.
-
-Jean Laurens
-CNRS
-jean.laurens@college-de-france.fr
-Dr.
-
-Aurel Lazar
-Columbia University
-aurel@ee.columbia.edu
-Dr.
-
-Nicholas Lesica
-Harvard University
-lesica@fas.harvard.edu
-Dr.
-
-Alex Lewis
-University College London
-alex.lewis@ucl.ac.uk
-Ms.
-
-Lei Li
-SUNY Downstate Medical Center
-lei.li@downstate.edu
-Dr.
-
-Robert Liu
-UCSF
-liu@phy.ucsf.edu
-Dr.
-
-
---- Page 281 ---
-
-Michael Long
-Massachusetts Institute of Technology
-miclong@mit.edu
-Dr.
-
-Julien Mayor
-Swiss Federal Institute of Technology
-julien.mayor@epfl.ch
-Dr.
-
-Samat Moldakarimov
-University of Pittsburgh
-sam47@pitt.edu
-Dr.
-
-Shreesh Mysore
-California Institute of Technology
-shreesh@cds.caltech.edu
-Mr.
-
-Reza Nassiri
-University of Connecticut
-RNassiri@engr.uconn.edu
-Ms.
-
-Andrei Medvedev
-Georgetown University
-am236@georgetown.edu
-Dr.
-
-Paul Miller
-Brandeis University
-pmiller@brandeis.edu
-Dr.
-
-Nandakumar Narayanan
-Yale University MD / PhD program
-kumar.narayanan@yale.eud
-Mr.
-
-Yonatan Loewenstein
-MIT
-yonatanl@mit.edu
-Dr.
-
-Valerio Mante
-Smith-Kettlewell Eye Research Institute
-valerio@ski.org
-Mr.
-
-Ehren Newman
-Princeton University
-enewman@princeton.edu
-Dr.
-
-Cristopher Niell
-Stanford University
-cris@stanford.edu
-
-Wei Ji Ma
-Caltech
-ma@klab.caltech.edu
-Dr.
-
-Jason MacLean
-Columbia University
-jm2107@columbia.edu
-Dr.
-
-Jaime Mancilla
-Brown University
-Jaime_Mancilla@brown.edu
-Mr.
-
-Sashi Marella
-Purdue University
-smarella@purdue.edu
-Mr.
-
-Markus Meister
-Harvard University
-meister@biosun.harvard.edu
-Dr.
-
-James Muller
-Stanford University
-jim@monkeybiz.stanford.edu
-Mr.
-
-Maria Neimark
-Harvard University
-neimark@fas.harvard.edu
-Dr.
-
-Ilya Nemenman
-KITP, UCSB
-nemenman@kitp.ucsb.edu
-Mr.
-
-William Newsome
-Stanford University
-bill@monkeybiz.stanford.edu
-Dr.
-
-Quoc Thang Nguyen
-UCSD
-qnguyen@physics.ucsd.edu
-Mr.
-
-
---- Page 282 ---
-
-Donald O'Malley
-Northeastern University
-d.omalley@neu.edu
-Dr.
-
-Sheila Nirenberg
-University of California at Los Angeles
-sheilan@ucla.edu
-Dr.
-
-Makoto Nishiyama
-New York University School of Medicine
-nishim01@med.nyu.edu
-Ms.
-
-Akinao Nose
-University of Tokyo
-nose@phys.s.u-tokyo.ac.jp
-Mr.
-
-Thomas Palmeri
-Vanderbilt University
-thomas.j.palmeri@vanderbilt.edu
-Prof.
-
-Lucas Parra
-City College of NY
-parra@ccny.cuny.edu
-Dr.
-
-Klaus Pawelzik
-University of Bremen
-pawelzik@neuro.uni-bremen.de
-Dr.
-
-Barak Pearlmutter
-National University of Ireland Maynooth
-barak@cs.may.ie
-Dr.
-
-Bijan Pesaran
-California Institute of Technology
-bijan@caltech.edu
-Mr.
-
-Alexandre Pouget
-University of Rochester
-alex@bcs.rochester.edu
-Dr.
-
-Amandine Penel
-Cold Spring Harbor Laboratory
-penel@cshl.edu
-Dr.
-
-Kenneth Norman
-Princeton University
-knorman@princeton.edu
-Dr.
-
-Daniel O'Connor
-Princeton University
-doconnor@princeton.edu
-Dr.
-
-Frank Ohl
-Leibniz Institute for Neurobiology
-frank.ohl@ifn-magdeburg.de
-Dr.
-
-Yael Niv
-Hebrew University, Jerusalem
-yaeln@freud.tau.ac.il
-Dr.
-
-Itsaso Olasagasti
-Wellesley College
-iolasaga@wellesley.edu
-Dr.
-
-Bence Olveczky
-Harvard University
-olveczky@fas.harvard.edu
-Dr.
-
-Gonzalo Otazu
-Dr.
-
-Mark Penney
-Novartis Pharmaceuticals AG
-mark.penney@pharma.novartis.com
-Dr.
-
-Jonathan Pillow
-New York University
-pillow@cns.nyu.edu
-Mr.
-
-Xaq Pitkow
-Harvard University
-pitkow@fas.harvard.edu
-Dr.
-
-Nicholas Priebe
-Northwestern University
-nico@northwestern.edu
-
-
---- Page 283 ---
-
-Heather Read
-University of Connecticut
-heather.read@phy.ucsf.edu
-Dr.
-
-Jenny Read
-National Institutes of Health
-jcr@lsr.nei.nih.gov
-Prof.
-
-Dario Ringach
-University of California, Los Angeles
-dario@ucla.edu
-Dr.
-
-Lizabeth Romanski
-University of Rochester Medical Center
-liz_romanski@urmc.rochester.edu
-Mr.
-
-Alexander Roxin
-University of Paris V
-alexander.roxin@univ-paris5.fr
-Dr.
-
-Srivatsun Sadagopan
-Johns Hopkins University
-vatsun@jhu.edu
-Prof.
-
-Astrid Prinz
-Brandeis University
-prinz@brandeis.edu
-Dr.
-
-Sridhar Raghavachari
-Brandeis University
-sraghava@brandeis.edu
-Ms.
-
-Kanaka Rajan
-Volen Center, Brandeis University
-kanaka@brandeis.edu
-Dr.
-
-Clifton Rumsey
-Brandeis University
-rumsey@brandeis.edu
-Ms.
-
-Jason Puchalla
-Princeton University
-puchalla@princeton.edu
-Mr.
-
-Michael Quirk
-Cold Spring Harbor Laboratory
-quirk@cshl.org
-Mr.
-
-Dima Rinberg
-Monell Chemical Senses Center
-drinberg@monell.org
-Dr.
-
-Simon Rumpel
-Cold Spring Harbor Laboratory
-rumpel@cshl.org
-Mr.
-
-Roger Ratcliff
-Ohio State University
-ratcliff.22@osu.edu
-Dr.
-
-Hermann Riecke
-Northwestern University
-h-riecke@northwestern.edu
-Dr.
-
-Jason Ritt
-MIT
-jritt@mit.edu
-Dr.
-
-David Robbe
-robbe@axon.rutgers.edu
-Dr.
-
-Alan Rorie
-Stanford
-rorie@stanford.edu
-Dr.
-
-Phillip Sabes
-UCSF
-sabes@phy.ucsf.edu
-Mr.
-
-Paul Sajda
-Columbia University
-ps629@columbia.edu
-
-Nicole Rust
-New York University
-rust@cns.nyu.edu
-Dr.
-
-
---- Page 284 ---
-
-Terrence Sejnowski
-The Salk Institute for Biological Studies
-terry@salk.edu
-Dr.
-
-Oren Shriki
-The Weizmann Institute of Science
-oren.shriki@weizmann.ac.il
-Dr.
-
-Emilio Salinas
-Wake Forest University School of Medicine
-esalinas@wfubmc.edu
-Dr.
-
-Massimo Scanziani
-University of California San Diego
-massimo@biomail.ucsd.edu
-Mr.
-
-Katrin Schenk
-University of California, San Francisco
-schenk@phy.ucsf.edu
-Mr.
-
-Erik Schlicht
-University of Minnesota
-schl0360@umn.edu
-Ms.
-
-Peggy Series
-University of Rochester
-pseries@bcs.rochester.edu
-Dr.
-
-Michael Shadlen
-University of Washington
-shadlen@u.washington.edu
-Dr.
-
-Tatyana Sharpee
-University of California
-sharpee@phy.ucsf.edu
-Mr.
-
-Jonathan Shaw
-University of Rochester
-jshaw@cs.rochester.edu
-Mr.
-
-Ray Singh
-University of Waterloo
-ray440@email.com
-Mr.
-
-Lawrence Snyder
-Washington University, School of Medicine
-larry@eye-hand.wustl.edu
-Dr.
-
-Andreas Schaefer
-MPI f.
-
-Anita Schmid
-ETH Zuerich
-anita@ini.phys.ethz.ch
-Dr.
-
-Elad Schneidman
-Princeton University
-elads@princeton.edu
-Dr.
-
-Odelia Schwartz
-Salk Institute
-odelia@salk.edu
-Dr.
-
-Jonathon Shlens
-Salk Institute / UC San Diego
-shlens@salk.edu
-Dr.
-
-Lucas Sjulson
-Sloan-Kettering Institute
-sjl2001@med.cornell.edu
-Mr.
-
-Forschung
-schaefer@mpimf-heidelberg.mpg.de
-Dr.
-
-David Schwartz
-Duke University
-schwartz@neuro.duke.edu
-Dr.
-
-Angus Silver
-University College London
-a.silver@ucl.ac.uk
-Mr.
-
-Evan Smith
-Carnegie Mellon University
-evan@cnbc.cmu.edu
-Dr.
-
-Sara Solla
-Northwestern University
-solla@nwu.edu
-
-
---- Page 285 ---
-
-Frederic Theunissen
-UC Berkeley
-fet@socrates.berkeley.edu
-Mr.
-
-William Spain
-University of Washington
-spain@u.washington.edu
-Dr.
-
-Andrew Tan
-University of California San Francisco
-atyy@alum.mit.edu
-Dr.
-
-Paul Tiesinga
-Univesity of North Carolina
-tiesinga@physics.unc.edu
-Dr.
-
-Jonathan Toups
-University of North Carolina at Chapel Hill
-toups@physics.unc.edu
-
-For Learning
-and Memory
-linus@cortical.mit.edu
-Mr.
-
-Christian Swinehart
-Brandeis University (Volen Center)
-cds@brandeis.edu
-Mr.
-
-Friedrich Sommer
-Redwood Neuroscience Institute
-fsommer@rni.org
-Dr.
-
-Sen Song
-cold spring harbor laboratory
-songs@cshl.edu
-Dr.
-
-John Spiro
-Nature Publishing Group
-j.spiro@natureny.com
-Dr.
-
-Armen Stepanyants
-Cold Spring Harbor Lab.
-
-Alan Stocker
-Howard Hughes Medical Institute/NYU
-alan.stocker@nyu.edu
-Mr.
-
-Linus Sun
-Yale SOM/MIT Picower Ctr.
-
-Michael Tadross
-Johns Hopkins University
-mtadross@jhmi.edu
-Mr.
-
-David Tank
-Princeton University
-dwtank@molbiol.princeton.edu
-Dr.
-
-Ching-Ling Teng
-UCSF
-ling@phy.ucsf.edu
-Dr.
-
-Greg Stephens
-Los Alamos National Laboratory
-gstephen@physics.umd.edu
-Dr.
-
-Tom Sullivan
-UC San Diego
-tom@sullivan.to
-Dr.
-
-Lung-Hao Tai
-SUNY, Stony Brook
-Mr.
-
-Emanuel Todorov
-UCSD
-todorov@cogsci.ucsd.edu
-Mr.
-
-Kazunobu Togashi
-New York University
-togask01@med.nyu.edu
-Mr.
-
-Garrett Stanley
-Harvard University
-gstanley@deas.harvard.edu
-Dr.
-
-stepanya@cshl.edu
-Dr.
-
-Eric Thomson
-UCSD
-ethomson@ucsd.edu
-Dr.
-
-
---- Page 286 ---
-
-Jonathan Touryan
-University of California, Berkeley
-touryan@uclink4.berkeley.edu
-Dr.
-
-Todd Troyer
-University of Maryland, College Park
-ttroyer@glue.umd.edu
-Ms.
-
-Robert Waltereit
-University of Tuebingen, Center for
-Neurology
-robert.waltereit@uni-tuebingen.de
-Dr.
-
-Xiaoqin Wang
-Johns Hopkins University School of
-Medicine
-xwang@bme.jhu.edu
-Mr.
-
-Robert White
-Washington University School of Medicine
-rob@eye-hand.wustl.edu
-Mr.
-
-Sebastian Wills
-University of Cambridge
-saw27@mrao.cam.ac.uk
-Dr.
-
-Matt Wilson
-Massachusetts Institute of Technology
-wilson@ai.mit.edu
-Prof.
-
-Sarah Woolley
-University of California, Berkeley
-swoolley@socrates.berkeley.edu
-Ms.
-
-Melanie Wyder
-Wake Forest University School of Medicine
-mwyder@wfubmc.edu
-
-Stephen Van Hooser
-Brandeis University
-vanhoosr@brandeis.edu
-Mr.
-
-Tim Vogels
-Brandeis University
-vogels@brandeis.edu
-Dr.
-
-Naoshige Uchida
-Cold Spring Harbor Laboratory
-Dr.
-
-Valerie Uzzell
-Salk Institute/ UC San Diego
-uzzell@salk.edu
-Mr.
-
-Michael Wehr
-Cold Spring Harbor Laboratory
-wehr@cshl.edu
-Dr.
-
-Quan Wen
-Cold Spring Harbour
-wen@cshl.edu
-Dr.
-
-Ralf Wessel
-Washington University
-rw@wuphys.wustl.edu
-Mr.
-
-Stefan Treue
-German Primate Center
-treue@gwdg.de
-Dr.
-
-Doris Tsao
-Harvard Medical School
-doris@nmr.mgh.harvard.edu
-Dr.
-
-Nathan Urban
-Carnegie Mellon University
-nurban@cmu.edu
-Ms.
-
-Brendon Watson
-Columbia University
-bow4@columbia.edu
-Dr.
-
-Daniel Wolpert
-University College London
-wolpert@ion.ucl.ac.uk
-Dr.
-
-Thilo Womelsdorf
-German Primate Center
-twomelsdorf@dpz.gwdg.de
-Dr.
-
-
---- Page 287 ---
-
-Hsin-Hao Yu
-University of California San Diego
-hhyu@cogsci.ucsd.edu
-Dr.
-
-Richard Zemel
-University of Toronto
-zemel@cs.toronto.edu
-Dr.
-
-Valentin Zhigulin
-California Institute of Technology
-zhigulin@caltech.edu
-
-Shin Yanagihara
-RIKEN
-syanagihara@brain.riken.jp
-Dr.
-
-Tony Zador
-Cold Spring Harbor Laboratory
-zador@cshl.edu
-Dr.
-
-Ketchen Zhang
-Johns Hopkins University
-kechen@bme.jhu.edu
 Mr.
-
-Shaohua Xu
-SUNY Downstate Medical Center
-xus@downstate.edu
-Dr.
-
-Zhiyong Yang
-Duke University Medical Center
-zhyyang@duke.edu
-Mr.
-
-Byron Yu
-Stanford University
-byronyu@stanford.edu
-Mr.
-
-
---- Page 288 ---
 
 Main Street, Huntington
 631-351-2300
@@ -19642,9 +16594,6 @@ code.
 
 daily
 10:00 a.m.
-
-
---- Page 289 ---
 
 until late
 Helpful tip - If there is a line at the upper dining area, try the
@@ -19709,9 +16658,6 @@ New York City
 Helpful tip -
 Take Syosset Taxi to Syosset Train Station
 ($7.00 for 1, $8.00 for 2.
-
-
---- Page 290 ---
 
 8000 (1047)
 Trains

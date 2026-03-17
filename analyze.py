@@ -531,19 +531,18 @@ def generate_plotly_figures(freq, raw_counts, total_words, out_dir):
         'Montreal': PAL['green'],
     }
 
-    bar_colors = [loc_colors[locations[y]] for y in YEARS]
+    fig_growth = go.Figure()
 
-    fig_growth = go.Figure(data=go.Bar(
-        x=YEARS, y=wc, marker_color=bar_colors,
-        hovertemplate=("<b>%{x}</b> (%{customdata})<br>"
-                       "Program: %{y:,.0f} words<extra></extra>"),
-        customdata=[locations[y] for y in YEARS],
-    ))
-
+    # Create one trace per location for proper legend
     for loc, color in loc_colors.items():
+        years_for_loc = [y for y in YEARS if locations[y] == loc]
+        wc_for_loc = [total_words[y] for y in years_for_loc]
         fig_growth.add_trace(go.Bar(
-            x=[None], y=[None], name=loc,
-            marker_color=color, showlegend=True))
+            x=years_for_loc, y=wc_for_loc, name=loc,
+            marker_color=color,
+            hovertemplate=("<b>%{x}</b> (" + loc + ")<br>"
+                           "Program: %{y:,.0f} words<extra></extra>"),
+        ))
 
     fig_growth.update_layout(
         **PLOTLY_LAYOUT,

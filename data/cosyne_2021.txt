@@ -545,8 +545,6 @@ N. Ren, A. Ghanbari, I. Stevenson, University of Connecticut . . . . . . . . . .
 
 COSYNE 2021
 
-1
-
 Program
 
 01:00p
@@ -600,8 +598,6 @@ Speakers: David Gresham (New York University), Habon Issa (New York University)
 Moderator: Wei Ji Ma (New York University)
 
 07:00p
-
-2
 
 Poster Session 1c
 
@@ -704,8 +700,6 @@ Poster Session 2c
 
 COSYNE 2021
 
-3
-
 Program
 
 Friday, 26 February
@@ -764,8 +758,6 @@ Break
 
 Session 9:
 (Chair: Tim Hanks)
-
-4
 
 02:00p
 
@@ -853,8 +845,6 @@ Aditi Jha, Michael Morais, Jonathan Pillow, Princeton University . . . . . . . .
 
 COSYNE 2021
 
-5
-
 Posters 1
 1-023. Quasi-Bayesian estimation of time constants supports lateralized auditory computation
 Demetrios Neophytou, Diego Arribas, Hysell Oviedo, Memming Park, The City College of New York . . . 51
@@ -910,8 +900,6 @@ Marcel Juengling, Leonidas Richter, Luca Mazzucato*, Julijana Gjorgjieva*, Max P
 Research . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 61
 1-045. A feedforward model accounts for the effects of masking in mouse V1
 Dylan Barbera, Nicholas Priebe, Lindsey Glickfeld, University of Texas - Austin . . . . . . . . . . . . . . . 62
-
-6
 
 COSYNE 2021
 
@@ -973,8 +961,6 @@ Brendan Ito, Teja Bollu, Brian Kardon, Jesse Goldberg, Cornell University . . . 
 
 COSYNE 2021
 
-7
-
 Posters 1
 1-070. Feedback representations shape dynamics and performance in trained recurrent neural networks
 Kabir Dabholkar, Omri Barak, Indian Institute of Science Education and Research, Pune . . . . . . . . . 74
@@ -1031,8 +1017,6 @@ Douglas Feitosa Tome, Sadra Sadeh, Claudia Clopath, Imperial College London . . 
 1-092. The arm’s posture does not alter the time course of population activity in motor cortex
 Patrick Marino, Emily Oby, Asma Motiwala, Erinn Grigsby, Alan Degenhart, Byron Yu, Aaron Batista,
 University of Pittsburgh . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 85
-
-8
 
 COSYNE 2021
 
@@ -1096,8 +1080,6 @@ Kyra Schapiro, Joshua Gold, Zachary Kilpatrick, Kresimir Josic, University of Pe
 
 COSYNE 2021
 
-9
-
 Posters 1
 1-115. Human susceptibility to subtle adversarial image manipulations with unlimited exposure time
 Vijay Veerabadran, Michael Mozer, Jonathon Shlens, Jascha Sohl-Dickstein, Gamaleldin F. Elsayed,
@@ -1114,8 +1096,6 @@ Philipp Berens, Thomas Euler, University of Tuebingen . . . . . . . . . . . . . 
 Samia Mohinta, Martin Dimitrov, Dabal Pedamonti, Stephane Ciocchi, Rui Ponte Costa, University of Bristol 99
 1-120. Simple neural network models exhibit representational drift
 David Lipshutz, Shiva Farashahi, Anirvan M. Sengupta, Dmitri Chklovskii, Flatiron Institute . . . . . . . . 100
-
-10
 
 COSYNE 2021
 
@@ -1179,8 +1159,6 @@ Institute of Technology . . . . . . . . . . . . . . . . . . . . . . . . . . . . 
 
 COSYNE 2021
 
-11
-
 Posters 2
 2-021. Breadth versus depth: identifying close-to-optimal heuristics in human decision-making with finite
 resources
@@ -1232,8 +1210,6 @@ Chaoqun Yin, Alex Kostiuk, Simon Musall, Xiaonan Richard Sun, Steven Gluf, Anne 
 2-042. CRF neurons in a paraventricular thalamic circuit regulate food-approach vs. threat-avoidance
 conflict
 Xu Zhang, Douglas Engelke, John O’Malley, Jose Fernandez-Leon, Sa Li, Gilbert Kirouac, Michael Beierlein, Fabricio Do Monte, University of Texas Health Science Center at Houston . . . . . . . . . . . . . . . 121
-
-12
 
 COSYNE 2021
 
@@ -1295,8 +1271,6 @@ Technology . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
 COSYNE 2021
 
-13
-
 Posters 2
 2-065. Cholinergic-mediated adaptive learning in cortical microcircuits
 Heng Wei Zhu, Will Greedy, Jack Mellor, Rui Ponte Costa, University of Bristol . . . . . . . . . . . . . . . 132
@@ -1354,8 +1328,6 @@ Enrique Hansen, Carina Curto, German Sumbre, Institut de Biologie de l’ecole N
 Martyna Stachaczyk, Irene Mendez Guerra, Dario Farina, Imperial College London . . . . . . . . . . . . 143
 2-088. A local temporal difference code for distributional reinforcement learning
 Pablo Tano, Peter Dayan, Alexandre Pouget, University of Geneva . . . . . . . . . . . . . . . . . . . . . 143
-
-14
 
 COSYNE 2021
 
@@ -1420,8 +1392,6 @@ Princeton University . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
 COSYNE 2021
 
-15
-
 Posters 2
 2-111. A diversity of discounting horizons explains ramping diversity in dopaminergic neurons
 Paul Masset, Athar N. Malik, HyungGoo R. Kim, Pol Bech, Naoshige Uchida, Harvard University . . . . . 155
@@ -1446,8 +1416,6 @@ Pankaj K. Gupta, Timothy Murphy, University of British Columbia . . . . . . . . 
 Yu Hu, Haim Sompolinsky, The Hong Kong University of Science and Technology . . . . . . . . . . . . . 159
 2-120. Noisy gradient updates drive dimensionality compression in neural networks
 Matthew Farrell, Stefano Recanatesi, Madhu Advani, Guillaume Lajoie, Eric Shea-Brown, Harvard University . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 159
-
-16
 
 COSYNE 2021
 
@@ -1514,8 +1482,6 @@ Columbia University . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 
 
 COSYNE 2021
 
-17
-
 Posters 3
 3-023. Continuous attractor dynamics account for heterogeneity in human behavior during estimation and
 categorization of integrated sensory evidence
@@ -1572,8 +1538,6 @@ University . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 3-042. Internal models of task structure shape mesolimbic and dorsomedial striatal dopamine
 Marta Blanco-Pozo, Thomas Akam, Timothy Behrens, Mark Walton, University of Oxford . . . . . . . . . 180
 
-18
-
 COSYNE 2021
 
 Posters 3
@@ -1629,8 +1593,6 @@ Derrick Tang, Antony Simonoff, Jd Laurence-Chasen, Fritzie Arce-McShane, Univers
 Antoine Grimaldi, Victor Boutin, Laurent U. Perrinet, Sio-Hoi Ieng, Ryad Benosman, Insitut de Neuroscience de la Timone . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 191
 
 COSYNE 2021
-
-19
 
 Posters 3
 3-064. Comparative analysis of optogenetic modulation of neural activity in mouse and monkey visual
@@ -1689,8 +1651,6 @@ Jonathan Cannon, Massachusetts Institute of Technology . . . . . . . . . . . . .
 Matthew Dowling, Yuan Zhao, Memming Park, Stony Brook University . . . . . . . . . . . . . . . . . . . 202
 3-087. A distributed circuit for associating environmental setting to motor choice in retrosplenial cortex
 Luis Franco, Michael Goard, University of California, Santa Barbara . . . . . . . . . . . . . . . . . . . . . 203
-
-20
 
 COSYNE 2021
 
@@ -1751,8 +1711,6 @@ Ramon Nogueira, Stefano Fusi, Columbia University . . . . . . . . . . . . . . . 
 
 COSYNE 2021
 
-21
-
 Posters 3
 3-112. Functional segregation of the marmoset auditory cortex by data-driven decomposition of responses
 to naturalistic sounds with wide-field optical imaging
@@ -1784,19 +1742,13 @@ Vezha Boboeva, Alberto Pezzotta, Claudia Clopath, Imperial College London . . . 
 Denis Alevi, Michiel Remme, Urs Bergmann, Susanne Schreiber, Richard Kempter, Henning Sprekeler,
 Technische Universitat Berlin . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 219
 
-22
-
 COSYNE 2021
 
 Posters 3
 
 COSYNE 2021
 
-23
-
 Posters 3
-
-24
 
 COSYNE 2021
 
@@ -1865,8 +1817,6 @@ neural codes underlie stable memories. However, several key questions are left o
 place codes change under conditions that require stable long-term spatial memory? (2) To what extent does stable
 
 COSYNE 2021
-
-25
 
 T-3 – T-4
 performance in a spatial memory test rely on a stable hippocampal representation of the learnt environment? (3)
@@ -1941,8 +1891,6 @@ Early sensory areas in the brain are faced with a task analogous to the scientif
 they must extract meaningful information about its underlying structure. This process is particularly difficult,
 because the true underlying structure of the data is never revealed, so representation learning must be largely
 
-26
-
 COSYNE 2021
 
 T-5
@@ -2004,8 +1952,6 @@ on PF formation. Finally, we find that over-representing a location using these 
 behavior.
 
 COSYNE 2021
-
-27
 
 T-6 – T-7
 
@@ -2080,8 +2026,6 @@ suggesting that these fluctuations can be predicted based on the time-varying pr
 at least partly, explained by a cumulative effect of STP. In vitro studies and theoretical models have described how
 STD could act as a gain control mechanism to balance the influence of multiple synaptic inputs [2]. Here we find
 evidence that gain control-like phenomena can occur due to natural, ongoing firing rate fluctuations in vivo.
-
-28
 
 COSYNE 2021
 
@@ -2161,8 +2105,6 @@ MSGOLDMAN @ UCDAVIS . EDU
 
 COSYNE 2021
 
-29
-
 T-11 – T-12
 5 Princeton University
 
@@ -2235,8 +2177,6 @@ VALENTIN . WYART @ ENS . FR
 1 Ecole Normale Superieure
 2 Department of Cognitive Studies
 
-30
-
 COSYNE 2021
 
 T-13
@@ -2297,8 +2237,6 @@ precludes updating more than one decision at a time. We suggest that this bottle
 timescales of many cognitive operations framed as decisions.
 
 COSYNE 2021
-
-31
 
 T-14 – T-15
 
@@ -2373,8 +2311,6 @@ under different conditions. To overcome the challenges of measuring bilateral od
 them to image both hemispheres of the main olfactory bulb in mice actively exploring odor sources in an open
 arena. We find that in the absence of airflow, olfactory information was detectable only within a restricted area of
 ~10 cm surrounding the odor source. Increasing proximity to the source progressively activated additional input
-
-32
 
 COSYNE 2021
 
@@ -2452,8 +2388,6 @@ of heading inherited from compass neurons. Output synapses from PFNd and PFNv ne
 
 COSYNE 2021
 
-33
-
 T-18 – T-19
 same cell type (hDeltaB). The synaptic outputs of forward- and backward-preferring neurons are precisely offset
 to reflect their different direction tuning. Moreover, the output synapses from neurons with opposite sideways
@@ -2519,8 +2453,6 @@ imaging reveals that calcium signals in ensembles of SNs are specific to song, p
 auditory errors and highly variable relative to their cortical premotor afferents. In contrast, SN activity is strongly
 suppressed when the male sings to a female, and optogenetically inhibiting SNs strongly reduces vocal variability
 during solo practice, indicating that SN activity is causally linked to vocal variability. A variational autoencoder
-
-34
 
 COSYNE 2021
 
@@ -2599,8 +2531,6 @@ neurophysiological evidence in support of either theory is lacking. To study the
 
 COSYNE 2021
 
-35
-
 T-22 – T-23
 trained rats and recurrent neural networks (RNN) to perform a task-switching paradigm using similar procedures.
 Both rats and RNNs developed switch cost, which diminished with more training. These behavioral data suggest
@@ -2675,8 +2605,6 @@ We took a new approach to this question. Previous studies examined movements mad
 external stimuli—but most natural movements don’t require explicit triggering. One such category is self-timed
 movements, which occur without prompting after an elapsed interval. In fact, decades-old pharmacological studies
 
-36
-
 COSYNE 2021
 
 T-24 – T-25
@@ -2747,8 +2675,6 @@ of tuning curves, pairwise correlations between neurons, or projection of neural
 
 COSYNE 2021
 
-37
-
 T-26 – T-27
 space. However, it is unclear which features of neural activity enable robust propagation of activity, which is crucial
 to understand given that activity needs to be transmitted amongst brain regions to guide behaviour. To address
@@ -2800,8 +2726,6 @@ incompatible with simple mapping prevalent in the published literature. We use m
 to achieve energy efficiency to demonstrate that sinusoidal maps are the optimal solution in elongated areas.
 Furthermore, we show that this sinusoidal topography is accompanied by oscillating patterns of intracortical connections and stimulus response properties. Our findings suggest that cortical wiring flexibly implements solutions
 to energy minimization, with drastic influences on topographic maps and neuronal properties.
-
-38
 
 COSYNE 2021
 
@@ -2870,8 +2794,6 @@ the incorrect choice, inconsistent with the simple hypotheses proposed previousl
 a flexible approach can discover new hypotheses about population dynamics from data.
 
 COSYNE 2021
-
-39
 
 T-30 – 1-002
 
@@ -2942,8 +2864,6 @@ NICOLAS . BRUNEL @ DUKE . EDU
 1 Duke University School of Medicine
 2 Neurobiology
 3 University of Chicago
-
-40
 
 COSYNE 2021
 
@@ -3016,8 +2936,6 @@ AK 3625@ COLUMBIA . EDU
 
 COSYNE 2021
 
-41
-
 1-005
 Cerebellar anatomy is remarkably uniform. Sensorimotor inputs from mossy fibers expand into a vast layer of
 granule cells (GCs) before converging onto Purkinje cells. This feedforward expansion motif repeats throughout
@@ -3075,8 +2993,6 @@ learning paradigm are amenable to cortical microcircuit implementation in terms 
 pyramidal neurons (Sacramento et al., 2018). Our biologically-inspired framework highlights the importance of
 creative dreaming for the successful semantization of memories, providing a new, functional perspective on the
 link between sleep, dreaming, hippocampal replay and memory consolidation.
-
-42
 
 COSYNE 2021
 
@@ -3146,8 +3062,6 @@ in high dimensional environments.
 
 COSYNE 2021
 
-43
-
 1-008 – 1-009
 
 1-008. Metacognition guides near-optimal exploration of a large state space
@@ -3211,8 +3125,6 @@ result is a model that yields group-level effect maps comparable or superior to 
 fMRI analysis software while also producing single-subject effect maps capturing individual differences. This
 suggests that generative models with a decomposable structure might offer a more flexible alternative for the
 analysis of task-based fMRI data.
-
-44
 
 COSYNE 2021
 
@@ -3304,8 +3216,6 @@ BLAKE . RICHARDS @ MCGILL . CA
 
 COSYNE 2021
 
-45
-
 1-012 – 1-013
 9 McGill University
 
@@ -3369,8 +3279,6 @@ trials. However, RNNs can also capitalize on this predictability after error tri
 of the rats, and resembling the behavior of an optimal agent that can perform counterfactual inference and reverse
 its prediction about the rewarded port after errors. We propose that this discrepancy may reflect the adaptation of
 the rat’s brain to more complex, ecological environments in which, due to the large number of alternatives, there
-
-46
 
 COSYNE 2021
 
@@ -3459,8 +3367,6 @@ texture recognition is largely unknown. We recorded ~40,000 neurons simultaneous
 
 COSYNE 2021
 
-47
-
 1-016 – 1-017
 while presenting ~14,000 visual stimuli sampled from 32 texture classes via random rotation, scaling and cropping. We found that the neural responses encoded the texture class robustly and a linear classifier trained on the
 neural data achieved test performance on single trials of 81.67% ± 2.74% (stddev, n=4 recordings, chance=0.03).
@@ -3520,8 +3426,6 @@ interpretability, a promising way forward are low- rank networks, a sub-class of
 tractable while being able to implement a vast range of tasks [Mastrogiuseppe and Ostojic 2018]. Here we examine how biological constraints can be added to low-rank RNNs by extending this class to spiking networks. We
 consider a randomly connected network of excitatory and inhibitory integrate-and-fire neurons [Brunel 2000], to
 which we add a low-rank connectivity structure. We first compare the dynamics in this network to a rate network
-
-48
 
 COSYNE 2021
 
@@ -3596,8 +3500,6 @@ random, as lapses can be accurately predicted by Bayesian estimates of unpredict
 
 COSYNE 2021
 
-49
-
 1-020 – 1-021
 Our results demonstrate how tonic exploration complements phasic exploration in changing environments as a
 directed strategy to reduce uncertainty and maximize reward.
@@ -3665,8 +3567,6 @@ reflect a single “average.” In recurrent neural networks (RNNs) trained on a
 identify clusters across a population of RNNs with identical architectures. Next, we characterize position coding in
 mouse entorhinal cortex across “remapping” events. Across 18 Neuropixel recording sessions and 8 mice, we find
 that spatial maps extracted from the same session are most similar to each other. Strikingly, maps recorded from
-
-50
 
 COSYNE 2021
 
@@ -3737,8 +3637,6 @@ time constant from spike trains is challenging due to low firing rate neurons an
 developed a new quasi-Bayesian method to combine evidence from multiple weak signal-to-noise ratio neurons.
 
 COSYNE 2021
-
-51
 
 1-024 – 1-025
 We use the dichotomized Gaussian model to reproduce autocorrelations and generate surrogate spike trains that
@@ -3815,8 +3713,6 @@ geometry to construct a 3D metric feature space in which multiple camera views c
 priors for animal pose can be learned. To train DANNCE, we collected Rat7M, a new 7-million frame video and
 motion capture dataset. Rat 7M will be the first 3D animal motion capture dataset available to the animal tracking
 
-52
-
 COSYNE 2021
 
 1-026 – 1-027
@@ -3882,8 +3778,6 @@ movements. We propose that dynamically moving agents with active sensors can use
 for efficient recognition and prediction, as well as navigation.
 
 COSYNE 2021
-
-53
 
 1-028 – 1-029
 
@@ -3955,8 +3849,6 @@ tune a biophysically detailed model of the macaque auditory thalamocortical syst
 entrainment: for example, the idea that entrainment relies on a “phase reset” mechanism where supragranular
 interneurons, activated by thalamic matrix inputs, contribute inhibition which sculpts the signal in lower cortical
 layers.
-
-54
 
 COSYNE 2021
 
@@ -4040,8 +3932,6 @@ input weight is stronger than the external excitatory input. In conclusion, our 
 
 COSYNE 2021
 
-55
-
 1-032 – 1-033
 recorded activity in the intact brain with a range of connectivity and input distributions consistent with neural wiring
 statistics provided by experimental connectomics studies.
@@ -4110,8 +4000,6 @@ learning algorithms and then present the network the same data stream of images 
 have seen. Finally, we compare the changes in categorization performance on specific sets of images between
 the humans and the models. We find that the qualitative changes in the human and the model are the same. More
 specifically, presenting pairs of images belonging to the same category but in different size will strengthen size-
-
-56
 
 COSYNE 2021
 
@@ -4190,8 +4078,6 @@ diverge sharply at late stages of cortical processing, potentially driven by hig
 
 COSYNE 2021
 
-57
-
 1-036 – 1-037
 speech and music.
 
@@ -4253,8 +4139,6 @@ suggesting that the brain abstracts distinct types of information differently. T
 compositional tasks. Specifically, training on primitive tasks enabled systematicity in ANNs – the ability to systematically re-use previously learned concepts on unseen task sets. Furthermore, compositional learning promoted
 abstract hidden representations, suggesting that successful generalization to new contexts requires abstract representations. Together, our findings provide empirical and computational evidence of the role of abstraction in
 compositional generalization in human and artificial neural networks.
-
-58
 
 COSYNE 2021
 
@@ -4325,8 +4209,6 @@ of the correlated noise component increases, while being insensitive to the vari
 components.
 
 COSYNE 2021
-
-59
 
 1-040 – 1-042
 
@@ -4403,8 +4285,6 @@ SUSSILLO @ GOOGLE . COM
 We are interested in models that improve our understanding of how nonlinear, recurrent neural networks (RNNs)
 compute since they are broadly used in neuroscience [1,2]. Recent work has shown that switching linear dy-
 
-60
-
 COSYNE 2021
 
 1-043 – 1-044
@@ -4475,8 +4355,6 @@ vital role in the state-dependent modulation of neural activity. VIP neurons are
 
 COSYNE 2021
 
-61
-
 1-045 – 1-046
 comprising pyramidal excitatory (E) and other inhibitory cell types such as PV- and SST-expressing interneurons.
 Previous work has demonstrated the intricate neural dynamics these circuits produce in response to top-down
@@ -4541,8 +4419,6 @@ that perceptually, humans are highly selective for object configuration, but dee
 (dCNNs), human VTC, and macaque inferotemporal (IT) cortex do not prioritize intact spatial configuration. That
 is, visual cortex has a texture-like representation, not a configurally-defined object representation. Unlike earlier
 methods (Lerner et al., 2001; Rust and DiCarlo, 2010) to probe object representation by scrambling stimuli which
-
-62
 
 COSYNE 2021
 
@@ -4617,8 +4493,6 @@ image-by-image variance. Here, we performed an extensive meta-analysis of curren
 
 COSYNE 2021
 
-63
-
 1-049 – 1-050
 tational properties underlying neural predictivity.
 By examining an array of representational metrics – including classification performance, sparsity, and dimensionality – we identified two properties of DNN representations that were highly predictive of their matches to IT neural
@@ -4683,8 +4557,6 @@ neurons relative to afferent inputs from neurons in the olfactory bulb (OB). We 
 plausible spiking neural network model of Dp using these key experimental observations as constraints. To
 achieve co-tuning of excitation and inhibition at the level of individual neurons, we introduce structured connectivity
 by increasing connection probabilities and/or strength among ensembles of excitatory and inhibitory neurons.
-
-64
 
 COSYNE 2021
 
@@ -4755,8 +4627,6 @@ network. This treatment was sufficient to recover accurate behavior despite cont
 
 COSYNE 2021
 
-65
-
 1-053 – 1-054
 perturbation. Models of functional circuits provide a substrate to understand how synaptic-level perturbations
 such as changes in excitation-inhibition ratio may impact circuit computation and behavior. Here we demonstrate
@@ -4812,8 +4682,6 @@ As the integration of posterior samples in the decision circuit is continuous in
 after abrupt changes in the stimulus. This is reflected in behavioral biases towards recent history, similar to documented sequential effects in human decision making, and stimulus-specific neural transients. Overall, our work
 provides a first mechanistic model for decision making using sampling-based codes. It is also a stepping stone
 towards unifying sampling and parametric perspectives of Bayesian inference.
-
-66
 
 COSYNE 2021
 
@@ -4892,8 +4760,6 @@ SRIDHAR @ IISC. AC. IN
 
 COSYNE 2021
 
-67
-
 1-058
 4 University of Washington, Seattle
 5 Stanford University
@@ -4945,8 +4811,6 @@ the individual subject level, the autocorrelation of BOLD activity at timepoints
 predicative of subjects’ performance, such that greater autocorrelation corresponded with shorter reaction time.
 These results provide a detailed trajectory of SL in the CA2/3/DG region, opening the door to a novel HMM
 approach in studying SL dynamics in the human brain.
-
-68
 
 COSYNE 2021
 
@@ -5032,8 +4896,6 @@ of olfactory bulb (OB). We discovered that OSN activity was highly-modulated by 
 
 COSYNE 2021
 
-69
-
 1-061 – 1-062
 Regression of behavioral outcome against the timing of odor pulses in the breathing cycle revealed a kernel
 that weighted pulses arriving during the inhalation cycle more than during exhalation. This kernel matched the
@@ -5101,8 +4963,6 @@ has proved effective in studies of other encoding problems in neuroscience. Insp
 the joint neural ensemble activity patterns (or ‘code’) in mPFC using calcium imaging in mice engaged in a classic
 assay of anxiety, the elevated zero maze. Using a miniature fluorescence microscope, we longitudinally tracked
 the Ca2+ dynamics of mPFC neurons in freely moving mice as they traversed the exploration or avoidance zones
-
-70
 
 COSYNE 2021
 
@@ -5173,8 +5033,6 @@ with the behavior: 1) a retrodictive model that uses later segments of the maze 
 
 COSYNE 2021
 
-71
-
 1-065 – 1-066
 uncertainty, and 2) a model that uses counterfactual reasoning to consider alternatives. General comparison of
 the monkeys’ behavior to model simulations provided qualitative evidence in support of the counterfactual model.
@@ -5244,8 +5102,6 @@ label for image n) with a mixture of current and prior inputs (e.g. images n and
 “smoothness” of internal states affect the efficiency of learning? How does it affect the kinds of representations
 that are learned? We found that neural networks whose internal states are mixed over time (via “leaky memory”
 of internal states) can learn more efficiently than memoryless networks, when they are trained using input data
-
-72
 
 COSYNE 2021
 
@@ -5318,8 +5174,6 @@ information in cortical circuits.
 
 COSYNE 2021
 
-73
-
 1-069 – 1-070
 
 1-069. How a mouse licks a spout: Cortex-dependent corrections as the tongue
@@ -5386,8 +5240,6 @@ as we modulate the dimensionality of the feedback loop. Our findings suggests th
 feedback signals can be a useful method to constrain RNN models to biological activity and can complement
 existing training frameworks.
 
-74
-
 COSYNE 2021
 
 1-071 – 1-072
@@ -5451,8 +5303,6 @@ statistical variation of feedforward projections in hierarchical neural networks
 into the origin of innate cognitive functions in the absence of learning.
 
 COSYNE 2021
-
-75
 
 1-073 – 1-074
 
@@ -5522,8 +5372,6 @@ Subsequent patch-clamp recordings of inhibitory interneurons revealed that oxyto
 the somatostatin-expressing (SST+) subpopulation. To understand how this subpopulation might control excitatory activity, we developed a recurrent spiking neural network model with excitatory and inhibitory populations,
 distance-dependent connectivity, and parameters based on experiments. We found that the increase in the rest-
 
-76
-
 COSYNE 2021
 
 1-075 – 1-076
@@ -5590,8 +5438,6 @@ resolution changes in the visual pathway and reveal an overlooked connection bet
 and wavelet theory. Besides explaining a number of recent experimental observations, they allow us to formulate
 
 COSYNE 2021
-
-77
 
 1-077 – 1-078
 novel predictions about the neuronal mechanisms behind spatiotemporal visual-resolution control, which we plan
@@ -5672,8 +5518,6 @@ the accumulation of noisy motion-evidence. In contrast, SC neurons—including t
 (e.g., prelude neurons)—did not reflect evidence accumulation. They generated an all-or-none burst of activity
 immediately preceding the decision’s report. Additionally, the saccadic burst was sometimes preceded by smaller,
 
-78
-
 COSYNE 2021
 
 1-079 – 1-080
@@ -5745,8 +5589,6 @@ than real-time on a standard desktop computer, and has few free parameters to tu
 
 COSYNE 2021
 
-79
-
 1-081 – 1-082
 compartment-specific tuning of neurons, we discovered that the dendrites of a neuron may be tuned to different
 locations than their sister dendrites or their parent soma. Furthermore, the dendrites most correlated with the
@@ -5816,8 +5658,6 @@ electrophysiological experiments in macaques have generally found weak signal th
 studies. A key difference is that animal experiments typically involve long training periods; by contrast, human
 experiments require choices among options without a history of reinforcement. For example, choosing between
 two well-known roads both getting to your workplace differs from choosing between two unfamiliar roads when on
-
-80
 
 COSYNE 2021
 
@@ -5890,8 +5730,6 @@ distribution over unobserved variables and parameter values by maximizing the mo
 
 COSYNE 2021
 
-81
-
 1-085 – 1-086
 served data. We demonstrate our approach by successfully recovering latent state trajectories and parameters
 from synthetic data.
@@ -5961,8 +5799,6 @@ approximations that limit its practical applicability to neural datasets. First,
 independent a priori, whereas behaviour is continuous in time. Second, its Gaussian noise model is inappropriate
 for positive integer spike counts. Previous work in Euclidean LVMs such as GPFA has shown significant improve-
 
-82
-
 COSYNE 2021
 
 1-087 – 1-088
@@ -6028,8 +5864,6 @@ loops. The biophysical parameters of the AdEx neuron can be coupled to an electr
 strengths which then can be propagated up to the population description.
 
 COSYNE 2021
-
-83
 
 1-089 – 1-090
 We show how on the edge of bifurcation, direct electrical inputs cause network state transitions, such as turning
@@ -6102,8 +5936,6 @@ selection, with competitive interactions among its representations of stimuli be
 inhibitory neurons external to the OT, called Imc (isthmi pars magnocellularis) [3-5] control these competitive
 interactions and stimulus selection by the OT [4, 6-8]. A core characteristic of neurons involved in spatial selection
 that impacts both their ability to represent preferred stimuli selectively and compare competing stimuli is their
-
-84
 
 COSYNE 2021
 
@@ -6182,8 +6014,6 @@ Dynamical structure has been observed in neural activity in the primary motor co
 
 COSYNE 2021
 
-85
-
 1-093 – 1-094
 through the interaction of local dynamics and external inputs. An important open question is how external inputs
 shape the time course of population activity in M1.
@@ -6261,8 +6091,6 @@ BRICE . BATHELLIER @ PASTEUR . FR
 2 Hearing Institute, Institut Pasteur and CNRS
 3 CNRS
 
-86
-
 COSYNE 2021
 
 1-095 – 1-096
@@ -6327,8 +6155,6 @@ understood. To address this knowledge gap, we compared how top-down and bottom-u
 tone duration) and then reported the frequency (“low” or “high”) of the final “test” tone burst. Task difficulty was
 
 COSYNE 2021
-
-87
 
 1-097 – 1-098
 titrated by embedding the test tone in a background of white noise using varying signal-to-noise ratios (SNRs).
@@ -6397,8 +6223,6 @@ New models are required to parse how diverse inhibitory circuits contribute to c
 The differences in how inhibitory subtypes are embedded into the cortical circuit are considerable. For example,
 in the primary auditory cortex (A1) of mice, SOM neurons project and receive spatially broader connections than
 other inhibitory subtypes. While this suggests that inhibitory subtypes are primed to play particular roles in driving
-
-88
 
 COSYNE 2021
 
@@ -6469,8 +6293,6 @@ How do we learn? Whether we are memorizing the way to a lecture hall or masterin
 
 COSYNE 2021
 
-89
-
 1-101
 system is able to retain the relevant information over extended periods of time. Adjustments of the interaction
 strength between neurons are a key component in this process. How these can be mathematically described at
@@ -6524,8 +6346,6 @@ To make sense of these observations, we trained a network model by reward-modula
 real animals and captures the across-animal variability in tuning. Overall, both data and model reveal nontrivial
 learning dynamics associated with perceptual learning in auditory cortex, with initial tuning driving across-animal
 variability in the emerging representations.
-
-90
 
 COSYNE 2021
 
@@ -6599,8 +6419,6 @@ information necessary for adaptation in a volatile environment.
 
 COSYNE 2021
 
-91
-
 1-104 – 1-105
 
 1-104. The spatial structure of feedforward information in mouse primary visual cortex
@@ -6670,8 +6488,6 @@ resulting dynamics of the neural population activity are similar to attractor dy
 but deviates from attractor dynamics when the estimate becomes less certain. Overall, our work demonstrates
 that the Drosophila HD system could implement a dynamic Bayesian inference algorithm in a biologically plausible
 manner, and makes specific predictions how this can be tested in experiments.
-
-92
 
 COSYNE 2021
 
@@ -6747,8 +6563,6 @@ nonlinearities, and reveal non-trivial impacts on the training of artificial neu
 
 COSYNE 2021
 
-93
-
 1-108 – 1-109
 
 1-108. Synaptic metaplasticity in binarized neural networks
@@ -6817,8 +6631,6 @@ study provides a behavioral paradigm to study animal cognition in the laboratory
 sophisticated and fully quantifiable. Future investigations of the neural activities during monkeys’ game-playing
 will have the potential to reveal the neural mechanism of cognition at a complexity level that has been impossible
 in the field.
-
-94
 
 COSYNE 2021
 
@@ -6897,8 +6709,6 @@ general instrumental to stitching neural datasets in the presence of limited obs
 
 COSYNE 2021
 
-95
-
 1-112 – 1-113
 
 1-112. Increasing neural network robustness improves match to V1 eigenspectrum and improves V1 predictivity
@@ -6969,8 +6779,6 @@ of overlap between the models that best predict macaque visual cortex (as catalo
 those that best predict mouse visual cortex. In concert, these findings help to bolster the mouse brain as a viable
 source of data for the methods that have been successful thus far in the study of monkey brains, and provide
 a preliminary set of design targets for building models that can better take advantage of the unparalleled scale,
-
-96
 
 COSYNE 2021
 
@@ -7044,8 +6852,6 @@ Here, we find that human susceptibility to adversarial examples extends beyond t
 
 COSYNE 2021
 
-97
-
 1-116 – 1-117
 with small magnitude perturbations (between ±2 and ±32 out of 256 intensity levels) for an unlimited exposure
 time. We find that even at the smallest ±2 magnitude, these images perturb human judgements of object class
@@ -7108,8 +6914,6 @@ trajectory towards the ipsiversive direction along the choice axis, without pert
 Thus, our results reveal a previously unknown specificity of iSPNs effects on downstream brain regions, including
 the ability to excite contralateral regions and trigger motor programs. These results suggest a general circuit
 mechanism for flexible action switching during competitive selection of lateralized actions.
-
-98
 
 COSYNE 2021
 
@@ -7190,8 +6994,6 @@ on recurrent networks to learn multiple tasks which is in contrast with the majo
 
 COSYNE 2021
 
-99
-
 1-120 – 2-001
 Next, we used dPCA to analyse the simulated neural activities, which shows that our models can capture some
 but not all features observed experimentally. Overall, our results provide insights into the role of the hippocampus
@@ -7257,8 +7059,6 @@ The model captures value-insensitive responding even using model-based evaluatio
 failure to generalize aversion learning to the latent cause where the instrumental test is inferred to occur. Aversion
 experience generalizes more readily during the consumption test because of greater feature overlap (e.g., the
 absence of the lever). Although these results do not rule out a contribution of model-free learning, they point to
-
-100
 
 COSYNE 2021
 
@@ -7330,8 +7130,6 @@ place-cell code.
 
 COSYNE 2021
 
-101
-
 2-004 – 2-005
 
 2-004. Revealing cell types in vivo via dimensionality reduction and graph
@@ -7402,8 +7200,6 @@ decoder can reliably estimate the passage of time over the time course of a vide
 the cross-validated LDA was lower than the decoding error from training with 1000 permutations (P&lt;0.001),
 suggesting that the population of PPC neurons code for the passage of time during video-viewing. Concerning
 the TOJ period, we compared the activities between correct and incorrect trials. The response of 36 neurons
-
-102
 
 COSYNE 2021
 
@@ -7478,8 +7274,6 @@ DCNNs aim to progressively “untangle” category information through non-linea
 
 COSYNE 2021
 
-103
-
 2-008
 class labels linearly decodable. These models can explain aspects of the variance in neural responses, but they do
 not address how perception can be so rich and they typically do not provide a “cognitive lens”, i.e., an interpretable
@@ -7531,8 +7325,6 @@ reactivation dynamics during sharp-wave ripples happening between trials. Togeth
 dynamics of stimulus encoding in the mPFC-hippocampal circuit, suggesting the hippocampus is important to
 sustain the CS representation during trace period (i.e., in the absence of the stimulus), while mPFC might be
 needed for creating the stimulus-reward association.
-
-104
 
 COSYNE 2021
 
@@ -7616,8 +7408,6 @@ noise from three widely used data modalities in systems neuroscience. Importantl
 
 COSYNE 2021
 
-105
-
 2-011 – 2-012
 on noisy samples from the original raw data, without the need for ground truth information. We characterize its impact on existing data analysis workflows in two-photon calcium imaging, electrophysiological recordings and fMRI
 imaging. Applying DeepInterpolation to in vivo two-photon Ca2+ imaging yields up to 6 times more segmented
@@ -7685,8 +7475,6 @@ layers, multiple visuotopic maps emerge, where some connectivity motifs yield mi
 maps–a signature of biological visual system areas. These results demonstrate that different connectivity profiles
 have different emergent organizations under the minimum wiring hypothesis, and highlight that characterizing
 the large-scale spatial organizing of tuning properties in a biological system might also provide insights into the
-
-106
 
 COSYNE 2021
 
@@ -7757,8 +7545,6 @@ of individual connections. CC-LVMs thus provide a new tool for connectome and ac
 
 COSYNE 2021
 
-107
-
 2-015 – 2-016
 neural circuits.
 
@@ -7817,8 +7603,6 @@ regions of STG: posterior STG has stronger sentence onset responses and shorter-
 than middle STG. Dynamically, the latent states for the sentence onset and peak rate features reveal rotational
 dynamics that capture continuous relative timing information. We propose that sentence onset and peak rate latent states represent a spatially distributed timing signal that could be used locally, for example when composing
 higher-order representations from low-level acoustic features.
-
-108
 
 COSYNE 2021
 
@@ -7893,8 +7677,6 @@ error-guided reinforcement learning (RL) algorithms. In standard RL theory, rewa
 
 COSYNE 2021
 
-109
-
 2-020 – 2-021
 as a single scalar quantity and agents learn the mean value of stochastic outcomes. In contrast, recent theoretical and empirical work suggest that neural systems employing asymmetric prediction errors can instead learn
 the full distribution of possible rewards; however, the biological basis of this asymmetry is unknown. Here, we
@@ -7961,8 +7743,6 @@ Planning a holiday trip, selecting university courses or investing in stock opti
 under the framework of the breadth-depth dilemma; a multi-alternative risk-taking problem where optimality requires striking a delicate balance between pure depth – concentrating all your capacity in one alternative – and
 pure breadth – spreading your capacity across the most alternatives. Do humans choose optimally in these situations? How do we manage the breadth-depth (BD) trade-off depending on the resources available? Although
 this question has been previously discussed [1]–[4], only recently it has been formalised through a finite sample
-
-110
 
 COSYNE 2021
 
@@ -8031,8 +7811,6 @@ of simultaneously stimulated subsets of neurons across trials, we show that the 
 
 COSYNE 2021
 
-111
-
 2-024 – 2-025
 work can be formulated as a compressive sensing problem. In particular, we were able to map the connectivity
 between neurons in the observed population by solving an optimization problem that minimizes the number of
@@ -8088,8 +7866,6 @@ The MGSM uses a mixture model to describe the conditional correlation structure 
 normalization among V1 neurons. This effect can also be modeled with our more general third-order model.
 Our statistical transistors extend naturally to broader classes of problems, including population-scale visual contexts and hierarchical structure. We hope this motif will provide a novel normative generalization of common
 phenomenological models including divisive normalization.
-
-112
 
 COSYNE 2021
 
@@ -8154,8 +7930,6 @@ at the circuit level.
 
 COSYNE 2021
 
-113
-
 2-028 – 2-029
 
 2-028. Quantitative deconstruction of behavioral ontogeny
@@ -8217,8 +7991,6 @@ connected to the output unit(s) (C-RNN). The C-RNN outperformed the S-RNN in tim
 from 10%-75%. Moreover, the relative performance of the C-RNN increased with the dimensionality of the target
 signal. Our results show that expansion recoding can improve multidimensional temporal sequence learning in
 neocortical-like RNNs, and suggest a defined computational role for cortico-cerebellar loops.
-
-114
 
 COSYNE 2021
 
@@ -8295,8 +8067,6 @@ study (Hass and Herrmann, 2012).</span><span></span></p>
 
 COSYNE 2021
 
-115
-
 2-032 – 2-033
 
 2-032. Subjective experience carried by premotor output to striatum supports
@@ -8360,8 +8130,6 @@ during application of isoflurane anesthesia spontaneous and evoked ensembles bec
 were often very similar to each other. This convergence did not happen, however, for the thalamo-cortical input.
 Hence, dissociation of spontaneous and evoked activity patterns as seen in the awake cortex, is strongly sensitive to anesthesia, suggesting that the cortical circuit is able to produce different dynamical states with strikingly
 different coupling principles between internal dynamics and incoming information.
-
-116
 
 COSYNE 2021
 
@@ -8440,8 +8208,6 @@ which results in a topological change in the dynamical mechanism and in the beha
 
 COSYNE 2021
 
-117
-
 2-036 – 2-037
 question of nature vs. nurture - the effect of the initial weights vs. training set over the final solution and show
 that, in our setting, only the former has a meaningful impact over the learned solution.
@@ -8504,8 +8270,6 @@ that was robust across different activity levels, clustering and dimensionality 
 depended on electrical coupling between GoCs. We further established that spatial dependence of coupling lies
 at a transition, with synchronous activity that undergoes transient desynchronization in response to external inputs [see also Vervaeke et al 2010]. Our results suggest that electrical coupling and its spatial dependence are
 critical determinants of GoC network dynamics, controlling the emergence of both network-wide and temporally
-
-118
 
 COSYNE 2021
 
@@ -8576,8 +8340,6 @@ high-capacity sequence memory.
 
 COSYNE 2021
 
-119
-
 2-040 – 2-041
 Because place cells construct conjunctions between sensory experience and abstract spatial coordinates, we add
 a sensory input stream to HC. The combination of structured and unstructured inputs enables storage and robust
@@ -8644,8 +8406,6 @@ to lick the spout corresponding to the spatial location in which the auditory cl
 DeepLabCut to track the movements of 26 points labelled on the mice. We report three results. First, the movement pattern of animals tracked by DeepLabCut could predict the animal’s upcoming choice, expected outcome
 and trial history. This indicates that videos contain rich task-related information which may be hardly perceptible to
 human observers. Second, we found that movements could discriminate the presence or absence of transiently
-
-120
 
 COSYNE 2021
 
@@ -8715,8 +8475,6 @@ have limited throughput. To understand the neural circuits underlying social beh
 
 COSYNE 2021
 
-121
-
 2-044 – 2-045
 physical modeling and GPU-accelerated robust optimization. Our system is capable of fully automatic multianimal tracking during naturalistic social interactions and allows for simultaneous electrophysiological recordings.
 We capture the posture dynamics of multiple unmarked mice with high spatial (~2 mm) and temporal precision
@@ -8782,8 +8540,6 @@ vector of activity over time, are both quantitatively fit by a simple toy model 
 such input statistics emerge naturally in a network of spiking neurons operating in the fluctuation-driven regime.
 This correspondence allowed us to map the parameters of a large-scale spiking network model of CA1 onto the
 simple statistical model, and thereby fit the experimental data quantitatively. Our model suggests that the internal
-
-122
 
 COSYNE 2021
 
@@ -8856,8 +8612,6 @@ discriminate between similar contexts during a contextual fear conditioning task
 
 COSYNE 2021
 
-123
-
 2-048 – 2-049
 required, at least partially, for the task. These results demonstrate, for the first time, that ABNs increase both the
 information content of the DG and the spatial tuning of individual DG granule cells.
@@ -8917,8 +8671,6 @@ over time, the representational similarity of population codes is stable over ti
 robust downstream readout. We investigate the dynamics of the drift and find that the relative stability of RFs is
 correlated with the strength of tuning. Our model accounts for many of the recent experimental observations in
 the hippocampus and cortices related to sensorimotor tasks.
-
-124
 
 COSYNE 2021
 
@@ -8993,8 +8745,6 @@ nervous systems.
 
 COSYNE 2021
 
-125
-
 2-052 – 2-053
 
 2-052. Behavioral modulation of information processing in visual cortex analysed with Copula-GP model
@@ -9065,8 +8815,6 @@ Barry et al. 2007). Thus, by connecting visual uncertainty, navigational uncerta
 our model provides a unifying principle underlying a broad range of phenomena about how homing behavior and
 grid/place fields depend on environmental geometry.
 
-126
-
 COSYNE 2021
 
 2-054 – 2-055
@@ -9133,8 +8881,6 @@ representations and enabling the stability of inputs and readouts.
 
 COSYNE 2021
 
-127
-
 2-056 – 2-057
 
 2-056. Divisive normalization is an efficient encoder for log-logistic stimulus
@@ -9195,8 +8941,6 @@ voltage imaging experiments, at speeds that are unprecedented and projected to r
 collection (400-1000Hz). In conclusion, this work lays the foundation for interfacing large neuronal populations
 and machines using voltage imaging in real-time, enabling new applications in neuroprosthetics, brain-machine
 interfaces, and experimental neuroscience.
-
-128
 
 COSYNE 2021
 
@@ -9271,8 +9015,6 @@ networks that is required for flexible decision-making. They also support the id
 
 COSYNE 2021
 
-129
-
 2-060 – 2-062
 encoded in correlated neural variability.
 
@@ -9335,8 +9077,6 @@ ALEXANDRE . POUGET @ UNIGE . CH
 1 University of Geneva
 2 Department of Basic Neuroscience
 
-130
-
 COSYNE 2021
 
 2-063
@@ -9387,8 +9127,6 @@ shows how noise correlations could emerge in deep CNNs from a sampling-based rep
 and quantifies their impact on a visual task.
 
 COSYNE 2021
-
-131
 
 2-064 – 2-065
 
@@ -9468,8 +9206,6 @@ learning into ChoCA and importantly, tested different levels of cholinergic modu
 consistent with experimental observations, on standard pattern recognition tasks (MNIST and F-MNIST). Our
 results show that modulation at the level of neurons or layers achieves similar learning performance compared
 
-132
-
 COSYNE 2021
 
 2-066 – 2-067
@@ -9538,8 +9274,6 @@ an internal model of the visual world based on predicting its inputs using a spa
 
 COSYNE 2021
 
-133
-
 2-068 – 2-069
 
 2-068. A perturbative approach uncovers context-dependent processing of
@@ -9606,8 +9340,6 @@ existing fixed point or the formation of a new one. We find that the strength of
 transition between these two regimes: Networks with larger random weights at the beginning of training retain
 more information between tasks. We also observe a similar pattern for more complex tasks. In summary, our
 model gives insight into the mechanisms underlying individual differences in learning.
-
-134
 
 COSYNE 2021
 
@@ -9685,8 +9417,6 @@ C - OIZUMI @ G . ECC. U - TOKYO. AC. JP
 
 COSYNE 2021
 
-135
-
 2-073 – 2-074
 3 The University of Tokyo
 
@@ -9751,8 +9481,6 @@ RAFIHADDAD @ GMAIL . COM
 Gamma-oscillations are observed in many brain regions. Previous studies have related the increase in gammaoscillations to improvement in a range of cognitive functions including memory, attention, motivation, cognitive
 flexibility and sensory responses. Disruption of oscillations was directly related to impairment in olfactory behavior and indirectly to several brain disorders such as Alzheimer’s disease, Parkinson’s disease, schizophrenia,
 autism, and epilepsy. However, the neural mechanism subserving these functions is still hotly debated. One
-
-136
 
 COSYNE 2021
 
@@ -9826,8 +9554,6 @@ RUBEN . MORENO @ UPF. EDU
 
 COSYNE 2021
 
-137
-
 2-077 – 2-078
 In multialternative decision making we can sample many alternatives, but very rarely do so: often we ignore
 arbitrarily many of the options and focus only on a bunch of them. Although behaviors like this can be a sign of
@@ -9893,8 +9619,6 @@ RUI . COSTA @ BRISTOL . AC. UK
 
 Inhibition gates information flow in neural circuits. There is evidence for both divisive and subtractive inhibitionmediated gating. However, why does the brain sometimes prefers one form of gating over the other has remained
 unclear. Here, we highlight the benefits of these two modes of gating for learning using simple gated-RNNs. First,
-
-138
 
 COSYNE 2021
 
@@ -9969,8 +9693,6 @@ in SC brain slices to confirm that both SC inhibitory and excitatory neurons rec
 
 COSYNE 2021
 
-139
-
 2-081 – 2-082
 suggesting their potential involvement in the task. We then conducted fiber photometry recording of genetically
 identified SC sub-populations during task performance. We found differential temporal dynamics in choice coding
@@ -10038,8 +9760,6 @@ then implement our insights in a rate-based neural network model and use it to e
 including (1) how extinguishing one conditioned stimulus can affect responses to an unrelated conditioned stimulus, and (2) when and how unlearning or new learning occurs if reward contingencies change. Our model relies
 on key circuit-level findings, specifically excitability, competition, and dopamine-controlled synaptic plasticity. Our
 model is minimal and consistent with both neuroanatomy and biologically plausible learning mechanisms.
-
-140
 
 COSYNE 2021
 
@@ -10121,8 +9841,6 @@ modestly adapted, and the resulting feedforward inhibition helps dampen excitato
 
 COSYNE 2021
 
-141
-
 2-085 – 2-086
 tion. To test these predictions, we recorded from and optogenetically manipulated VPm thalamus and S1 cortex
 in the awake mouse whisker pathway during sensory adaptation. These experiments confirmed our predictions,
@@ -10187,8 +9905,6 @@ attractor-like dynamics. These properties are: (i) repetitive visual stimulation
 being active after the stimulation which indicates reverberation; (ii) they are capable to transition from sparse to
 full assembly activation; and (iii) they display winner-take-all dynamics. These circuit properties represent an
 advantageous mechanism for robust visual detection and improve visual acuity.
-
-142
 
 COSYNE 2021
 
@@ -10261,8 +9977,6 @@ reinforcement learning that is representationally powerful and computationally s
 
 COSYNE 2021
 
-143
-
 2-089 – 2-090
 poses value distributions and prediction errors across three separated dimensions: reward magnitude (related
 to distributional quantiles), temporal discounting (related to the Laplace transform of future rewards) and time
@@ -10329,8 +10043,6 @@ and sufficient to produce the transition from iso to cross responses. The pathwa
 excitation in a strongly recurrent circuit, not as a simple feedforward pathway. The model predicted that suppressing VIP neurons will reduce contextual modulation in excitatory neurons (Figure 3A). The optogenetic experiment
 confirmed our predictions (Figure 3B), supporting the hypothesis that contextual modulation is regulated by the
 VIP/SOM disinhibitory circuit.
-
-144
 
 COSYNE 2021
 
@@ -10404,8 +10116,6 @@ also explore alternatives that provides better reward or new information about t
 
 COSYNE 2021
 
-145
-
 2-094 – 2-095
 influence exploration is the volatility of the environment, with more exploration in more volatile environments. This
 makes sense because there is little information to be gained from exploring alternatives in a stable environment,
@@ -10474,8 +10184,6 @@ VASRAOS @ GMAIL . COM
 3 Medical School
 
 Our goal was to (i) explore whether hand grips can be decoded from spiking activity of the ventral premotor cortex
-
-146
 
 COSYNE 2021
 
@@ -10555,8 +10263,6 @@ mental operation we perform continuously in daily life. Purposeful behavior ofte
 
 COSYNE 2021
 
-147
-
 2-098
 in isolation, in different behavioral tasks and by examining a few regions of interest. Moreover, the circuit principles
 that convert a sensory signal to a motor plan have not been elucidated. Here, we performed a comprehensive
@@ -10625,8 +10331,6 @@ direction to generate egocentric motor commands. These results establish general
 More broadly, they highlight how the fly connectome can be used to generate functional hypotheses about broadly
 relevant navigational circuit computations.
 
-148
-
 COSYNE 2021
 
 2-099 – 2-100
@@ -10693,8 +10397,6 @@ various measures to validate results between the two platforms. The success of t
 for replicating, and subsequently extending the brain’s functionalities on hardware/machine/computer.
 
 COSYNE 2021
-
-149
 
 2-101 – 2-102
 
@@ -10765,8 +10467,6 @@ the RNN neurons also traversed a similar nonlinear manifold as the one found fro
 Taken together, we developed a new general tool for nonlinear dynamic modeling of neural population activity with
 the unique ability to identify the underlying geometry, and to build the dynamic model on top of it. By doing so,
 this framework enables nonlinear yet low-dimensional and interpretable modeling of neural population activity.
-
-150
 
 COSYNE 2021
 
@@ -10839,8 +10539,6 @@ demonstrate that the informative contribution of single units to the ensemble de
 
 COSYNE 2021
 
-151
-
 2-105 – 2-106
 ble sizes for decoding increased under the self-generated sequencing strategy, suggestive of a more distributed
 but less efficient neural code. Lastly, we found that the informative dimensionality of neural ensembles was positively correlated with WM loads, and negatively correlated with stereotyped strategy. In sum, these data indicate
@@ -10912,8 +10610,6 @@ inactivation of five separate sensorimotor brain regions in rats accumulating no
 perturbation of dorsomedial frontal cortex (dmFC) resulted in both an impairment in behavioral sensitivity to the
 sensory stimulus and also a change in trial history-dependent updating. Chronic lesion of dmFC similarly changed
 both behavioral sensitivity and history-dependent updating. Three separate experiments indicate that dmFC is
-
-152
 
 COSYNE 2021
 
@@ -10988,8 +10684,6 @@ output stage. Increasing the learning rate at the output stage introduces fluctu
 
 COSYNE 2021
 
-153
-
 2-109 – 2-110
 would interfere with sensory processing and are much larger than those observed experimentally. In contrast,
 adding learning at middle layer neurons, that are themselves recurrently connected, accelerates learning by ~1020 fold, a time frame consistent with that observed experimentally. These results have relevance to quantifying
@@ -11057,8 +10751,6 @@ internal variables. Here we show that rats can be trained to perform a sophistic
 trained subjects. Our task is adapted from a closely related primate study that found that frontal regions such as
 the Frontal Eye Fields (FEF) play an important role in this process (Mante et al. 2013). Here, rats are presented
 with a train of randomly-timed auditory pulses, where each pulse varies in location (either right or left) and tone
-
-154
 
 COSYNE 2021
 
@@ -11138,8 +10830,6 @@ have explored this phenomenon during slow-wave sleep. To determine whether neura
 
 COSYNE 2021
 
-155
-
 2-113 – 2-114
 motor task and subsequently slept overnight. A 36-year-old man with tetraplegia secondary to cervical spinal cord
 injury had two 96-channel intracortical microelectrode arrays placed chronically into left pre-central gyrus (PCG)
@@ -11209,8 +10899,6 @@ gaussian world state, with a linear regulator that minimizes integrated quadrati
 implement the Kalman filter neurally using a dynamic Probabilistic Population Code, in which linear projections
 of spiking neural activity approximate the natural parameters of a Gaussian posterior over the world state. To
 this framework we add a cost on the total integrated number of spikes. In the simplest version, the precision of
-
-156
 
 COSYNE 2021
 
@@ -11285,8 +10973,6 @@ which are necessary for a male’s faithful pursuit. During arousal, visual sign
 
 COSYNE 2021
 
-157
-
 2-117 – 2-118
 target. Indeed, a simple network model based on the LC10a circuit accurately predicts the moment-to-moment
 tracking behavior of a freely courting male over hundreds of seconds, underscoring that this circuit is nearly fully
@@ -11355,8 +11041,6 @@ a water drop reward is generated. To investigate learning in this context, water
 frequency leading to reward. We found that mice could modulate activity in the rule-specific target ROIs to get an
 increasing number of rewards over days (Figure 2C). Analysis of the reward-triggered ∆F/F over time indicated
 
-158
-
 COSYNE 2021
 
 2-119 – 2-120
@@ -11423,8 +11107,6 @@ that the noise ubiquitous in biology plays a key role in the formation of low-di
 A theory of multineuronal dimensionality, dynamics and measurement. bioRxiv, 2017.
 
 COSYNE 2021
-
-159
 
 3-001 – 3-002
 
@@ -11497,8 +11179,6 @@ We assess the model on a multiview video dataset of a freely-behaving rodent wit
 motion capture data, and compare its performance to two existing APE methods. We show how GIMBAL extends
 existing techniques, and in doing so, offers more accurate estimates of keypoint positions.
 
-160
-
 COSYNE 2021
 
 3-003 – 3-004
@@ -11568,8 +11248,6 @@ initialize hidden units in the appropriate region of activity space relative to 
 adaptation of performance.
 
 COSYNE 2021
-
-161
 
 3-005 – 3-007
 
@@ -11644,8 +11322,6 @@ BBRUNTON @ UW. EDU
 
 Advances in neural decoding have enabled brain-computer interfaces to perform intricate, clinically-relevant tasks.
 
-162
-
 COSYNE 2021
 
 3-008 – 3-009
@@ -11715,8 +11391,6 @@ This change was not cued but could be inferred based on reward feedback. Behavio
 
 COSYNE 2021
 
-163
-
 3-010 – 3-011
 used rewards to learn attentional rules. After the rule changed, animals adopted one of two strategies. If the
 change in the rule was small, reflected in a small reward prediction error, the animals continuously updated their
@@ -11783,8 +11457,6 @@ the gradient. NP is considered to be superior to WP as the number of weights and
 dimension typically massively exceeds the number of nodes in a network.
 Here we show that this conclusion no longer holds when we consider two biologically relevant properties: First,
 tasks extend in time, thus increasing the perturbation dimension of NP but not WP. Second, tasks are low dimensional, with correlated, redundant inputs to neurons. In particular there are many different weight configurations
-
-164
 
 COSYNE 2021
 
@@ -11857,8 +11529,6 @@ afferents, exhibit a level of sparsity (i.e., kurtosis) similar to what is seen 
 
 COSYNE 2021
 
-165
-
 3-014 – 3-015
 show that a classifier trained to detect higher-order image features from the kurtosis of responses over space is
 more efficient when computed on model V2-like units than when computed on comparable V1-like units, in that it
@@ -11920,8 +11590,6 @@ analyses for mesoscopic data, we find that the functional connectivity of cortic
 by state. For spontaneous activity, increasing arousal drives enhanced centrality for visual regions while reducing
 somatosensory connectivity. Finally, we find that correct task performance on low-arousal trials is associated
 with network structure preceding trial onset that matches high-arousal epochs. Conversely, network structure on
-
-166
 
 COSYNE 2021
 
@@ -11999,8 +11667,6 @@ between a target and non-target odors, using as input different spatial and/or t
 
 COSYNE 2021
 
-167
-
 3-018 – 3-019
 We compare different PCx codes in terms of their ability to detect the target and their generalization to various perturbations, and compare their predictions to animal behavior in the same task. We find that spatio-temporal codes
 are best at discriminating the synthetic target odor, matching behavioral discrimination performance. Decoding
@@ -12063,8 +11729,6 @@ operation of feedforward nets in sequential stages wherein each layer fully comp
 deep feedforward nets. We focus on the ResNet architecture, which has skip connections that permit faster transmission of more primitive perceptual representations, leading to an architecture whose functional depth increases
 over time and yields a trade-off between processing speed and accuracy.
 This cascaded architecture is asymptotically equivalent to its feedforward counterpart but exhibits nontrivial temporal dynamics. The equivalence allows us to add temporal dynamics to existing pretrained models. We compare
-
-168
 
 COSYNE 2021
 
@@ -12144,8 +11808,6 @@ approximate r bar(t)—what we term the neurophysiologist’s assumption of ergo
 
 COSYNE 2021
 
-169
-
 3-022 – 3-023
 these populations have been inaccessible to electrophysiology, either because they lie deep in sulci or because the
 population is itself heterogeneous. This is especially problematic for the study of stochastic dynamic processes,
@@ -12215,8 +11877,6 @@ Centre de Recerca Matematica
 Perceptual decision and continuous stimulus estimation tasks involve making judgments based on accumulated
 sensory evidence. Network models of evidence integration usually rely on competition between neural populations
 each encoding a discrete categorical choice (e.g. whether average stimulus orientation is clockwise (CW) or
-
-170
 
 COSYNE 2021
 
@@ -12289,8 +11949,6 @@ of network structure and activity of over 9,000 SNNs with different sizes and to
 
 COSYNE 2021
 
-171
-
 3-026 – 3-027
 scale-free). These networks were degenerated by systematically pruning neurons/synapses according to specific
 rules. Surprisingly, we found that the topological class was not an indicator of the SNNs activity dynamics as
@@ -12358,8 +12016,6 @@ synaptic strengths [1]. In turn, the biophysical properties of single neurons ca
 circuits and to what extent metabolic cost constrains the experimentally observed biophysical variability. Here,
 we combined computational modelling and novel methods for statistical inference to gain insights into the energy
 consumption of the pyloric network in the stomatogastric ganglion. As previously shown in a model of this circuit,
-
-172
 
 COSYNE 2021
 
@@ -12435,8 +12091,6 @@ still an open question. Here, we propose to integrate surprise and novelty into 
 
 COSYNE 2021
 
-173
-
 3-030 – 3-031
 well as adaptation to environmental changes. We design a deep sequential decision-making paradigm, combine
 it with modeling, and show that reward, novelty, and surprise are all needed to explain the behavior of human
@@ -12509,8 +12163,6 @@ Simulated datasets of neural recordings are a crucial tool in systems neuroscien
 the development of stochastic models of cortical electrophysiology data, models of the typical peripheral nerve
 recording setups are notably lacking. Since the peripheral nervous system is vital to understanding the intrinsic
 motivations driving behaviour and the neural basis of chronic disease states, it is important to close this gap. In
-
-174
 
 COSYNE 2021
 
@@ -12596,8 +12248,6 @@ BDOIRON @ UCHICAGO. EDU
 
 COSYNE 2021
 
-175
-
 3-034
 7 Columbia University
 8 University of California, Berkeley
@@ -12665,8 +12315,6 @@ behavioral states. Our model allows quantitative tracking of cell type specific 
 find cell type specific changes in feature coding during changes in behavioral state. Our large-scale behavioral
 and neural dataset and accompanying analysis code will be publicly released in early 2021 and will be of broad
 interest to the COSYNE community.
-
-176
 
 COSYNE 2021
 
@@ -12745,8 +12393,6 @@ process the statistical structure of visual textures
 
 COSYNE 2021
 
-177
-
 3-037 – 3-038
 
 3-037. Integration of identified retinal inputs in wide-field neurons of the superior colliculus
@@ -12818,8 +12464,6 @@ global network dynamics of a neural system, resulting in tailored output behavio
 systems can be stacked, leading to a myriad of embedded behaviors in response to identical input stimuli. Elaborating this framework of neuromodulation will help our understanding of what goes wrong in diseases, how
 interventions may ameliorate disorders, and how to build higher capacity, flexible neural networks for machine
 learning applications.
-
-178
 
 COSYNE 2021
 
@@ -12899,8 +12543,6 @@ RB 2604@ COLUMBIA . EDU
 
 COSYNE 2021
 
-179
-
 3-042 – 3-043
 
 Humans and other animals can identify objects by active touch, requiring the coordination of exploratory motion
@@ -12968,8 +12610,6 @@ CHETHAN . PANDARINATH @ EMORY. EDU
 
 In many brain areas, neural populations act as a coordinated network whose state is tied to behavior on a moment-
 
-180
-
 COSYNE 2021
 
 3-044
@@ -13025,8 +12665,6 @@ from stimulus-specific visual information often using heuristic strategies that 
 history-dependent biases.
 
 COSYNE 2021
-
-181
 
 3-045 – 3-046
 
@@ -13106,8 +12744,6 @@ linear dynamical system (SLDS) models, in which there are discrete states that d
 populations. However, these models do not allow the flexibility for each population to have its own dynamical
 state, which is likely important for explaining neural data where the populations are not perfectly in-sync.
 
-182
-
 COSYNE 2021
 
 3-047 – 3-048
@@ -13176,8 +12812,6 @@ representations in the MB and that our model can learn a representation that is 
 
 COSYNE 2021
 
-183
-
 3-049 – 3-050
 Finally, we show how knowledge transfer from static to arbitrary complex dynamic conditions can be achieved and
 allows a cast &amp; surge foraging policy to emerge without explicitly learning it.
@@ -13245,8 +12879,6 @@ and neural activity patterns over multiple timescales. How they efficiently solv
 assignment problem remains elusive. Classical gradient-based methods for training synapses in recurrent neural networks, backpropagation through time (BPTT) and real-time recurrent learning (RTRL), are computationally
 expensive and violate biological constraints such as locality [1,2]. Meanwhile, biologically plausible approximations to gradient calculations, despite impressive advances, still do not achieve the same learning performance
 as BPTT and RTRL [1-5]. Here, we show how a previously neglected mechanism can drive better approxima-
-
-184
 
 COSYNE 2021
 
@@ -13318,8 +12950,6 @@ DAPHNE . BAVELIER @ UNIGE . CH
 4 University of Minnessota
 
 COSYNE 2021
-
-185
 
 3-053 – 3-054
 Humans extract statistical regularities over time by forming internal representations of the transition probabilities
@@ -13394,8 +13024,6 @@ ANIRVAN . NANDY @ YALE . EDU
 
 Little is known about the physiological underpinnings that cause correct (‘hit’) or incorrect (‘miss’) responses at
 perceptual threshold. We hypothesized that fluctuations in physiological states in the sensory neocortex determine
-
-186
 
 COSYNE 2021
 
@@ -13473,8 +13101,6 @@ the average contribution of the conventional REINFORCE rule to the policy update
 
 COSYNE 2021
 
-187
-
 3-057 – 3-058
 adding reward-offset (baseline) parameters allowed the learning rule to explain 92% of the animals’ updates.
 Intriguingly, the best-fitting learning rates and baseline values indicate that an animal’s policy update, at each
@@ -13546,8 +13172,6 @@ To study the neural basis of brain states, such as states of consciousness durin
 how they relate to interactions between brain regions, it is important to track the dynamics of spectral power and
 time-domain quantities, such as phases, in specific frequency bands of the neural data. Bandpass filtering offers
 a simple and popular approach to this problem. However, the absence of a corresponding statistical generative
-
-188
 
 COSYNE 2021
 
@@ -13621,8 +13245,6 @@ Spike trains recorded from the cortex of behaving animals can be complex, highly
 
 COSYNE 2021
 
-189
-
 3-061
 therefore challenging to interpret. A fraction of cells exhibit trial-averaged responses with obvious task-related
 features such as pure tone frequency tuning in auditory cortex. However, a substantial number of cells (including
@@ -13674,8 +13296,6 @@ the grid cells in our model maintain the same internal structure and relationshi
 changes across environments.
 Finally, we show that fragmentation permits accurate representation of large spaces in which path integration
 errors would otherwise dominate.
-
-190
 
 COSYNE 2021
 
@@ -13755,8 +13375,6 @@ the study of this architecture for natural scenes and hope to offer insights on 
 
 COSYNE 2021
 
-191
-
 3-064 – 3-065
 
 3-064. Comparative analysis of optogenetic modulation of neural activity in
@@ -13834,8 +13452,6 @@ This lack of precise control presumably relates to excitation-inhibition imbalan
 of autism and schizophrenia [Sohal2019]. We thus study the network dynamics in the case where the removal
 process is defective [Jardri2013]. First, we observe that impaired inhibitory control destabilizes the network by
 
-192
-
 COSYNE 2021
 
 3-066 – 3-067
@@ -13910,8 +13526,6 @@ while unsuccessful training does not get the network even past the first stage. 
 
 COSYNE 2021
 
-193
-
 3-068 – 3-069
 learning shows promise as a tool for exploring the complex relationship between neural plasticity and dynamics.
 
@@ -13975,8 +13589,6 @@ their escape swims. Moreover, through two-photon laser ablation and calcium imag
 identify a novel inhibitory input to the BEN from the visual system that implements the escape bias we observe. In
 light of our results, we suggest that zebrafish implicitly construct “object solidity” via simple visuomotor rules that
 are constructed through modulation of evolutionarily ancient predator-escape circuits.
-
-194
 
 COSYNE 2021
 
@@ -14045,8 +13657,6 @@ the spike-detection threshold, both in vitro and in silico.
 
 COSYNE 2021
 
-195
-
 3-072 – 3-073
 
 3-072. A thalamo-orbitofrontal circuit signals the control of learning rate
@@ -14108,8 +13718,6 @@ miss events that temporarily fall below threshold. Because spindles are intrinsi
 consolidation of long-term memories, these results have important implications for the distribution of engrams in
 cortex of primate and humans. We lastly present results from human EEG under varying memory loads and show
 our method detects an increase in multi-area spindles following high-load visual working memory tasks.
-
-196
 
 COSYNE 2021
 
@@ -14173,8 +13781,6 @@ of cortico-recipient DCIC neurons show rich learning-related dynamics associated
 across multiple timescales.
 
 COSYNE 2021
-
-197
 
 3-076 – 3-077
 
@@ -14246,8 +13852,6 @@ correlations. Furthermore, we found that noise correlation strength could predic
 while neural decoder accuracy could not. These results suggest that downstream brain areas utilize a non-optimal
 readout of activity in A1.
 
-198
-
 COSYNE 2021
 
 3-078 – 3-079
@@ -14318,8 +13922,6 @@ to differential variability of different brain areas to neuropathologies such as
 
 COSYNE 2021
 
-199
-
 3-080 – 3-081
 
 3-080. A mesoscale connectome defines low-dimensional dynamics of neural
@@ -14375,8 +13977,6 @@ present across cortical layers as well as in inhibitory interneurons. Control ex
 differential stability was accompanied by differential drift in local between-neuron functional connectivity across
 stimuli (Fig. 1F-H). These results suggest that representational stability in V1 is stimulus-dependent and is driven
 by the strength of pre-existing circuit architecture of co-tuned neurons (Fig. 1I).
-
-200
 
 COSYNE 2021
 
@@ -14448,8 +14048,6 @@ datasets compared to template-based registration and state-of-the-art methods.
 
 COSYNE 2021
 
-201
-
 3-084 – 3-086
 
 3-084. Sequential neurogenesis shapes hippocampal network dynamics
@@ -14520,8 +14118,6 @@ MEMMING . PARK @ STONYBROOK . EDU
 1 Stony Brook University
 2 Neurobiology and Behavior
 
-202
-
 COSYNE 2021
 
 3-087 – 3-088
@@ -14585,8 +14181,6 @@ spindles are imprinted into cortical node activity where they modulate slow osci
 
 COSYNE 2021
 
-203
-
 3-089 – 3-090
 cillation activity of the cortex, in turn, shapes spindling behaviour of thalamocortical relay mass by affecting spindle
 duration and inter-spindle interval. Our connected model also conserves the phase-phase and phase-amplitude
@@ -14648,8 +14242,6 @@ to external moving inputs, which are: 1) when the external input is very small, 
 in term of that the neural bump (localized neural activities) propagates spontaneously in the space; 2) when the
 external input is very strong, the neural bump tracks the input anticipatively, in term of that the bump position
 leads the input location by a constant time, reminiscing anticipative tracking for head direction; 3) when the
-
-204
 
 COSYNE 2021
 
@@ -14721,8 +14313,6 @@ of intrinsic adaptation. Furthermore, we suggest disinhibition to be a powerful 
 
 COSYNE 2021
 
-205
-
 3-093 – 3-094
 cation of novelty responses. Our model can capture a large range of experimental data concerned with novelty
 detection. In summary, we demonstrate how inhibitory plasticity, a mechanism commonly introduced to stabilize
@@ -14786,8 +14376,6 @@ advance this effort by comparing two recently reported and largely complete D. M
 describe this shared non-random component of connectivity and discuss its possible relation to olfactory primacy
 coding. Finally, we discuss attempts to understand these results in computational terms, i.e. we address the
 question what is it good for?
-
-206
 
 COSYNE 2021
 
@@ -14864,8 +14452,6 @@ descending neurons that modulate the dynamics of motor patterns in the VNC.
 
 COSYNE 2021
 
-207
-
 3-097 – 3-098
 
 3-097. Distinct directional modulations of hippocampal theta scale spike timing in areas CA1 and CA3
@@ -14939,8 +14525,6 @@ abolished perceptual report, but delayed silencing selectively affected sessions
 slow reaction times and a late onset of outcome-related activity in V1. A multisensory task context thus delays
 reaction time and decision-related activity in V1 and this determines whether late activity in V1 only correlates or
 is necessary to perceive and respond to visual stimuli.
-
-208
 
 COSYNE 2021
 
@@ -15016,8 +14600,6 @@ result from intracellular calcium transients. Crucially, elevated calcium transi
 
 COSYNE 2021
 
-209
-
 3-102 – 3-103
 synchronous coactivation of pre- and postsynaptic neurons. We analytically approximate the full distribution of
 nonlinear calcium transients as a function of pre- and postsynaptic firing rates, and temporal correlations. This
@@ -15084,8 +14666,6 @@ based on a binary odor mixture. Importantly, after odor delivery, mice wait for 
 the reward port, temporally separating neural activity during target selection from movement-related activity as
 the target is acquired. Single-unit recordings along the rostrocaudal axis of the SC revealed a large population
 
-210
-
 COSYNE 2021
 
 3-104 – 3-105
@@ -15150,8 +14730,6 @@ task since the true value of the stimulus is never observed by the brain. Thus, 
 patterns associated with gain variability.
 
 COSYNE 2021
-
-211
 
 3-106 – 3-107
 
@@ -15219,8 +14797,6 @@ trial). Using this hierarchical model, we uncover variability in the frequency o
 trial conditions. Overall, this provides a novel generalization of a well-known technique in systems neuroscience
 which inherits the benefits typically associated with generative models: model comparison, uncertainty estimation,
 and hierarchical extensions.
-
-212
 
 COSYNE 2021
 
@@ -15292,8 +14868,6 @@ in complex, high-dimensional biological problems.
 
 COSYNE 2021
 
-213
-
 3-110 – 3-111
 
 3-110. Two distinct mechanisms for time perception are selected by context
@@ -15352,8 +14926,6 @@ indicating that high-dimensionality can be harmful for generalization when the n
 a novel theoretical framework that can predict the optimal sparseness level for different types of tasks, number
 of training samples, input dimensionality and neural architectures. This framework could be used to explain the
 variety of coding levels found across cortical layers and brain regions.
-
-214
 
 COSYNE 2021
 
@@ -15422,8 +14994,6 @@ self-centered rather than world-centered reference frames. Together, our results
 a role in integrating multiple , rather than simply movement planning.
 
 COSYNE 2021
-
-215
 
 3-114 – 3-115
 
@@ -15506,8 +15076,6 @@ maximize survival for the entire group. Despite dominance behaviors being critic
 ultimately, survival, we have only begun to learn how the brain represents social rank and guides behavior based
 on this representation. The medial prefrontal cortex (mPFC) has been implicated in the expression of social dominance in rodents and in social rank learning in humans. Yet precisely how the mPFC encodes rank and which
 
-216
-
 COSYNE 2021
 
 3-116 – 3-117
@@ -15579,8 +15147,6 @@ biophysically-constrained bipolar and amacrine cell network model (BCN model) of
 
 COSYNE 2021
 
-217
-
 3-118 – 3-119
 inner retina, enabling in silico experiments. Here, we extended this model to predict the responses of previously
 characterized mouse retinal ganglion cell (RGC) types to full-field light stimulation [2]. Specifically, we tested how
@@ -15646,8 +15212,6 @@ network from recalling all memories, with scaling similar to what has been found
 the model is supplemented with additional ingredients, such as a hetero-associative learning rule, complementing
 the standard auto-associative learning rule, as well as short term synaptic facilitation, our model reproduces other
 
-218
-
 COSYNE 2021
 
 3-120
@@ -15695,13 +15259,8 @@ years.
 
 COSYNE 2021
 
-219
-
 A–B
 
-Author Index
-
-Author Index
 Abbaspourazad H., 150
 Abbott L., 46, 124, 153, 175
 Abdolrahmani M., 181
@@ -15759,8 +15318,6 @@ Bai K., 84
 Bai Y., 56
 Baidya A., 29
 Baimacheva N., 178
-
-220
 
 Bak J. H., 187
 Balasubramanian H., 102
@@ -15823,7 +15380,6 @@ Bollu T., 74
 
 COSYNE 2021
 
-Author Index
 Bolton A., 194
 Bolus M., 141
 Bondanelli G., 59
@@ -15959,8 +15515,6 @@ David K., 217
 David S., 198
 Davis M., 32
 
-221
-
 E–G
 Davis N., 162
 Davis Z., 199
@@ -16028,9 +15582,6 @@ Eissa T., 76
 El-Gaby M., 95, 184
 Eliasmith C., 171
 
-222
-
-Author Index
 Eliav T., 101
 Elices I., 49, 115
 Emmons S., 125
@@ -16098,7 +15649,6 @@ Gallego J., 146
 
 COSYNE 2021
 
-Author Index
 Ganguli S., 98
 Ganguly K., 35
 Gardner J., 62, 96
@@ -16235,8 +15785,6 @@ Horoi S., 93
 Hosman T., 155
 Hou H., 124
 
-223
-
 I–K
 Howard M., 88
 Hsieh H., 150
@@ -16302,9 +15850,6 @@ Kaschube M., 55, 69
 Kashalikar A., 182
 Kato H., 88
 
-224
-
-Author Index
 Katz B., 96
 Kaufman M., 180
 Kawakita G., 135
@@ -16374,7 +15919,6 @@ Kutschireiter A., 92
 
 COSYNE 2021
 
-Author Index
 Kwok S. C., 102
 Kymissis I., 124
 Laborieux A., 94
@@ -16510,8 +16054,6 @@ Matthews G., 216
 Mayo D., 96
 Mazzucato L., 61, 104, 170
 
-225
-
 N–O
 McClain N., 106
 McDermott J., 38, 218
@@ -16580,9 +16122,6 @@ Muller S. Z., 153
 Muphy P., 129
 Mur M., 166
 
-226
-
-Author Index
 Murakami M., 135
 Murphy T., 158
 Murray J., 65, 93, 145
@@ -16652,7 +16191,6 @@ Ouellette N., 92
 
 COSYNE 2021
 
-Author Index
 Oviedo H., 51
 Oweiss K., 111
 O’Connell M., 54
@@ -16787,11 +16325,8 @@ Rockwell H., 54, 63
 Rodgers C., 138, 179
 Rodriguez E., 47
 
-227
-
 S
 
-Author Index
 Rodriguez F. B., 49, 115
 Rolotti S., 27, 183
 Roska B., 153
@@ -16857,8 +16392,6 @@ Seeliger K., 82
 Seid S., 45, 182
 Seideman J., 103
 Sejnowski T. J., 144, 165, 178, 199
-
-228
 
 Sekhar S., 106
 Sengupta A. M., 100, 207
@@ -16929,7 +16462,6 @@ Stachaczyk M., 143
 
 COSYNE 2021
 
-Author Index
 Stanford University T., 103
 Stanley G., 141
 Starosta S., 60
@@ -17063,8 +16595,6 @@ Wertz A., 153
 Wessel R., 201
 Westeinde E., 33
 
-229
-
 X–Z
 Whiteway M., 182
 Whiteway M. R., 47
@@ -17095,7 +16625,6 @@ Wu S., 193, 204
 Wu Y. K., 67
 Wyart V., 30
 
-Author Index
 Zhang W., 94, 193
 Zhang X., 63, 121
 Zhang Y., 54, 202
@@ -17156,8 +16685,4 @@ Zhang L., 160
 Zhang R., 105, 216
 Zhang S., 139
 
-230
-
 COSYNE 2021
-
-
